@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """베베딜 · 육아 핫딜 수집 스크립트 (표준 라이브러리만 사용).
 
-공개 핫딜 모음 페이지에서 0~36개월 육아용품 딜을 읽어 deals.json / deals.js 를 갱신한다.
-GitHub Actions 같은 곳에서 하루 몇 번 돌리는 것을 전제로 만들었다.
+공개 핫딜 모음 페이지에서 0~36개월 육아용품 딜을 읽고, 각 딜의 **구매처 상품 링크**를
+원문 게시물에서 뽑아 deals.json / deals.js 를 갱신한다. GitHub Actions 같은 곳에서
+하루 몇 번 돌리는 것을 전제로 만들었다.
 
   python3 fetch_deals.py                # 수집 후 deals.json, deals.js 갱신
   python3 fetch_deals.py --dry-run      # 파일을 쓰지 않고 결과만 출력
@@ -10,11 +11,22 @@ GitHub Actions 같은 곳에서 하루 몇 번 돌리는 것을 전제로 만들
   python3 fetch_deals.py --out /tmp/deals.json --nojs
 
 동작 순서
-  1) 수집원(기본: hotdealmoeum.com)의 육아 카테고리 + 키워드 페이지를 읽는다.
+  1) 수집원(hotdealmoeum.com)의 육아 카테고리 + 키워드 페이지를 읽는다.
   2) 목록에서 제목·가격·판매처·출처 커뮤니티·등록시각·딜 주소를 뽑는다.
   3) 각 딜 상세 페이지에서 원문(커뮤니티 게시물) 링크를 확인한다.
-  4) 기존 deals.json 과 id 기준으로 합친다. 이미 손본 항목(제목/카테고리/hot)은 유지.
-  5) deals.json 을 쓰고, file:// 에서도 열리도록 같은 내용을 deals.js 로도 내보낸다.
+  4) 원문 게시물에서 구매처 상품 직링크를 찾는다(로그인 없이 열리는 링크만).
+       - 네이버 카페 글  → 카페 글 본문 API(apis.naver.com)로 본문을 읽어 링크 추출
+       - 어미새·루리웹·뽐뿌 → 직접 요청이 막히면 공개 리더(r.jina.ai)로 본문 읽기
+       - 클리앙·딜바다 등   → 직접 요청으로 본문 읽기
+  5) 기존 deals.json 과 id 기준으로 합친다. 이미 손본 항목(제목/카테고리/hot)은 유지하고,
+     이미 확인한 링크는 다시 확인하지 않는다.
+  6) deals.json 을 쓰고, file:// 에서도 열리도록 같은 내용을 deals.js 로도 내보낸다.
+
+링크 규칙
+  - url 에는 로그인 없이 바로 열리는 '쇼핑몰 상품 페이지'를 넣는다(url_kind="mall").
+  - 본문이 삭제됐거나 이미지에만 링크가 있어 상품 링크를 못 찾으면 url_kind="info" 로
+    공개 딜 정보 페이지(hotdealmoeum 상세)를 넣는다. cafe.naver.com 은 url 로 쓰지 않는다.
+  - 원문 게시물 주소는 origin 필드에 남긴다.
 
 주의
   - 가격은 수집 시점 값이다. '가격 확인 필요'/'할인 행사' 처럼 숫자가 없는 딜은
@@ -26,6 +38,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import html as _html
 import json
 import re
 import sys
@@ -45,11 +58,15 @@ LIST_PATHS = [
     "/k/기저귀",
     "/k/물티슈",
     "/k/분유",
+    "/k/이유식",
+    "/k/아기",
     "/k/부츠",
     "/k/패딩",
 ]  # 없는 키워드 페이지는 404 로 넘어간다.
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+MOBILE_UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+             "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
 
 CATEGORIES = [
     {"key": "diaper", "label": "기저귀·물티슈"},
@@ -79,11 +96,81 @@ META_RE = re.compile(
 )
 DATE_RE = re.compile(r"(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})")
 
+# ── 쇼핑몰 도메인 ────────────────────────────────────────────────────────────
+# 호스트가 아래 도메인으로 끝나면 '상품 페이지'로 본다. (짧은 링크 호스트 포함)
+MALL_DOMAINS = (
+    "coupang.com", "gmarket.co.kr", "auction.co.kr", "11st.co.kr",
+    "naver.me", "smartstore.naver.com", "brand.naver.com", "shopping.naver.com",
+    "search.shopping.naver.com", "m.site.naver.com", "shopping.naver.com",
+    "gift.kakao.com", "store.kakao.com", "shopping.kakao.com", "kakaostyle.com",
+    "lotteon.com", "gsshop.com", "gsshop.co.kr", "hmall.com", "thehyundai.com",
+    "lotteshopping.com", "ssfshop.com", "ssg.com", "emart.ssg.com",
+    "musinsa.com", "wconcept.co.kr", "29cm.co.kr", "a-bly.com", "ably.kr",
+    "ohouse.com", "kurly.com", "marketkurly.com", "oliveyoung.co.kr",
+    "himart.com", "tmon.co.kr", "wemakeprice.com", "interpark.com", "yes24.com",
+    "uniclo.co.kr", "uniqlo.com", "nike.com", "adidas.co.kr", "newbalance.co.kr",
+    "converse.co.kr", "vans.co.kr", "crocs.co.kr", "fila.co.kr", "mlb-korea.com",
+    "topten.co.kr", "toptenkids.com", "polham.com", "elandmall.co.kr",
+    "mixxmix.co.kr", "stylenanda.com", "chicor.com", "lalavla.com",
+    "aliexpress.com", "amazon.com", "amazon.co.jp", "iherb.com", "ebay.com",
+    "kidsmall.co.kr", "babyshop.co.kr", "momsshop", "cjonestyle.com",
+    "cjmall.com", "cgv.co.kr", "megabox", "lottecinema",
+)
 
-def fetch(url: str, timeout: int = 25) -> str:
+# 판매처 표기 → 링크 도메인 힌트 (같은 판매처 링크를 우선 고른다)
+SELLER_HINT = {
+    "G마켓": "gmarket", "지마켓": "gmarket", "옥션": "auction", "11번가": "11st",
+    "네이버쇼핑": "naver", "네이버": "naver", "쿠팡": "coupang", "카카오쇼핑": "kakao",
+    "카카오선물하기": "kakao", "롯데온": "lotteon", "GS샵": "gsshop", "무신사": "musinsa",
+    "W컨셉": "wconcept", "에이블리": "a-bly", "SSG": "ssg", "올리브영": "oliveyoung",
+    "컬리": "kurly", "오늘의집": "ohouse", "29CM": "29cm", "하이마트": "himart",
+    "티몬": "tmon", "위메프": "wemakeprice", "인터파크": "interpark",
+    "탑텐": "topten", "탑텐키즈": "topten", "폴햄": "polham", "폴햄키즈": "polham",
+    "뉴발란스": "newbalance", "아디다스": "adidas", "나이키": "nike", "MLB": "mlb",
+    "알리익스프레스": "aliexpress", "아마존": "amazon", "아이허브": "iherb",
+}
+
+# 원문 게시물 본문을 읽는 방법: direct = 그대로 요청, reader = r.jina.ai 경유
+SOURCE_READERS = {
+    "eomisae.co.kr": "reader",
+    "www.ppomppu.co.kr": "reader",
+    "ppomppu.co.kr": "reader",
+    "bbs.ruliweb.com": "reader",
+    "m.ruliweb.com": "reader",
+    "post.malltail.com": "reader",
+    "www.clien.net": "direct",
+    "clien.net": "direct",
+    "www.dealbada.com": "direct",
+    "dealbada.com": "direct",
+    "www.algumon.com": "direct",
+    "algumon.com": "direct",
+}
+READER_PREFIX = "https://r.jina.ai/"
+
+# 커뮤니티·이미지·SNS 처럼 상품 페이지가 아닌 호스트
+NON_PRODUCT = (
+    "cafe.naver.com", "blog.naver.com", "m.blog.naver.com", "post.naver.com",
+    "pstatic.net", "naver.com/cafe", "youtube.com", "youtu.be", "instagram.com",
+    "facebook.com", "twitter.com", "x.com", "t.me", "band.us", "kakao.com/o",
+    "open.kakao.com", "docs.google.com", "forms.gle", "linktr.ee", "tistory.com",
+    "brunch.co.kr", "dcinside.com", "theqoo.net", "82cook.com", "ruliweb.com",
+    "ppomppu.co.kr", "eomisae.co.kr", "clien.net", "dealbada.com", "algumon.com",
+    "malltail.com", "hotdealmoeum.com", "dongnemart.com", "google.com", "apple.com",
+    "adobe.com", "w3.org", "schema.org", "gstatic.com", "googletagmanager.com",
+    "doubleclick.net", "kakao.co.kr", "nate.com", "daum.net", "navercorp.com",
+)
+
+URL_RE = re.compile(r"https?://[^\s<>\"'\)\]}]+")
+CAFE_RE = re.compile(r"https?://cafe\.naver\.com/(?:f-e/)?cafes/(\d+)/articles/(\d+)")
+
+
+def fetch(url: str, timeout: int = 25, ua: str = UA, referer: str | None = None) -> str:
     if not url.isascii():  # 한글 경로(/k/기저귀)는 퍼센트 인코딩해서 보낸다
         url = urllib.parse.quote(url, safe=":/?&=%#")
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko-KR,ko"})
+    hdr = {"User-Agent": ua, "Accept-Language": "ko-KR,ko"}
+    if referer:
+        hdr["Referer"] = referer
+    req = urllib.request.Request(url, headers=hdr)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "replace")
 
@@ -161,6 +248,151 @@ def categorize(title: str, seller: str = "", source: str = "") -> str:
     return "toy"
 
 
+# ── 링크 해석 ────────────────────────────────────────────────────────────────
+def host_of(url: str) -> str:
+    try:
+        return urllib.parse.urlparse(url).netloc.lower()
+    except ValueError:
+        return ""
+
+
+def is_mall(url: str) -> bool:
+    low = url.lower()
+    if any(bad in low for bad in NON_PRODUCT):
+        return False
+    host = host_of(low)
+    if not host:
+        return False
+    return any(host == d or host.endswith("." + d) for d in MALL_DOMAINS)
+
+
+def unwrap_affiliate(url: str) -> str:
+    """제휴/클릭 래퍼에서 실제 상품 주소를 꺼낸다. (링크프라이스 click.php?...&tu=, 링크프로인 등)"""
+    low = url.lower()
+    if any(k in low for k in ("linkprice.com", "linkprice.co.kr", "linkproin.com", "tenping.kr")):
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+        for k in ("tu", "url", "u", "link"):
+            if q.get(k):
+                inner = urllib.parse.unquote(q[k][0])
+                if inner.startswith("http"):
+                    return unwrap_affiliate(inner)
+    return url
+
+
+def clean_params(url: str) -> str:
+    """추적용 utm_* 파라미터만 걷어낸다."""
+    p = urllib.parse.urlparse(url)
+    if not p.query:
+        return url
+    keep = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+            if not k.lower().startswith("utm_")]
+    if len(keep) == len(urllib.parse.parse_qsl(p.query, keep_blank_values=True)):
+        return url
+    return urllib.parse.urlunparse(p._replace(query=urllib.parse.urlencode(keep)))
+
+
+def normalize_links(cands: list[str]) -> list[str]:
+    out, seen = [], set()
+    for c in cands:
+        c = _html.unescape(c.strip()).strip('.,;)\'"')
+        if not c.startswith("http"):
+            continue
+        c = unwrap_affiliate(c)
+        c = clean_params(c)
+        if c in seen:
+            continue
+        seen.add(c)
+        out.append(c)
+    return out
+
+
+def extract_urls(markup: str) -> list[str]:
+    """HTML/마크다운에서 링크 후보를 뽑는다 (href + 본문에 적힌 주소)."""
+    cands = [html.unescape(h) for h in re.findall(r'href="([^"]+)"', markup)]
+    text = html.unescape(re.sub(r"<[^>]+>", " ", markup))
+    cands += URL_RE.findall(text)
+    return normalize_links(cands)
+
+
+def pick_mall_link(urls: list[str], seller: str = "") -> str | None:
+    """후보 중 상품 페이지를 고른다. 판매처가 맞는 링크 → 상세 경로가 있는 링크 순."""
+    mall = [u for u in urls if is_mall(u)]
+    if not mall:
+        return None
+    hint = SELLER_HINT.get(seller.strip(), "")
+
+    def score(u: str) -> tuple:
+        host = host_of(u)
+        path = urllib.parse.urlparse(u).path.strip("/")
+        seller_ok = 0 if (hint and hint in host) else 1
+        deep = 0 if path else 1
+        return (seller_ok, deep)
+
+    mall.sort(key=score)
+    return mall[0]
+
+
+def cafe_article(cafe_id: str, article_id: str) -> str | None:
+    """네이버 카페 글 본문 HTML. 비회원도 읽을 수 있는 공개 글만 가져온다."""
+    api = f"https://apis.naver.com/cafe-web/cafe-articleapi/v2.1/cafes/{cafe_id}/articles/{article_id}"
+    ref = f"https://cafe.naver.com/f-e/cafes/{cafe_id}/articles/{article_id}"
+    try:
+        body = fetch(api, referer=ref)
+        data = json.loads(body)
+        art = data.get("result", {}).get("article") or {}
+        return art.get("contentHtml") or ""
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as e:
+        print(f"    · 카페 본문 실패 {cafe_id}/{article_id}: {e}", file=sys.stderr)
+        return None
+
+
+def read_reader(url: str) -> str | None:
+    """r.jina.ai 공개 리더로 본문을 읽는다(직접 요청이 막힌 사이트용)."""
+    try:
+        body = fetch(READER_PREFIX + url, ua="Mozilla/5.0 (compatible; bebedeal/1.0)")
+    except (urllib.error.URLError, TimeoutError) as e:
+        print(f"    · 리더 실패 {url}: {e}", file=sys.stderr)
+        return None
+    if "Target URL returned error" in body[:600]:
+        print(f"    · 리더가 원문을 못 읽음: {url}", file=sys.stderr)
+        return None
+    return body
+
+
+def resolve_purchase_link(origin: str, seller: str, stats: dict) -> tuple[str | None, str]:
+    """원문 게시물 → (상품 링크, 근거). 못 찾으면 (None, 이유)."""
+    if not origin:
+        return None, "원문 없음"
+    m = CAFE_RE.match(origin)
+    if m:
+        html_body = cafe_article(m.group(1), m.group(2))
+        if html_body is None:
+            stats["cafe_fail"] = stats.get("cafe_fail", 0) + 1
+            return None, "카페 글 읽기 실패(삭제·비공개)"
+        if not html_body.strip():
+            return None, "카페 본문 비어 있음"
+        stats["cafe"] = stats.get("cafe", 0) + 1
+        link = pick_mall_link(extract_urls(html_body), seller)
+        return link, ("카페 본문에 상품 링크 있음" if link else "카페 본문에 상품 링크 없음(이미지·매장구매)")
+    host = host_of(origin).replace("www.", "")
+    mode = SOURCE_READERS.get(host_of(origin)) or SOURCE_READERS.get(host)
+    if not mode:
+        return None, "모르는 출처"
+    if mode == "reader":
+        body = read_reader(origin)
+    else:
+        try:
+            body = fetch(origin, timeout=20)
+        except (urllib.error.URLError, TimeoutError) as e:
+            print(f"    · 원문 직접 요청 실패({e}) → 리더로 재시도: {origin}", file=sys.stderr)
+            body = read_reader(origin)
+    if not body:
+        return None, "원문 읽기 실패"
+    stats["origin"] = stats.get("origin", 0) + 1
+    link = pick_mall_link(extract_urls(body), seller)
+    return link, ("원문 본문에 상품 링크 있음" if link else "원문 본문에 상품 링크 없음")
+
+
 def resolve_source_url(deal_id: str) -> str | None:
     """상세 페이지에서 원문(커뮤니티 게시물) 링크를 찾는다."""
     try:
@@ -183,12 +415,15 @@ def main() -> int:
     ap.add_argument("--nojs", action="store_true", help="deals.js 를 만들지 않는다")
     ap.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않는다")
     ap.add_argument("--sleep", type=float, default=0.4, help="요청 간 대기(초)")
+    ap.add_argument("--link-budget", type=int, default=40,
+                    help="한 번에 새로 확인할 원문 링크 수 상한 (기본 40)")
+    ap.add_argument("--stats", action="store_true", help="링크 해석 통계를 출력한다")
     args = ap.parse_args()
 
     now = datetime.now(KST)
     cutoff = (now - timedelta(days=args.days)).strftime("%Y-%m-%dT%H:%M")
 
-    # 기존 데이터 (손본 제목·카테고리·hot 플래그 유지용)
+    # 기존 데이터 (손본 제목·카테고리·hot 플래그, 이미 확인한 링크 재사용)
     existing = {}
     if args.out.exists():
         try:
@@ -205,6 +440,7 @@ def main() -> int:
             page = fetch(url)
         except (urllib.error.URLError, TimeoutError) as e:
             print(f"! {url} 실패: {e}", file=sys.stderr)
+            time.sleep(args.sleep)
             continue
         rows = parse_list(page)
         print(f"{path}: {len(rows)}건")
@@ -218,8 +454,10 @@ def main() -> int:
         print("수집된 딜이 없다. 사이트 구조가 바뀌었는지 확인할 것.", file=sys.stderr)
         return 1
 
-    # 3) 원문 링크 + 정리
+    # 3) 원문 링크 + 구매 링크 + 정리
     deals = []
+    stats = {"mall": 0, "info": 0, "reused": 0}
+    budget = args.link_budget
     for did, r in sorted(found.items(), key=lambda kv: kv[1]["posted_at"], reverse=True)[: args.max]:
         prev = existing.get(did, {})
         price, label = parse_price(r["price_text"])
@@ -227,12 +465,34 @@ def main() -> int:
         if t_price and (price is None or t_price < price):  # 제목에 '정가→판매가'가 있으면 그쪽이 실제 판매가
             price, label = t_price, None
         list_price = prev.get("list_price") or t_list
-        url = prev.get("url") or resolve_source_url(did)
-        if not url:
-            print(f"  - {did} 원문 링크 없음 → 건너뜀")
-            continue
-        if not prev.get("url"):
+
+        origin = prev.get("origin") or resolve_source_url(did)
+        if not prev.get("origin") and origin:
             time.sleep(args.sleep)
+
+        # 이미 확인한 링크는 그대로 쓴다(상품 링크만 재사용, info 는 다시 시도하지 않음)
+        url, url_kind = prev.get("url"), prev.get("url_kind")
+        if url and url_kind == "mall":
+            stats["reused"] += 1
+        elif url and url_kind == "info" and prev.get("origin") == origin:
+            stats["reused"] += 1
+        else:
+            if origin and budget > 0:
+                budget -= 1
+                mall_url, why = resolve_purchase_link(origin, r["seller"], stats)
+                if mall_url:
+                    url, url_kind = mall_url, "mall"
+                else:
+                    print(f"  · {did} 상품 링크 없음({why}) → 공개 정보 페이지")
+            else:
+                url, url_kind = None, None
+
+        if url_kind == "mall":
+            stats["mall"] += 1
+        else:
+            url, url_kind = f"{BASE}/deal/{did}", "info"
+            stats["info"] += 1
+
         deal = {
             "id": did,
             "title": prev.get("title") or clean_title(r["title"]),
@@ -250,6 +510,8 @@ def main() -> int:
             "posted_at": r["posted_at"],
             "hot": prev.get("hot", False),
             "url": url,
+            "url_kind": url_kind,
+            "origin": origin,
             "via": f"{BASE}/deal/{did}",
         }
         deals.append(deal)
@@ -257,6 +519,12 @@ def main() -> int:
     if not deals:
         print("원문 링크를 하나도 확인하지 못했다.", file=sys.stderr)
         return 1
+
+    # url 무결성 점검: https/http 이고 cafe.naver.com 이 아닐 것
+    bad = [d["id"] for d in deals
+           if not re.match(r"^https?://", d["url"] or "") or "cafe.naver.com" in (d["url"] or "")]
+    if bad:
+        print(f"! 잘못된 url {len(bad)}건: {bad[:5]}", file=sys.stderr)
 
     doc = {
         "site": {
@@ -270,9 +538,12 @@ def main() -> int:
     }
 
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
+    if args.stats:
+        print(f"링크: 상품 {stats['mall']}건 · 정보페이지 {stats['info']}건 · 재사용 {stats['reused']}건")
     if args.dry_run:
-        print(json.dumps(doc, ensure_ascii=False, indent=2)[:1500])
-        return 0
+        for d in deals:
+            print(f"  {d['id']} [{d['url_kind']}] {d['seller']} {d['cat']} {d['title'][:30]} → {d['url']}")
+        return 0 if not bad else 1
 
     args.out.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if not args.nojs:
@@ -283,7 +554,7 @@ def main() -> int:
             encoding="utf-8",
         )
     print(f"저장: {args.out}")
-    return 0
+    return 0 if not bad else 1
 
 
 if __name__ == "__main__":

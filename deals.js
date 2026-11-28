@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-28T11:55:20+09:00",
+    "updated_at": "2026-11-28T12:45:42+09:00",
     "window": "2026-11-26 ~ 2026-11-28"
   },
   "categories": [
@@ -41,8 +41,31 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-28T10:54:00+09:00",
       "hot": true,
-      "url": "https://eomisae.co.kr/rt/213427361",
+      "url": "https://link.gmarket.co.kr/txS3mB42t",
+      "url_kind": "mall",
+      "origin": "https://eomisae.co.kr/rt/213427361",
       "via": "https://hotdealmoeum.com/deal/55681"
+    },
+    {
+      "id": "55896",
+      "title": "국내산 TPU소재 칼집 잘 안나는 이유식 도마 꼭 써보세요 완전 좋아요!!!",
+      "raw": null,
+      "price": null,
+      "price_label": "가격 확인 필요",
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-28T10:21:00+09:00",
+      "hot": false,
+      "url": "https://naver.me/F4WzpVRP",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80632299?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/55896"
     },
     {
       "id": "55245",
@@ -60,7 +83,9 @@ window.DEAL_DATA = {
       "note": "적립금 소진",
       "posted_at": "2026-11-28T08:10:00+09:00",
       "hot": true,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15040352?menuid=2",
+      "url": "https://m.gsshop.com/prd/prd.gs?prdid=1127523846&shareType=url_copy",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15040352?menuid=2",
       "via": "https://hotdealmoeum.com/deal/55245"
     },
     {
@@ -79,7 +104,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-28T06:44:00+09:00",
       "hot": false,
-      "url": "https://eomisae.co.kr/os/213399947",
+      "url": "https://www.musinsa.com/products/7843716",
+      "url_kind": "mall",
+      "origin": "https://eomisae.co.kr/os/213399947",
       "via": "https://hotdealmoeum.com/deal/54499"
     },
     {
@@ -98,7 +125,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T23:07:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630668?menuid=599",
+      "url": "https://gift.kakao.com/product/14155017",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630668?menuid=599",
       "via": "https://hotdealmoeum.com/deal/53597"
     },
     {
@@ -117,7 +146,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T22:31:00+09:00",
       "hot": true,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630437?menuid=599",
+      "url": "https://hotdealmoeum.com/deal/54704",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630437?menuid=599",
       "via": "https://hotdealmoeum.com/deal/54704"
     },
     {
@@ -136,7 +167,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T22:01:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630204?menuid=599",
+      "url": "https://hotdealmoeum.com/deal/52501",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630204?menuid=599",
       "via": "https://hotdealmoeum.com/deal/52501"
     },
     {
@@ -155,7 +188,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T21:54:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630169?menuid=599",
+      "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F681412663",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630169?menuid=599",
       "via": "https://hotdealmoeum.com/deal/52503"
     },
     {
@@ -174,8 +209,31 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T21:37:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630057?menuid=599",
+      "url": "https://smartstore.naver.com/jiwoolap/products/13678014190",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630057?menuid=599",
       "via": "https://hotdealmoeum.com/deal/52289"
+    },
+    {
+      "id": "55909",
+      "title": "그린핑거 힘센보습 에센셜 유아로션 300ml 1개",
+      "raw": null,
+      "price": 8300,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-27T21:33:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/55909",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15039949?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/55909"
     },
     {
       "id": "52169",
@@ -193,7 +251,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T20:21:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80629538?menuid=599",
+      "url": "https://hotdealmoeum.com/deal/52169",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80629538?menuid=599",
       "via": "https://hotdealmoeum.com/deal/52169"
     },
     {
@@ -212,7 +272,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T17:15:00+09:00",
       "hot": true,
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752319",
+      "url": "https://hotdealmoeum.com/deal/52823",
+      "url_kind": "info",
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752319",
       "via": "https://hotdealmoeum.com/deal/52823"
     },
     {
@@ -231,7 +293,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T13:51:00+09:00",
       "hot": false,
-      "url": "https://post.malltail.com/hotdeals/view/262388",
+      "url": "https://hotdealmoeum.com/deal/51792",
+      "url_kind": "info",
+      "origin": "https://post.malltail.com/hotdeals/view/262388",
       "via": "https://hotdealmoeum.com/deal/51792"
     },
     {
@@ -250,7 +314,9 @@ window.DEAL_DATA = {
       "note": "반값 행사·선착순",
       "posted_at": "2026-11-27T12:11:00+09:00",
       "hot": true,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625970?menuid=599",
+      "url": "https://naver.me/FAAFKu66",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625970?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51766"
     },
     {
@@ -269,7 +335,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T11:26:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625526?menuid=599",
+      "url": "https://www.wconcept.co.kr/Product/309244063",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625526?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51771"
     },
     {
@@ -288,7 +356,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T11:15:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625403?menuid=599",
+      "url": "https://hotdealmoeum.com/deal/51772",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625403?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51772"
     },
     {
@@ -307,7 +377,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T11:10:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625354?menuid=599",
+      "url": "https://www.11st.co.kr/products/6934024616",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625354?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51774"
     },
     {
@@ -326,7 +398,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T11:01:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625254?menuid=599",
+      "url": "https://smartstore.naver.com/kidsvision/products/13662771565",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625254?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51775"
     },
     {
@@ -345,7 +419,9 @@ window.DEAL_DATA = {
       "note": "블프 임직원특가",
       "posted_at": "2026-11-27T10:25:00+09:00",
       "hot": true,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624882?menuid=599",
+      "url": "https://hotdealmoeum.com/deal/51779",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624882?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51779"
     },
     {
@@ -364,7 +440,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T09:41:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15038405?menuid=2",
+      "url": "https://hotdealmoeum.com/deal/51880",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15038405?menuid=2",
       "via": "https://hotdealmoeum.com/deal/51880"
     },
     {
@@ -383,7 +461,9 @@ window.DEAL_DATA = {
       "note": "선착순 한정",
       "posted_at": "2026-11-27T09:30:00+09:00",
       "hot": true,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624330?menuid=599",
+      "url": "https://brand.naver.com/momorabbitstore/shoppingstory/detail?id=5003137424",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624330?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51780"
     },
     {
@@ -402,7 +482,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-27T00:01:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80623157?menuid=599",
+      "url": "https://s.lotteon.com/NefXRts4S3",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80623157?menuid=599",
       "via": "https://hotdealmoeum.com/deal/51784"
     },
     {
@@ -421,7 +503,9 @@ window.DEAL_DATA = {
       "note": "카드할인 7%",
       "posted_at": "2026-11-26T23:06:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037905?menuid=2",
+      "url": "https://hotdealmoeum.com/deal/49351",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037905?menuid=2",
       "via": "https://hotdealmoeum.com/deal/49351"
     },
     {
@@ -440,7 +524,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-26T23:05:00+09:00",
       "hot": false,
-      "url": "https://eomisae.co.kr/os/213207580",
+      "url": "https://hi.thehyundai.com/product/40B1614690",
+      "url_kind": "mall",
+      "origin": "https://eomisae.co.kr/os/213207580",
       "via": "https://hotdealmoeum.com/deal/49182"
     },
     {
@@ -459,7 +545,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-26T22:13:00+09:00",
       "hot": false,
-      "url": "https://eomisae.co.kr/os/213191249",
+      "url": "https://m.smartstore.naver.com/zavanas/products/5978657692",
+      "url_kind": "mall",
+      "origin": "https://eomisae.co.kr/os/213191249",
       "via": "https://hotdealmoeum.com/deal/48855"
     },
     {
@@ -478,7 +566,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-26T21:57:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037778?menuid=2",
+      "url": "https://hotdealmoeum.com/deal/48931",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037778?menuid=2",
       "via": "https://hotdealmoeum.com/deal/48931"
     },
     {
@@ -497,7 +587,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-26T21:54:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037770?menuid=2",
+      "url": "https://applink.a-bly.com/riq2ff4",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037770?menuid=2",
       "via": "https://hotdealmoeum.com/deal/48811"
     },
     {
@@ -516,7 +608,9 @@ window.DEAL_DATA = {
       "note": "블랙프라이데이 할인",
       "posted_at": "2026-11-26T21:22:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80622014?menuid=599",
+      "url": "https://hotdealmoeum.com/deal/48696",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80622014?menuid=599",
       "via": "https://hotdealmoeum.com/deal/48696"
     },
     {
@@ -535,7 +629,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-11-26T21:20:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037717?menuid=2",
+      "url": "https://hotdealmoeum.com/deal/48822",
+      "url_kind": "info",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037717?menuid=2",
       "via": "https://hotdealmoeum.com/deal/48822"
     },
     {
@@ -554,46 +650,10 @@ window.DEAL_DATA = {
       "note": "초임박 클리어런스",
       "posted_at": "2026-11-26T21:03:00+09:00",
       "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80621871?menuid=599",
+      "url": "https://smartstore.naver.com/enblancskincare/products/13840231381",
+      "url_kind": "mall",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80621871?menuid=599",
       "via": "https://hotdealmoeum.com/deal/48969"
-    },
-    {
-      "id": "48494",
-      "title": "다오 귀돌이 패딩 1+1 남아여아공용",
-      "raw": null,
-      "price": 24820,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "옥션",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-26T20:42:00+09:00",
-      "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/10094499/articles/80621725?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/48494"
-    },
-    {
-      "id": "48551",
-      "title": "네추럴라이즈 키즈 영양제 13종 1개 7960원 2개",
-      "raw": null,
-      "price": 7960,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "food",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-26T20:20:00+09:00",
-      "hot": false,
-      "url": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037606?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/48551"
     }
   ]
 };
