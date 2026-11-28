@@ -5,7 +5,7 @@
 
 - 미리보기: `downloads/kids-hotdeal-preview/preview-desktop.png`, `preview-mobile.png`
   (로고 적용 후: `preview-desktop-v2.png`, `preview-mobile-v2.png`)
-- 데이터 기준: 2026-11-28 12:45 (KST) 수집, 30건 (11/26 ~ 11/28 게시분)
+- 데이터 기준: 2026-11-28 14:32 (KST) 수집, 38건 (11/25 ~ 11/28 게시분)
 
 ## 파일 구성
 
