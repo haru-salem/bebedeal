@@ -64,10 +64,12 @@ kids-hotdeal/
   "categories": [{ "key": "diaper", "label": "기저귀·물티슈" }],
   "deals": [{
     "id": "55681",                       // 수집원 딜 번호 (중복 제거 키)
-    "title": "75g 물티슈 20팩",           // 화면에 보이는 제목
+    "title": "아이러브베베 시그니앙75 오션 물티슈 70매 20팩 캡형 75g",  // 화면에 보이는 제목
     "raw": null,                         // 원문 제목 (정리 전)
-    "price": 16900,                      // 확인된 가격만. 모르면 null
-    "price_label": null,                 // "가격 확인 필요" / "할인 행사"
+    "brand": "아이러브베베",                // 상품 페이지에서 확인해 보완한 브랜드 (있을 때만)
+    "brand_src": "https://item.gmarket.co.kr/Item?goodscode=3094789285",  // 브랜드 확인 근거 (있을 때만)
+    "price": 16900,                      // 숫자 가격을 확인한 딜만 넣는다(없는 딜은 수집 제외)
+    "price_label": null,                 // 가격 옆에 붙는 메모(예: "팩당 845원" 단가 표기)
     "list_price": null,                  // 정가(확인된 경우만)
     "unit": "팩당 845원",                 // 단가 메모
     "seller": "G마켓",
@@ -110,8 +112,15 @@ https://click.linkprice.com/click.php?m={머천트}&a=A100710710&l=9999&l_cd1=3&
 - `--no-affiliate` 로 제휴 링크 없이 직링크만 만들 수 있고,
   `--relink` 는 수집원을 다시 읽지 않고 기존 `deals.json` 의 클릭 링크만 다시 계산합니다.
 
-**가격은 확인된 값만 넣습니다.** 원문이 "가격 확인 필요"·"할인 행사"처럼 숫자를 주지 않으면
-`price: null` + `price_label` 로 남기고 화면에서도 금액 대신 그 문구를 보여줍니다.
+**가격이 없는 딜은 넣지 않습니다.** 원문이 "가격 확인 필요"·"할인 행사"처럼 숫자 가격을 주지 않은
+딜은 수집 결과에서 빼고 화면에도 내보내지 않습니다(2026-11-28 사용자 요청). 제목에 "29,900원→15,650원"
+같은 표기가 있으면 그 값을 판매가로 씁니다.
+
+**제목은 잘리지 않고 그대로 보여 줍니다.** 목록·인기 카드 모두 `text-overflow`/`-webkit-line-clamp` 없이
+여러 줄로 늘어나며, 브랜드가 빠진 짧은 제목(`75g 물티슈 20팩`, 상품코드로 시작하는 제목)은
+상품 페이지의 `<title>`/`og:title` 을 읽어 **같은 상품임이 확인될 때만** 그 제목으로 바꾸고,
+막히는 페이지는 `fetch_deals.py` 의 `VERIFIED_TITLES` 에 확인한 값과 근거 주소를 적어 둡니다.
+확인되지 않은 브랜드는 지어내지 않습니다.
 
 ## 수집 스크립트
 
@@ -121,6 +130,7 @@ python3 fetch_deals.py --days 2 --max 20  # 기간·건수 제한
 python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
 python3 fetch_deals.py --relink            # 기존 deals.json 의 클릭 링크만 다시 계산(수집 없음)
 python3 fetch_deals.py --no-affiliate      # 제휴 링크 없이 상품 직링크만
+python3 fetch_deals.py --brand-budget 12   # 한 번에 브랜드를 확인할 제목 수 상한
 ```
 
 동작: `hotdealmoeum.com` 의 육아 카테고리와 키워드 페이지(`/k/기저귀`, `/k/물티슈` …)를 읽어
