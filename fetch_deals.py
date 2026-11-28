@@ -52,6 +52,19 @@
     읽어 원래 제목의 낱말이 모두 들어 있는(= 같은 상품인) 제목일 때만 그 제목으로 바꾼다.
   - 확인되지 않은 브랜드는 지어내지 않고 제목을 그대로 둔다.
 
+상품 썸네일(thumb)
+  - 각 딜의 실제 상품 페이지(url_direct, 없으면 origin)에서 og:image / twitter:image 같은
+    대표 상품 이미지 URL 을 읽어 thumb 에 넣는다. 이미지 주소는 실제로 받아 보고
+    (Content-Type 이 image/*, 한 변 90px 이상, 가로 배너가 아닌 비율) 통과한 것만 쓴다.
+  - G마켓·옥션·네이버 스마트스토어·무신사처럼 봇 차단(403/429)이 걸리거나, 1x1 트래킹 픽셀·
+    공통 로고·유효하지 않은 URL 이 나오면 thumb 는 null 로 둔다. 다른 상품 이미지를
+    추측해 붙이지 않는다. 화면에서는 null·로드 실패를 카테고리 아이콘으로 대신 보여 준다.
+  - 한 번 확인한 thumb 는 다음 실행에서 그대로 쓴다(--refresh-thumbs 로 다시 확인).
+  - 수집·--relink·--thumbs 어느 경로에서도 thumb 가 함께 갱신된다.
+
+  python3 fetch_deals.py --thumbs                # 수집 없이 기존 deals.json 의 썸네일만 채우기
+  python3 fetch_deals.py --thumbs --refresh-thumbs   # 확인된 썸네일도 다시 확인
+
 주의
   - 사이트 구조가 바뀌면 LIST_BLOCK / META_RE 정규식을 손봐야 한다.
 """
@@ -63,6 +76,7 @@ import html
 import html as _html
 import json
 import re
+import struct
 import sys
 import time
 import urllib.error
@@ -491,6 +505,233 @@ def brand_title(deal_title: str, url: str | None, stats: dict) -> tuple[str | No
     return clean_title(page), page
 
 
+# ── 상품 썸네일 ──────────────────────────────────────────────────────────────
+# 상품 사진이 아닌 og:image 가 나오는 곳(원문 커뮤니티·블로그 글)
+THUMB_NOT_PRODUCT = (
+    "cafe.naver.com", "blog.naver.com", "m.blog.naver.com", "post.naver.com",
+    "eomisae.co.kr", "ppomppu.co.kr", "clien.net", "dealbada.com", "algumon.com",
+    "ruliweb.com", "malltail.com", "hotdealmoeum.com", "dongnemart.com",
+    "instagram.com", "youtube.com", "youtu.be", "tistory.com", "brunch.co.kr",
+    "dcinside.com", "theqoo.net", "82cook.com", "facebook.com", "x.com",
+)
+# 트래킹 픽셀·사이트 공통 이미지로 쓰이는 호스트 / 경로 조각
+THUMB_BAD_IMG_HOSTS = ("shopv.pstatic.net", "google-analytics.com", "googletagmanager.com",
+                       "doubleclick.net", "facebook.com", "t.co")
+THUMB_BAD_IMG_HINTS = ("logo", "/og/", "og_image", "og-img", "noimage", "no_image", "no-img",
+                       "blank.gif", "blank.png", "spacer", "1x1", "pixel", "default_img",
+                       "defaultimg", "placeholder", "favicon")
+THUMB_MIN_SIDE = 90        # 한 변이 90px 미만(아이콘·픽셀)은 상품 사진으로 보지 않는다
+THUMB_RATIO = (0.45, 2.2)  # 가로 배너(사이트 공통 OG 이미지)를 걸러낸다
+THUMB_TIMEOUT = 20
+
+
+def meta_content(body: str, key: str) -> str | None:
+    """<meta property|name="key" content="..."> 값을 속성 순서와 무관하게 읽는다."""
+    k = re.escape(key)
+    for pat in (
+        r'<meta[^>]+(?:property|name|itemprop)\s*=\s*["\']' + k + r'["\'][^>]*?content\s*=\s*["\']([^"\']*)["\']',
+        r'<meta[^>]+content\s*=\s*["\']([^"\']*)["\'][^>]*?(?:property|name|itemprop)\s*=\s*["\']' + k + r'["\']',
+    ):
+        m = re.search(pat, body, re.I)
+        if m and m.group(1).strip():
+            return html.unescape(m.group(1).strip())
+    return None
+
+
+def link_href(body: str, rel: str) -> str | None:
+    """<link rel="rel ..." href="..."> 주소."""
+    r = re.escape(rel)
+    for pat in (
+        r'<link[^>]+rel\s*=\s*["\'][^"\']*' + r + r'[^"\']*["\'][^>]*?href\s*=\s*["\']([^"\']+)["\']',
+        r'<link[^>]+href\s*=\s*["\']([^"\']+)["\'][^>]*?rel\s*=\s*["\'][^"\']*' + r + r'[^"\']*["\']',
+    ):
+        m = re.search(pat, body, re.I)
+        if m:
+            return html.unescape(m.group(1).strip())
+    return None
+
+
+def jsonld_images(body: str) -> list[str]:
+    """구조화 데이터(application/ld+json)의 image 값. (og 태그가 없는 상점 대비)"""
+    out = []
+    for block in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', body, re.S | re.I):
+        for pat in (r'"image"\s*:\s*"([^"]+)"',
+                    r'"image"\s*:\s*\[\s*"([^"]+)"',
+                    r'"image"\s*:\s*\[?\s*\{[^}]*?"url"\s*:\s*"([^"]+)"',
+                    r'"thumbnailUrl"\s*:\s*"([^"]+)"'):
+            out += re.findall(pat, block, re.I)
+    return out
+
+
+def thumb_img_bad(url: str) -> bool:
+    low = url.lower()
+    host = host_of(url)
+    if any(host == h or host.endswith("." + h) for h in THUMB_BAD_IMG_HOSTS):
+        return True
+    return any(h in low for h in THUMB_BAD_IMG_HINTS)
+
+
+def norm_img_url(raw: str, page_url: str) -> str | None:
+    """대표 이미지 주소를 절대 http(s) 주소로 다듬는다. 쓸 수 없는 값은 None."""
+    u = html.unescape((raw or "").strip().strip("'\""))
+    if not u or u.startswith("data:"):
+        return None
+    if u.startswith("//"):
+        u = "https:" + u
+    elif not u.lower().startswith(("http://", "https://")):
+        u = urllib.parse.urljoin(page_url, u)
+    p = urllib.parse.urlparse(u)
+    if p.scheme not in ("http", "https") or not p.netloc:
+        return None
+    return u
+
+
+def thumb_candidates(body: str, page_url: str) -> list[str]:
+    """상품 페이지 HTML → 대표 이미지 후보(og:image → twitter:image → image_src → JSON-LD)."""
+    raw = []
+    for key in ("og:image", "og:image:url", "og:image:secure_url",
+                "twitter:image", "twitter:image:src"):
+        v = meta_content(body, key)
+        if v:
+            raw.append(v)
+    v = link_href(body, "image_src")
+    if v:
+        raw.append(v)
+    raw += jsonld_images(body)
+    out, seen = [], set()
+    for u in raw:
+        n = norm_img_url(u, page_url)
+        if n and n not in seen and not thumb_img_bad(n):
+            seen.add(n)
+            out.append(n)
+    return out
+
+
+def img_size(head: bytes) -> tuple[int, int] | None:
+    """이미지 앞부분 바이트에서 (가로, 세로)를 읽는다. PNG·JPEG·GIF·WebP."""
+    if head[:8] == b"\x89PNG\r\n\x1a\n":
+        w, h = struct.unpack(">II", head[16:24])
+        return int(w), int(h)
+    if head[:6] in (b"GIF87a", b"GIF89a"):
+        w, h = struct.unpack("<HH", head[6:10])
+        return int(w), int(h)
+    if head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+        kind = head[12:16]
+        if kind == b"VP8X":
+            w = 1 + int.from_bytes(head[24:27], "little")
+            h = 1 + int.from_bytes(head[27:30], "little")
+            return w, h
+        if kind == b"VP8 ":
+            i = head.find(b"\x9d\x01\x2a", 16)
+            if i > 0:
+                w, h = struct.unpack("<HH", head[i + 3:i + 7])
+                return w & 0x3FFF, h & 0x3FFF
+        if kind == b"VP8L" and len(head) > 25:
+            b = int.from_bytes(head[21:25], "little")
+            return (b & 0x3FFF) + 1, ((b >> 14) & 0x3FFF) + 1
+        return None
+    if head[:2] == b"\xff\xd8":  # JPEG: SOF 마커 찾기
+        i = 2
+        while i < len(head) - 9:
+            if head[i] != 0xFF:
+                i += 1
+                continue
+            m = head[i + 1]
+            if m in (0xD8, 0xD9) or 0xD0 <= m <= 0xD7:
+                i += 2
+                continue
+            ln = struct.unpack(">H", head[i + 2:i + 4])[0]
+            if m in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                h, w = struct.unpack(">HH", head[i + 5:i + 9])
+                return int(w), int(h)
+            i += 2 + ln
+        return None
+    return None
+
+
+def probe_image(url: str, referer: str | None = None, timeout: int = 12) -> tuple[int, int] | None:
+    """이미지 주소를 실제로 받아 보고 상품 사진으로 쓸 만한지 확인한다.
+
+    Content-Type 이 image/* 이고, 한 변이 THUMB_MIN_SIDE 이상이며, 가로 배너가 아닌
+    비율일 때만 (가로, 세로)를 돌려준다. Referer 를 막는 CDN 을 위해 한 번은 Referer 없이 재시도.
+    """
+    headers = [{"User-Agent": UA, "Accept": "image/*,*/*"}]
+    if referer:
+        headers[0]["Referer"] = referer
+    for hdr in headers + [{"User-Agent": UA, "Accept": "image/*,*/*"}]:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=hdr),
+                                        timeout=timeout) as r:
+                ctype = (r.headers.get("Content-Type") or "").lower()
+                if not ctype.startswith("image/"):
+                    return None
+                head = r.read(65536)
+        except (urllib.error.URLError, TimeoutError, ValueError):
+            continue
+        dim = img_size(head)
+        if not dim:
+            return None
+        w, h = dim
+        if w < THUMB_MIN_SIDE or h < THUMB_MIN_SIDE:
+            return None
+        ratio = w / h if h else 0
+        if not THUMB_RATIO[0] <= ratio <= THUMB_RATIO[1]:
+            return None
+        return w, h
+    return None
+
+
+def page_html(url: str, timeout: int = THUMB_TIMEOUT, wait: float = 3.0) -> str | None:
+    """상품 페이지 HTML. 429·503 은 잠깐 쉬었다 한 번 더 시도한다."""
+    for attempt in range(2):
+        try:
+            return fetch(url, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt == 0:
+                time.sleep(wait)
+                continue
+            raise
+    return None
+
+
+def find_thumb(deal: dict, prev: dict, stats: dict, refresh: bool = False) -> str | None:
+    """딜의 상품 페이지에서 대표 상품 이미지를 확인해 돌려준다(확인 못 하면 None).
+
+    prev 에 이미 확인한 thumb 가 있으면 그대로 쓴다(refresh=True 면 다시 확인).
+    """
+    if prev.get("thumb") and not refresh:
+        stats["thumb_kept"] = stats.get("thumb_kept", 0) + 1
+        return prev["thumb"]
+    pages = []
+    for u in (deal.get("url_direct"), deal.get("origin")):
+        if not u or not str(u).lower().startswith("http") or u in pages:
+            continue
+        host = host_of(u)
+        if any(host == h or host.endswith("." + h) for h in THUMB_NOT_PRODUCT):
+            continue
+        pages.append(u)
+    for page in pages:
+        try:
+            body = page_html(page)
+        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+            stats["thumb_blocked"] = stats.get("thumb_blocked", 0) + 1
+            print(f"  · {deal.get('id')} 썸네일: 상품 페이지를 못 읽음"
+                  f"({getattr(e, 'code', None) or type(e).__name__}) {page[:70]}")
+            continue
+        if not body:
+            continue
+        for cand in thumb_candidates(body, page)[:3]:
+            dim = probe_image(cand, referer=page)
+            if dim:
+                stats["thumb_ok"] = stats.get("thumb_ok", 0) + 1
+                print(f"  · {deal.get('id')} 썸네일 {dim[0]}×{dim[1]} ← {cand[:90]}")
+                return cand
+        stats["thumb_unverified"] = stats.get("thumb_unverified", 0) + 1
+        print(f"  · {deal.get('id')} 썸네일: 대표 이미지 후보가 검증을 통과하지 못함 {page[:70]}")
+    stats["thumb_none"] = stats.get("thumb_none", 0) + 1
+    return None
+
+
 def categorize(title: str, seller: str = "", source: str = "") -> str:
     body = f"{title} {seller}"
     for key, words in CAT_RULES:
@@ -732,6 +973,13 @@ def resolve_source_url(deal_id: str) -> str | None:
     return None
 
 
+def print_thumb_stats(deals: list[dict], stats: dict) -> None:
+    have = sum(1 for d in deals if d.get("thumb"))
+    print(f"썸네일: 확보 {have}건 · 대체 아이콘 {len(deals) - have}건 "
+          f"(새로 확인 {stats.get('thumb_ok', 0)} · 못 읽은 페이지 {stats.get('thumb_blocked', 0)} · "
+          f"검증 실패 {stats.get('thumb_unverified', 0)})")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="육아 핫딜 수집 → deals.json")
     ap.add_argument("--days", type=int, default=3, help="최근 며칠치를 남길지 (기본 3)")
@@ -751,6 +999,12 @@ def main() -> int:
                     help="수집 없이 기존 deals.json 의 클릭 링크만 다시 계산한다(제휴 링크 반영)")
     ap.add_argument("--audit", action="store_true",
                     help="기존 deals.json 의 가격을 전수 검사한다(1,000원 미만·단가 오인식)")
+    ap.add_argument("--thumbs", action="store_true",
+                    help="수집하지 않고 기존 deals.json 의 상품 썸네일(thumb)만 채운다")
+    ap.add_argument("--refresh-thumbs", action="store_true",
+                    help="이미 확인한 thumb 도 상품 페이지에서 다시 확인한다")
+    ap.add_argument("--thumb-budget", type=int, default=30,
+                    help="한 번에 썸네일을 새로 확인할 딜 수 상한 (기본 30)")
     args = ap.parse_args()
 
     now = datetime.now(KST)
@@ -779,6 +1033,8 @@ def main() -> int:
         deals = []
         wrapped = 0
         dropped = 0
+        tstats: dict = {}
+        thumb_budget = args.thumb_budget
         for d in old_doc.get("deals", []):
             why = unit_price_reason(d.get("price"), d.get("price_label") or "",
                                     d.get("raw") or d.get("title") or "")
@@ -790,10 +1046,20 @@ def main() -> int:
             links = deal_links(d["id"], src, d.get("url_kind"), merchants)
             wrapped += 1 if links["affiliate"] else 0
             d.update(links)
+            # 썸네일도 함께 갱신한다(이미 확인한 값은 그대로, 새로 확인할 때만 예산을 쓴다)
+            prev_thumb = d.get("thumb")
+            if prev_thumb and not args.refresh_thumbs:
+                d["thumb"] = prev_thumb
+            elif thumb_budget > 0:
+                thumb_budget -= 1
+                d["thumb"] = find_thumb(d, {}, tstats)
+            else:
+                d["thumb"] = prev_thumb
             deals.append(d)
         old_doc["deals"] = deals
         bad = check_links(deals)
         print(f"링크 재계산 {len(deals)}건 · 제휴 링크 {wrapped}건 · 가격 없음 제외 {dropped}건")
+        print_thumb_stats(deals, tstats)
         if args.dry_run:
             for d in deals:
                 print(f"  {d['id']} [{d.get('merchant') or d['url_kind']}] {d['seller']} → {d['url']}")
@@ -806,6 +1072,41 @@ def main() -> int:
                 encoding="utf-8")
         print(f"저장: {args.out}")
         return 0 if not bad else 1
+
+    # --thumbs: 수집 없이 기존 deals.json 의 상품 썸네일만 채운다
+    if args.thumbs:
+        if not existing:
+            print("! --thumbs 할 기존 deals.json 이 없다", file=sys.stderr)
+            return 1
+        old_doc = json.loads(args.out.read_text(encoding="utf-8"))
+        tstats: dict = {}
+        budget = args.thumb_budget
+        for d in old_doc.get("deals", []):
+            prev_thumb = d.get("thumb")
+            if prev_thumb and not args.refresh_thumbs:
+                print(f"  · {d['id']} 썸네일 유지")
+                continue
+            if budget <= 0:
+                d["thumb"] = prev_thumb
+                break
+            budget -= 1
+            d["thumb"] = find_thumb(d, {} if args.refresh_thumbs else d, tstats)
+            time.sleep(args.sleep)
+        if args.dry_run:
+            for d in old_doc.get("deals", []):
+                print(f"  {d['id']} {d.get('thumb') or '—'}")
+            print_thumb_stats(old_doc.get("deals", []), tstats)
+            return 0
+        args.out.write_text(json.dumps(old_doc, ensure_ascii=False, indent=2) + "\n",
+                            encoding="utf-8")
+        if not args.nojs:
+            args.out.with_suffix(".js").write_text(
+                "// 자동 생성: deals.json → window.DEAL_DATA (file:// 에서도 열리도록)\n"
+                "window.DEAL_DATA = " + json.dumps(old_doc, ensure_ascii=False, indent=2) + ";\n",
+                encoding="utf-8")
+        print_thumb_stats(old_doc.get("deals", []), tstats)
+        print(f"저장: {args.out}")
+        return 0
 
     # --audit: 수집 없이 기존 deals.json 의 가격만 전수 검사한다
     if args.audit:
@@ -845,6 +1146,7 @@ def main() -> int:
     stats = {"mall": 0, "info": 0, "reused": 0, "no_price": 0, "brand_fixed": 0}
     budget = args.link_budget
     brand_budget = args.brand_budget
+    thumb_budget = args.thumb_budget
     for did, r in sorted(found.items(), key=lambda kv: kv[1]["posted_at"], reverse=True)[: args.max]:
         prev = existing.get(did, {})
         price, label = parse_price(r["price_text"])
@@ -889,6 +1191,15 @@ def main() -> int:
                     print(f"  · {did} 상품 링크 없음({why}) → 공개 정보 페이지")
             else:
                 url, url_kind = None, None
+
+        # 썸네일: 이미 확인한 값은 그대로, 새로 확인할 때만 예산을 쓴다
+        if prev.get("thumb") and not args.refresh_thumbs:
+            thumb = prev["thumb"]
+        elif thumb_budget > 0:
+            thumb_budget -= 1
+            thumb = find_thumb({"id": did, "url_direct": url, "origin": origin}, {}, stats)
+        else:
+            thumb = prev.get("thumb")
 
         links = deal_links(did, url, url_kind, merchants)
         if links["url_kind"] == "mall":
@@ -947,6 +1258,7 @@ def main() -> int:
             "merchant": links["merchant"],
             "origin": origin,
             "via": f"{BASE}/deal/{did}",
+            "thumb": thumb,
         }
         if brand:
             deal["brand"] = brand
@@ -979,6 +1291,7 @@ def main() -> int:
     }
 
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
+    print_thumb_stats(deals, stats)
     if stats["no_price"]:
         print(f"가격 없는 딜 {stats['no_price']}건은 목록에서 제외했다")
     if stats.get("unit_suspect"):

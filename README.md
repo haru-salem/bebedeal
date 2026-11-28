@@ -32,9 +32,9 @@ kids-hotdeal/
 |---|---|
 | 헤더 | 사이트 이름, 최종 업데이트 시각, 검색(단축키 `/`), 다크/라이트 토글 |
 | 요약 | 전체 건수와 카테고리별 건수, 출처 수 |
-| 인기 카드 | `hot: true` 인 딜 6개 (최근 등록·가격 인하 폭 기준으로 골라 표시) |
+| 인기 카드 | `hot: true` 인 딜 6개 (최근 등록·가격 인하 폭 기준으로 골라 표시). 왼쪽에 상품 썸네일 |
 | 필터 | 카테고리 탭(건수 표시) + 출처 칩 + 정렬(최신순·가격 낮은순) |
-| 목록 | 번호 · 카테고리 뱃지 · 제목 · 판매처/단가 · 출처/등록시각 · 가격 |
+| 목록 | 번호 · 카테고리 뱃지 · 상품 썸네일 · 제목 · 판매처/단가 · 출처/등록시각 · 가격 |
 | 푸터 | 수집 구간, 데이터 주의사항, 출처 표기 |
 
 ### 출처·판매처 로고
@@ -83,10 +83,27 @@ kids-hotdeal/
     "affiliate": "linkprice",                     // 링크프라이스 제휴 링크를 건 경우, 아니면 null
     "merchant": "gmarket",                        // 링크프라이스 머천트 ID (제휴 링크일 때만)
     "origin": "https://eomisae.co.kr/rt/213427361",  // 원문 커뮤니티 게시물(참고용, 클릭 링크 아님)
+    "thumb": "https://asset.m-gs.kr/prod/1127523846/1/550",  // 상품 대표 이미지(확인 못 하면 null)
     "via": "https://hotdealmoeum.com/deal/55681"     // 수집 경로(추적용)
   }]
 }
 ```
+
+## 상품 썸네일(thumb)
+
+딜마다 상품 사진을 작게(목록 52×52, 인기 카드 44×44) 보여 줍니다.
+
+- 출처: 각 딜의 **상품 페이지**(`url_direct`, 없으면 `origin`)의 `og:image` / `twitter:image` /
+  `image_src` / 구조화 데이터(JSON-LD) 이미지.
+- 검증: 이미지 주소를 실제로 받아 **`Content-Type: image/*`, 한 변 90px 이상, 가로 배너가 아닌 비율**
+  을 통과한 것만 씁니다. 1×1 트래킹 픽셀·사이트 공통 로고·기본 이미지는 버립니다.
+- **확인하지 못하면 `null`** 입니다. G마켓·옥션·네이버 스마트스토어·무신사·에이블리 등
+  봇 차단(403/429)이 걸리는 판매처, 11번가처럼 응답이 오지 않는 곳은 그대로 `null` 로 두고
+  다른 상품 이미지를 추측해 붙이지 않습니다.
+- 화면은 `thumb` 가 `null` 이거나 이미지 로드에 실패(`onerror`)하면 **카테고리 아이콘**
+  (기저귀·물티슈 🧻 / 분유·이유식 🍼 / 의류·신발 👕 / 장난감·용품 🧸)으로 대신해 엑박이 보이지 않습니다.
+- 이미지는 판매처 CDN 에서 직접 불러오므로 `referrerpolicy="no-referrer"`, `loading="lazy"` 를 씁니다.
+- 한 번 확인한 값은 다음 실행에서 재사용하고, `--refresh-thumbs` 로 다시 확인합니다.
 
 ## 제휴 링크(링크프라이스)
 
@@ -137,6 +154,8 @@ python3 fetch_deals.py --days 2 --max 20  # 기간·건수 제한
 python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
 python3 fetch_deals.py --relink            # 기존 deals.json 의 클릭 링크만 다시 계산(수집 없음)
 python3 fetch_deals.py --audit             # 기존 deals.json 가격 전수 검사(단가 오인식·1,000원 미만)
+python3 fetch_deals.py --thumbs            # 수집 없이 기존 deals.json 의 상품 썸네일만 채우기
+python3 fetch_deals.py --thumbs --refresh-thumbs   # 확인된 썸네일도 다시 확인
 python3 fetch_deals.py --no-affiliate      # 제휴 링크 없이 상품 직링크만
 python3 fetch_deals.py --brand-budget 12   # 한 번에 브랜드를 확인할 제목 수 상한
 ```
