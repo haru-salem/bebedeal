@@ -110,7 +110,7 @@ footer .srcs img.logoimg,footer .srcs svg.logoimg{width:12px; height:12px; borde
 .hot-card .cat{font-size:11px; font-weight:700; color:var(--brand-ink); background:var(--brand-soft);
   border-radius:6px; padding:2px 7px; align-self:flex-start}
 .hot-card .t{font-size:13.5px; font-weight:650; line-height:1.35; letter-spacing:-.02em;
-  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+  display:block; word-break:keep-all; overflow-wrap:anywhere}
 .hot-card .b{display:flex; align-items:baseline; gap:7px; margin-top:auto}
 .hot-card .p{font-size:16px; font-weight:800; color:var(--price); letter-spacing:-.03em; font-variant-numeric:tabular-nums}
 .hot-card .p small{font-size:11px; font-weight:600; margin-left:1px}
@@ -163,8 +163,8 @@ html[data-theme="dark"] .badge[data-cat="food"]{color:#ffcf8a; background:#33260
 html[data-theme="dark"] .badge[data-cat="cloth"]{color:#d3b6f7; background:#2a1e3a; border-color:#3d2b52}
 html[data-theme="dark"] .badge[data-cat="toy"]{color:#8fe0c2; background:#12302a; border-color:#1c453c}
 .row .main{min-width:0}
-.row .tit{font-size:13.5px; color:var(--ink); letter-spacing:-.02em;
-  overflow:hidden; text-overflow:ellipsis; white-space:nowrap; display:block}
+.row .tit{font-size:13.5px; color:var(--ink); letter-spacing:-.02em; display:block;
+  white-space:normal; overflow-wrap:anywhere; word-break:keep-all; line-height:1.4}
 .row>a:hover .tit{color:var(--brand-ink); text-decoration:underline; text-underline-offset:2px}
 .row .flags{display:inline-flex; gap:4px; margin-left:6px; vertical-align:1px}
 .flag{font-size:9.5px; font-weight:700; letter-spacing:0; border-radius:4px; padding:1px 4px; white-space:nowrap}
@@ -234,8 +234,8 @@ footer .srcs span{font-size:10.5px; color:var(--ink-3); border:1px solid var(--l
   .chip{padding:3px 8px 3px 6px}
   .section-head{margin:16px 0 8px}
   .row .badge{font-size:10px; min-width:68px}
-  .row .tit{white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
-    font-size:13px; line-height:1.35; grid-area:title}
+  .row .tit{white-space:normal; font-size:13px; line-height:1.38; grid-area:title;
+    word-break:keep-all; overflow-wrap:anywhere}
   .row .pricebox{grid-row:1 / span 2}
   .row .unit{display:none}
   footer{padding:18px 0 32px}

@@ -38,9 +38,18 @@
   - url 에 제휴 링크, url_direct 에 원래 직링크, merchant 에 머천트 ID 를 남긴다.
   - --relink 로 수집 없이 기존 deals.json 의 링크만 다시 계산할 수 있다.
 
+가격
+  - 가격은 수집 시점 값이다. '가격 확인 필요'/'할인 행사' 처럼 **숫자 가격을 확인하지 못한 딜은
+    수집 결과에서 뺀다**(2026-11-28 사용자 요청). 값을 지어내지 않는다.
+  - 제목에 '29,900원→15,650원' 처럼 정가/판매가가 적혀 있으면 그 값을 판매가로 쓴다.
+
+브랜드 보완
+  - '75g 물티슈 20팩' 처럼 브랜드 없이 짧은 제목은, ① VERIFIED_TITLES 에 적어 둔
+    실제 상품 페이지 확인값이 있으면 그것을 쓰고, ② 없으면 상품 직링크의 <title>/og:title 을
+    읽어 원래 제목의 낱말이 모두 들어 있는(= 같은 상품인) 제목일 때만 그 제목으로 바꾼다.
+  - 확인되지 않은 브랜드는 지어내지 않고 제목을 그대로 둔다.
+
 주의
-  - 가격은 수집 시점 값이다. '가격 확인 필요'/'할인 행사' 처럼 숫자가 없는 딜은
-    price 를 null 로 두고 price_label 에 원문 표기를 그대로 담는다(값을 지어내지 않는다).
   - 사이트 구조가 바뀌면 LIST_BLOCK / META_RE 정규식을 손봐야 한다.
 """
 
@@ -298,6 +307,111 @@ def clean_title(title: str) -> str:
     return t[:90] or title[:90]
 
 
+# ── 브랜드 보완 ──────────────────────────────────────────────────────────────
+# 실제 상품 페이지에서 확인한 제목 (브랜드가 빠져 있던 딜). 확인한 날짜와 근거를 함께 적는다.
+VERIFIED_TITLES = {
+    # G마켓 상품 3094789285, 상품명 '시그니앙75 오션 70매 20팩 캡형 75g 고평량 엠보 아기물티슈',
+    # 상품정보 브랜드 '아이러브베베' (2026-11-28 확인, 판매가 16,900원이 수집가와 같다)
+    "55681": {
+        "title": "아이러브베베 시그니앙75 오션 물티슈 70매 20팩 캡형 75g",
+        "brand": "아이러브베베",
+        "brand_src": "https://item.gmarket.co.kr/Item?goodscode=3094789285",
+    },
+    # 제목이 상품코드(NJ3NS62A)로 시작해 브랜드가 빠져 있던 딜. 29CM 상품 페이지와
+    # G마켓 상품정보(브랜드 '노스페이스')에서 같은 상품임을 확인 (2026-11-28)
+    "45339": {
+        "title": "노스페이스 NJ3NS62A 남성 엘도라 EX 온볼 패딩 자켓 BLACK 12만원대",
+        "brand": "노스페이스",
+        "brand_src": "https://www.29cm.co.kr/products/4374121",
+    },
+}
+
+# 브랜드 없이 짧은 제목 판별용: 이런 낱말로 시작하면 브랜드가 빠진 것으로 본다.
+GENERIC_HEADS = (
+    "물티슈", "기저귀", "분유", "이유식", "양말", "모자", "부츠", "패딩", "실내화",
+    "가디건", "유산균", "영양제", "간식", "도마", "벽보", "트롤리", "정리함",
+    "칫솔", "수세미", "핫팩", "물놀이", "장난감", "블록", "인형", "젖병", "쪽쪽이",
+)
+AGE_PREFIX = ("아기", "유아", "신생아", "아동", "키즈", "베이비", "어린이")
+SPEC_HEAD_RE = re.compile(r"^\s*\d+(?:\.\d+)?\s*(?:g|kg|ml|l|매|개|팩|봉|정|입|cm|mm|호|%)", re.I)
+SKU_HEAD_RE = re.compile(r"^\s*[A-Z]{1,3}\d[A-Z0-9-]{4,}\b")  # NJ3NS62A 처럼 상품코드로 시작
+OG_TITLE_RE = re.compile(
+    r'<meta[^>]+(?:property|name)=["\']og:title["\'][^>]*content=["\']([^"\']*)["\']', re.I)
+OG_TITLE_RE_REV = re.compile(
+    r'<meta[^>]+content=["\']([^"\']*)["\'][^>]*(?:property|name)=["\']og:title["\']', re.I)
+HTML_TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
+BLOCKED_TITLE_HINT = ("Just a moment", "Access Denied", "Sign in", "로그인", "에러",
+                      "봇 확인", "자동화", "쇼핑을 바꾸는 쇼핑")
+
+
+def needs_brand(title: str) -> bool:
+    """'75g 물티슈 20팩' 처럼 브랜드 없이 규격·일반명으로 시작하는 제목인지."""
+    t = (title or "").strip()
+    if not t:
+        return False
+    if SPEC_HEAD_RE.match(t):
+        return True
+    if SKU_HEAD_RE.match(t):  # 상품코드만 앞에 붙어 브랜드가 빠진 제목
+        return True
+    head = t.split()[0]
+    for p in AGE_PREFIX:
+        if head.startswith(p) and len(head) > len(p):
+            head = head[len(p):]
+            break
+    return any(head.startswith(g) for g in GENERIC_HEADS)
+
+
+def key_tokens(text: str) -> list[str]:
+    return [w for w in re.findall(r"[0-9A-Za-z가-힣]+", text or "") if len(w) >= 2]
+
+
+def same_product(deal_title: str, page_title: str) -> bool:
+    """원래 제목의 낱말이 상품 페이지 제목에 모두 들어 있는지(같은 상품인지) 확인한다."""
+    toks = key_tokens(deal_title)
+    return bool(toks) and all(t in page_title for t in toks)
+
+
+def product_page_title(url: str, timeout: int = 20) -> str | None:
+    """상품 페이지의 og:title / <title>. 막히면 공개 리더(r.jina.ai)로 한 번 더 시도한다."""
+    bodies = []
+    try:
+        bodies.append(fetch(url, timeout=timeout))
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        pass
+    if not bodies:
+        body = read_reader(url)
+        if body:
+            bodies.append(body)
+    for body in bodies:
+        if body.startswith("Title: "):  # 리더 결과
+            t = body.split("\n", 1)[0][len("Title: "):].strip()
+        else:
+            m = OG_TITLE_RE.search(body) or OG_TITLE_RE_REV.search(body)
+            t = m.group(1) if m else ""
+            if not t:
+                mt = HTML_TITLE_RE.search(body)
+                t = mt.group(1) if mt else ""
+            t = html.unescape(re.sub(r"\s+", " ", t)).strip()
+        if not t or any(h in t for h in BLOCKED_TITLE_HINT):
+            continue
+        return t
+    return None
+
+
+def brand_title(deal_title: str, url: str | None, stats: dict) -> tuple[str | None, str | None]:
+    """(보완한 제목, 근거 페이지 제목). 같은 상품임이 확인될 때만 제목을 바꾼다."""
+    if not url:
+        return None, None
+    page = product_page_title(url)
+    if not page:
+        stats["brand_unread"] = stats.get("brand_unread", 0) + 1
+        return None, None
+    if not same_product(deal_title, page):
+        stats["brand_mismatch"] = stats.get("brand_mismatch", 0) + 1
+        return None, page
+    return clean_title(page), page
+
+
 def categorize(title: str, seller: str = "", source: str = "") -> str:
     body = f"{title} {seller}"
     for key, words in CAT_RULES:
@@ -549,6 +663,8 @@ def main() -> int:
     ap.add_argument("--sleep", type=float, default=0.4, help="요청 간 대기(초)")
     ap.add_argument("--link-budget", type=int, default=40,
                     help="한 번에 새로 확인할 원문 링크 수 상한 (기본 40)")
+    ap.add_argument("--brand-budget", type=int, default=12,
+                    help="한 번에 상품 페이지로 브랜드를 확인할 제목 수 상한 (기본 12)")
     ap.add_argument("--stats", action="store_true", help="링크 해석 통계를 출력한다")
     ap.add_argument("--no-affiliate", action="store_true",
                     help="링크프라이스 제휴 링크로 감싸지 않는다")
@@ -581,7 +697,11 @@ def main() -> int:
         old_doc = json.loads(args.out.read_text(encoding="utf-8"))
         deals = []
         wrapped = 0
+        dropped = 0
         for d in old_doc.get("deals", []):
+            if not d.get("price"):  # 숫자 가격 없는 딜은 내보내지 않는다
+                dropped += 1
+                continue
             src = d.get("url_direct") or (d.get("url") if d.get("url_kind") == "mall" else None)
             links = deal_links(d["id"], src, d.get("url_kind"), merchants)
             wrapped += 1 if links["affiliate"] else 0
@@ -589,7 +709,7 @@ def main() -> int:
             deals.append(d)
         old_doc["deals"] = deals
         bad = check_links(deals)
-        print(f"링크 재계산 {len(deals)}건 · 제휴 링크 {wrapped}건")
+        print(f"링크 재계산 {len(deals)}건 · 제휴 링크 {wrapped}건 · 가격 없음 제외 {dropped}건")
         if args.dry_run:
             for d in deals:
                 print(f"  {d['id']} [{d.get('merchant') or d['url_kind']}] {d['seller']} → {d['url']}")
@@ -627,8 +747,9 @@ def main() -> int:
 
     # 3) 원문 링크 + 구매 링크 + 정리
     deals = []
-    stats = {"mall": 0, "info": 0, "reused": 0}
+    stats = {"mall": 0, "info": 0, "reused": 0, "no_price": 0, "brand_fixed": 0}
     budget = args.link_budget
+    brand_budget = args.brand_budget
     for did, r in sorted(found.items(), key=lambda kv: kv[1]["posted_at"], reverse=True)[: args.max]:
         prev = existing.get(did, {})
         price, label = parse_price(r["price_text"])
@@ -636,6 +757,12 @@ def main() -> int:
         if t_price and (price is None or t_price < price):  # 제목에 '정가→판매가'가 있으면 그쪽이 실제 판매가
             price, label = t_price, None
         list_price = prev.get("list_price") or t_list
+
+        # 숫자 가격을 확인하지 못한 딜(가격 확인 필요·할인 행사 등)은 목록에서 뺀다.
+        if not price or price <= 0:
+            stats["no_price"] += 1
+            print(f"  · {did} 가격 없음('{r['price_text']}') → 제외")
+            continue
 
         origin = prev.get("origin") or resolve_source_url(did)
         if not prev.get("origin") and origin:
@@ -668,9 +795,28 @@ def main() -> int:
         else:
             stats["info"] += 1
 
+        # 제목: ① 확인해 둔 상품 페이지 제목 → ② 기존에 손본 제목 → ③ 원문 제목
+        fixed = VERIFIED_TITLES.get(did)
+        title = fixed["title"] if fixed else (prev.get("title") or clean_title(r["title"]))
+        brand = (fixed or {}).get("brand") or prev.get("brand")
+        brand_src = (fixed or {}).get("brand_src") or prev.get("brand_src")
+        # 브랜드가 빠진 짧은 제목은 상품 페이지 제목으로 보완한다(같은 상품임이 확인될 때만).
+        if not fixed and not brand and brand_budget > 0 and needs_brand(title):
+            brand_budget -= 1
+            new_title, page_title = brand_title(title, links["url_direct"], stats)
+            if new_title and new_title != title:
+                print(f"  · {did} 브랜드 보완: '{title}' → '{new_title}'")
+                title = new_title
+                brand_src = links["url_direct"]
+                stats["brand_fixed"] += 1
+            elif page_title:
+                print(f"  · {did} 다른 상품으로 보여 제목을 그대로 둠: '{title}' ≠ '{page_title[:60]}'")
+            else:
+                print(f"  · {did} 상품 페이지를 읽지 못해 제목을 그대로 둠: '{title}'")
+
         deal = {
             "id": did,
-            "title": prev.get("title") or clean_title(r["title"]),
+            "title": title,
             "raw": prev.get("raw") or (r["title"] if r["title"] != clean_title(r["title"]) else None),
             "price": price,
             "price_label": label,
@@ -692,8 +838,13 @@ def main() -> int:
             "origin": origin,
             "via": f"{BASE}/deal/{did}",
         }
+        if brand:
+            deal["brand"] = brand
+        if brand_src:
+            deal["brand_src"] = brand_src
         deals.append(deal)
 
+    deals = [d for d in deals if d.get("price")]  # 숫자 가격 없는 딜은 내보내지 않는다
     if not deals:
         print("원문 링크를 하나도 확인하지 못했다.", file=sys.stderr)
         return 1
@@ -712,9 +863,13 @@ def main() -> int:
     }
 
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
+    if stats["no_price"]:
+        print(f"가격 없는 딜 {stats['no_price']}건은 목록에서 제외했다")
     if args.stats:
         print(f"링크: 상품 {stats['mall']}건(제휴 {stats.get('affiliate', 0)}건) · "
               f"정보페이지 {stats['info']}건 · 재사용 {stats['reused']}건")
+        print(f"브랜드 보완 {stats['brand_fixed']}건 · 상품 페이지 못 읽음 {stats.get('brand_unread', 0)}건 · "
+              f"다른 상품 {stats.get('brand_mismatch', 0)}건")
     if args.dry_run:
         for d in deals:
             print(f"  {d['id']} [{d.get('merchant') or d['url_kind']}] {d['seller']} {d['cat']} "
