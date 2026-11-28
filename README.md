@@ -1,0 +1,130 @@
+# 베베딜 · 육아 핫딜 모음
+
+뽐뿌·맘스홀릭·맘이베베·어미새 같은 커뮤니티 핫딜 게시판에 올라온 **0~36개월 육아용품 딜**만 모아
+한 화면에서 훑어볼 수 있게 만든 정적 웹페이지입니다. 빌드 도구 없이 `index.html` 하나로 열립니다.
+
+- 미리보기: `downloads/kids-hotdeal-preview/preview-desktop.png`, `preview-mobile.png`
+  (로고 적용 후: `preview-desktop-v2.png`, `preview-mobile-v2.png`)
+- 데이터 기준: 2026-11-28 11:35 (KST) 수집, 24건 (11/25 ~ 11/28 게시분)
+
+## 파일 구성
+
+```
+kids-hotdeal/
+├─ index.html                 화면 (HTML + CSS + JS 한 파일, 외부 CDN 없음)
+├─ deals.json                 딜 데이터 (사이트가 fetch 로도 읽을 수 있는 원본)
+├─ deals.js                   같은 데이터를 window.DEAL_DATA 로 심은 파일
+│                             (file:// 로 열 때 fetch 가 막히는 브라우저를 위한 사본)
+├─ fetch_deals.py             수집 스크립트 (표준 라이브러리만 사용)
+├─ assets/
+│  ├─ PretendardVariable.woff2  본문 글꼴 (Pretendard, SIL OFL 1.1)
+│  └─ logos/                    출처·판매처 아이콘 64×64 PNG + 출처 표기(SOURCES.md)
+└─ .github/workflows/update-deals.yml   주기 수집 워크플로 예시
+```
+
+`index.html` 은 `deals.js` 를 먼저 읽고, 없으면 `deals.json` 을 `fetch` 합니다.
+둘 다 없으면 빈 상태로 뜨므로, 데이터를 고칠 때는 **둘을 같이** 갱신하세요
+(`fetch_deals.py` 가 두 파일을 함께 씁니다).
+
+## 화면 구성
+
+| 영역 | 내용 |
+|---|---|
+| 헤더 | 사이트 이름, 최종 업데이트 시각, 검색(단축키 `/`), 다크/라이트 토글 |
+| 요약 | 전체 건수와 카테고리별 건수, 출처 수 |
+| 인기 카드 | `hot: true` 인 딜 6개 (최근 등록·가격 인하 폭 기준으로 골라 표시) |
+| 필터 | 카테고리 탭(건수 표시) + 출처 칩 + 정렬(최신순·가격 낮은순) |
+| 목록 | 번호 · 카테고리 뱃지 · 제목 · 판매처/단가 · 출처/등록시각 · 가격 |
+| 푸터 | 수집 구간, 데이터 주의사항, 출처 표기 |
+
+### 출처·판매처 로고
+
+딜마다 **판매처 로고**를 제목 아래 판매처 이름 앞에, **출처 커뮤니티 로고**를 오른쪽 출처 이름 앞에 붙입니다.
+상단 출처 필터 칩·인기 카드·푸터 출처 표기에도 같은 아이콘이 들어갑니다.
+
+- 파일: `assets/logos/*.png` (64×64, 알파 유지) — 화면에서는 12~15px
+- 매칭: `index.html` 의 `LOGO` 객체(이름 → 파일). 없는 이름은 아이콘 없이 글자만 나옵니다.
+- 맘스홀릭·맘이베베는 로고 파일 대신 이름 첫 글자 SVG 배지(`BADGE` 객체, 주황 `맘`/보라 `베`).
+- 라이트 테마에서는 아이콘 뒤에 흰 바탕 + 1px 테두리를 깔고, 다크 테마에서도 같은 바탕을 유지해
+  검은 로고(무신사·롯데온·W컨셉)가 묻히지 않게 했습니다.
+- 어느 로고가 어디서 왔는지는 `assets/logos/SOURCES.md` 에 정리했습니다.
+
+- 행 전체가 클릭 영역이고, 클릭하면 **원문 게시물**이 새 탭으로 열립니다.
+- 제목의 `NEW` 는 기준일(오늘) 게시분, 회색 칩은 원문에 적힌 조건(적립금 소진·선착순 등)입니다.
+- 다크 모드는 `localStorage` 에 기억되고, 저장값이 없으면 기기 설정을 따릅니다.
+- 900px 이하에서 목록이 카드형 3단 레이아웃으로, 640px 이하에서 인기 카드가 가로 스크롤로 바뀝니다.
+
+## 데이터 형식
+
+```json
+{
+  "site": { "updated_at": "2026-11-28T11:35:00+09:00", "window": "2026-11-25 ~ 2026-11-28" },
+  "categories": [{ "key": "diaper", "label": "기저귀·물티슈" }],
+  "deals": [{
+    "id": "55681",                       // 수집원 딜 번호 (중복 제거 키)
+    "title": "75g 물티슈 20팩",           // 화면에 보이는 제목
+    "raw": null,                         // 원문 제목 (정리 전)
+    "price": 16900,                      // 확인된 가격만. 모르면 null
+    "price_label": null,                 // "가격 확인 필요" / "할인 행사"
+    "list_price": null,                  // 정가(확인된 경우만)
+    "unit": "팩당 845원",                 // 단가 메모
+    "seller": "G마켓",
+    "source": "어미새",                   // 원문 커뮤니티
+    "cat": "diaper",
+    "posted_at": "2026-11-28T10:54:00+09:00",
+    "hot": true,
+    "url": "https://eomisae.co.kr/rt/213427361",     // 원문 게시물
+    "via": "https://hotdealmoeum.com/deal/55681"     // 수집 경로(추적용)
+  }]
+}
+```
+
+**가격은 확인된 값만 넣습니다.** 원문이 "가격 확인 필요"·"할인 행사"처럼 숫자를 주지 않으면
+`price: null` + `price_label` 로 남기고 화면에서도 금액 대신 그 문구를 보여줍니다.
+
+## 수집 스크립트
+
+```bash
+python3 fetch_deals.py                    # 최근 3일치 수집 → deals.json + deals.js 갱신
+python3 fetch_deals.py --days 2 --max 20  # 기간·건수 제한
+python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
+```
+
+동작: `hotdealmoeum.com` 의 육아 카테고리와 키워드 페이지(`/k/기저귀`, `/k/물티슈` …)를 읽어
+목록에서 제목·가격·판매처·출처·등록시각을 뽑고, 각 딜 상세 페이지에서 **원문 커뮤니티 링크**를 확인합니다.
+이미 `deals.json` 에 있는 딜은 손본 제목·카테고리·`hot` 플래그를 유지한 채 가격·시각만 갱신합니다.
+
+사이트 구조가 바뀌면 `LIST_PATHS`, `META_RE`, `CAT_RULES` 를 손보면 됩니다.
+
+## 배포
+
+정적 파일이라 어디에나 그대로 올릴 수 있습니다.
+
+```bash
+# GitHub Pages: kids-hotdeal 폴더를 저장소 루트(또는 /docs)로 두고 Pages 활성화
+# Cloudflare Pages: 빌드 명령 없이 출력 디렉터리를 kids-hotdeal 로 지정
+```
+
+`deals.json` 을 `fetch` 로 읽는 구조라, 나중에 `index.html` 만 다른 도메인에 두고
+데이터를 API 로 바꾸고 싶을 때도 `deals.json` 경로만 바꾸면 됩니다.
+
+### 주기 갱신 (GitHub Actions)
+
+`.github/workflows/update-deals.yml` 이 2시간마다 `fetch_deals.py` 를 돌리고
+변경이 있으면 커밋합니다. 저장소 Settings → Actions → Workflow permissions 에서
+"Read and write permissions" 를 켜야 커밋이 됩니다.
+
+## 데이터 출처와 주의
+
+- 수집원: 핫딜모음(hotdealmoeum.com)이 공개 커뮤니티(뽐뿌·맘스홀릭·맘이베베·어미새 등)에서 모은 목록.
+  원문 링크는 각 커뮤니티 게시물로 연결됩니다.
+- 가격·재고·쿠폰 조건은 수집 시점 기준이며 이후 바뀔 수 있습니다.
+- 이 사이트는 판매·배송·환불의 당사자가 아니며, 구매 판단과 거래는 원문과 판매처에서 확인해야 합니다.
+- 글·사진의 권리는 각 커뮤니티와 작성자에게 있습니다. 제목과 링크만 인용합니다.
+- 출처·판매처 로고는 각 서비스의 상표이고, 어느 곳의 글·상품인지 가리키는 용도로만 씁니다.
+  출처 표기 방식은 `assets/logos/SOURCES.md` 참고.
+
+## 글꼴
+
+본문은 [Pretendard](https://github.com/orioncactus/pretendard) (SIL Open Font License 1.1) 를
+`assets/` 에 함께 넣어 씁니다. 외부 CDN 을 쓰지 않아 오프라인·file:// 에서도 같은 모양으로 보입니다.
