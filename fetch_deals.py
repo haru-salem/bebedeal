@@ -39,9 +39,12 @@
   - --relink 로 수집 없이 기존 deals.json 의 링크만 다시 계산할 수 있다.
 
 가격
-  - 가격은 수집 시점 값이다. '가격 확인 필요'/'할인 행사' 처럼 **숫자 가격을 확인하지 못한 딜은
-    수집 결과에서 뺀다**(2026-11-28 사용자 요청). 값을 지어내지 않는다.
+  - 가격은 수집 시점 값이고 **언제나 총가격(한 번에 사는 값)**이다. '가격 확인 필요'/'할인 행사'
+    처럼 **숫자 가격을 확인하지 못한 딜은 수집 결과에서 뺀다**(2026-11-28 사용자 요청).
   - 제목에 '29,900원→15,650원' 처럼 정가/판매가가 적혀 있으면 그 값을 판매가로 쓴다.
+  - '장당 200원대부터'·'팩당 1,190원'·'200원/장' 처럼 **단가(장당·개당·팩당·매당·병당·봉당)를
+    총가격으로 읽은 딜은 총가격을 확인할 수 없으면 뺀다**(2026-11-28 사용자 요청, 딜 45607).
+    단가는 `unit` 에 적어 총가격 옆에 함께 보여 준다. 1,000원 미만 가격도 단가 오인식으로 본다.
 
 브랜드 보완
   - '75g 물티슈 20팩' 처럼 브랜드 없이 짧은 제목은, ① VERIFIED_TITLES 에 적어 둔
@@ -298,6 +301,82 @@ def title_prices(title: str) -> tuple[int | None, int | None]:
     if len(nums) >= 2 and "→" in title:
         return nums[1], nums[0]
     return None, None
+
+
+# ── 단가(장당·개당·팩당…) 오인식 걸러내기 ────────────────────────────────────
+# 목록 가격은 제목에서 뽑은 값이라 '장당 200원대부터' 같은 **단가**가 총가격으로 잡힌다.
+# (2026-11-28: 모모래빗 기저귀 8팩 딜 45607 이 '200원'으로 표시됨 → 사용자 요청으로 제외)
+MIN_TOTAL_PRICE = 1000  # 육아용품 총가격이 이보다 싸면 사실상 단가를 잘못 읽은 것이다
+UNIT_WORDS = "장|개|팩|매|병|봉|입|정|포|캔|통|박스|세트|g|kg|ml|ℓ|l"
+# 숫자 바로 앞: '장당 200원'·'팩당1,190원'
+UNIT_BEFORE_RE = re.compile(r"(?:" + UNIT_WORDS + r")\s*당\s*$")
+# 숫자 바로 뒤: '200원/장'·'1,000원당'
+UNIT_AFTER_RE = re.compile(r"^\s*(?:원\s*)?[/당]\s*(?:" + UNIT_WORDS + r")")
+# 숫자 바로 뒤: '200원대부터'·'200원부터' = 최저 단가
+START_AFTER_RE = re.compile(r"^\s*대?\s*(?:부터|씩)")
+# 가격 칸 자체가 단가로 적힌 경우: '팩당 845원'
+UNIT_RATE_RE = re.compile(r"(?:" + UNIT_WORDS + r")\s*당|/\s*(?:" + UNIT_WORDS + r")")
+UNIT_TEXT_RE = re.compile(
+    r"((?:" + UNIT_WORDS + r")\s*당\s*[\d,]+\s*원(?:대)?)")
+
+
+def price_in_unit_context(price: int, text: str) -> bool:
+    """text 안에서 같은 숫자가 '장당 200원'·'200원/장'·'200원대부터'처럼 단가 자리에 있는지.
+
+    숫자에 바로 붙은 단가 표기만 본다('12팩 6,900원 (팩당575원)' 처럼 다른 숫자의 단가는 무시).
+    """
+    if not price or not text:
+        return False
+    for m in re.finditer(r"([\d,]{1,9})\s*(?:원|₩)", text):
+        try:
+            v = int(m.group(1).replace(",", ""))
+        except ValueError:
+            continue
+        if v != price:
+            continue
+        before = text[max(0, m.start() - 6): m.start()]
+        after = text[m.end(): m.end() + 8]
+        if UNIT_BEFORE_RE.search(before) or UNIT_AFTER_RE.search(after) or START_AFTER_RE.search(after):
+            return True
+    return False
+
+
+def unit_price_reason(price: int | None, price_text: str = "", title: str = "") -> str | None:
+    """그 값이 총가격이 아니라 단가(또는 단가에서 나온 최저가)로 보이면 이유를 돌려준다."""
+    if not price:
+        return None
+    if UNIT_RATE_RE.search(price_text or ""):
+        return "단가 표기('" + price_text.strip() + "')"
+    for text in (price_text or "", title or ""):
+        if price_in_unit_context(price, text):
+            return f"단가 문맥('{text.strip()[:50]}')"
+    if price < MIN_TOTAL_PRICE:
+        return f"{MIN_TOTAL_PRICE:,}원 미만({price:,}원)"
+    return None
+
+
+def extract_unit_text(text: str) -> str | None:
+    """제목의 '팩당 1,190원' 같은 단가 표기를 꺼낸다(총가격과 함께 보여 줄 unit)."""
+    m = UNIT_TEXT_RE.search(text or "")
+    if not m:
+        return None
+    txt = re.sub(r"\s+", " ", m.group(1)).strip()
+    txt = re.sub(r"(당)\s*(?=\d)", r"\1 ", txt)   # '팩당575원' → '팩당 575원'
+    return re.sub(r"([\d,])\s*원", r"\1원", txt)
+
+
+def price_suspects(deals: list[dict]) -> list[tuple[dict, str]]:
+    """deals 전체에서 비정상적으로 낮은 가격·단가 오인식 항목을 찾는다(전수 검사)."""
+    out = []
+    for d in deals:
+        p = d.get("price")
+        if not p:
+            out.append((d, "가격 없음"))
+            continue
+        why = unit_price_reason(p, d.get("price_label") or "", d.get("raw") or d.get("title") or "")
+        if why:
+            out.append((d, why))
+    return out
 
 
 def clean_title(title: str) -> str:
@@ -670,6 +749,8 @@ def main() -> int:
                     help="링크프라이스 제휴 링크로 감싸지 않는다")
     ap.add_argument("--relink", action="store_true",
                     help="수집 없이 기존 deals.json 의 클릭 링크만 다시 계산한다(제휴 링크 반영)")
+    ap.add_argument("--audit", action="store_true",
+                    help="기존 deals.json 의 가격을 전수 검사한다(1,000원 미만·단가 오인식)")
     args = ap.parse_args()
 
     now = datetime.now(KST)
@@ -699,8 +780,11 @@ def main() -> int:
         wrapped = 0
         dropped = 0
         for d in old_doc.get("deals", []):
-            if not d.get("price"):  # 숫자 가격 없는 딜은 내보내지 않는다
+            why = unit_price_reason(d.get("price"), d.get("price_label") or "",
+                                    d.get("raw") or d.get("title") or "")
+            if why:  # 숫자 가격 없음·단가 오인식은 내보내지 않는다
                 dropped += 1
+                print(f"  · {d['id']} 제외: {why}")
                 continue
             src = d.get("url_direct") or (d.get("url") if d.get("url_kind") == "mall" else None)
             links = deal_links(d["id"], src, d.get("url_kind"), merchants)
@@ -722,6 +806,17 @@ def main() -> int:
                 encoding="utf-8")
         print(f"저장: {args.out}")
         return 0 if not bad else 1
+
+    # --audit: 수집 없이 기존 deals.json 의 가격만 전수 검사한다
+    if args.audit:
+        bad_prices = price_suspects(list(existing.values()))
+        if not bad_prices:
+            print(f"가격 전수 검사 {len(existing)}건: 단가 오인식·비정상 저가 없음")
+            return 0
+        print(f"가격 전수 검사 {len(existing)}건: 의심 {len(bad_prices)}건")
+        for d, why in bad_prices:
+            print(f"  {d['id']} {d.get('price')}원 · {why} · {d.get('title', '')[:60]}")
+        return 1
 
     # 1~2) 목록 수집
     found: dict[str, dict] = {}
@@ -754,14 +849,22 @@ def main() -> int:
         prev = existing.get(did, {})
         price, label = parse_price(r["price_text"])
         t_price, t_list = title_prices(r["title"])
-        if t_price and (price is None or t_price < price):  # 제목에 '정가→판매가'가 있으면 그쪽이 실제 판매가
+        unit_why = None
+        if t_price:  # 제목에 '정가→판매가'가 있으면 그 판매가가 총가격이다
             price, label = t_price, None
+        else:
+            unit_why = unit_price_reason(price, r["price_text"], r["title"])
+            if unit_why:  # 단가를 총가격으로 읽은 딜은 총가격을 확인할 수 없으므로 내보내지 않는다
+                print(f"  · {did} 단가로 보이는 가격 → 제외 ({unit_why})")
+                stats["unit_suspect"] = stats.get("unit_suspect", 0) + 1
+                price, label = None, None
         list_price = prev.get("list_price") or t_list
 
         # 숫자 가격을 확인하지 못한 딜(가격 확인 필요·할인 행사 등)은 목록에서 뺀다.
         if not price or price <= 0:
-            stats["no_price"] += 1
-            print(f"  · {did} 가격 없음('{r['price_text']}') → 제외")
+            if not unit_why:
+                stats["no_price"] += 1
+                print(f"  · {did} 가격 없음('{r['price_text']}') → 제외")
             continue
 
         origin = prev.get("origin") or resolve_source_url(did)
@@ -814,6 +917,13 @@ def main() -> int:
             else:
                 print(f"  · {did} 상품 페이지를 읽지 못해 제목을 그대로 둠: '{title}'")
 
+        # 단가 표기: 손본 값 → 제목의 '팩당 1,190원'. 단가 숫자가 총가격과 같으면 단가가 아니다.
+        unit = prev.get("unit")
+        if not unit:
+            unit = extract_unit_text(r["title"]) or extract_unit_text(title)
+            if unit and int(re.sub(r"\D", "", unit) or 0) == price:
+                unit = None
+
         deal = {
             "id": did,
             "title": title,
@@ -821,7 +931,7 @@ def main() -> int:
             "price": price,
             "price_label": label,
             "list_price": list_price,
-            "unit": prev.get("unit"),
+            "unit": unit,
             "seller": r["seller"],
             "shipping": r["shipping"],
             "source": r["source"],
@@ -845,6 +955,12 @@ def main() -> int:
         deals.append(deal)
 
     deals = [d for d in deals if d.get("price")]  # 숫자 가격 없는 딜은 내보내지 않는다
+    suspects = price_suspects(deals)  # 단가 오인식·비정상 저가 전수 검사
+    if suspects:
+        drop = {id(d) for d, _ in suspects}
+        for d, why in suspects:
+            print(f"  ! {d['id']} 가격 의심({why}) → 제외", file=sys.stderr)
+        deals = [d for d in deals if id(d) not in drop]
     if not deals:
         print("원문 링크를 하나도 확인하지 못했다.", file=sys.stderr)
         return 1
@@ -865,6 +981,8 @@ def main() -> int:
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
     if stats["no_price"]:
         print(f"가격 없는 딜 {stats['no_price']}건은 목록에서 제외했다")
+    if stats.get("unit_suspect"):
+        print(f"단가를 총가격으로 읽은 딜 {stats['unit_suspect']}건은 목록에서 제외했다")
     if args.stats:
         print(f"링크: 상품 {stats['mall']}건(제휴 {stats.get('affiliate', 0)}건) · "
               f"정보페이지 {stats['info']}건 · 재사용 {stats['reused']}건")

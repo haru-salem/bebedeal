@@ -68,10 +68,10 @@ kids-hotdeal/
     "raw": null,                         // 원문 제목 (정리 전)
     "brand": "아이러브베베",                // 상품 페이지에서 확인해 보완한 브랜드 (있을 때만)
     "brand_src": "https://item.gmarket.co.kr/Item?goodscode=3094789285",  // 브랜드 확인 근거 (있을 때만)
-    "price": 16900,                      // 숫자 가격을 확인한 딜만 넣는다(없는 딜은 수집 제외)
-    "price_label": null,                 // 가격 옆에 붙는 메모(예: "팩당 845원" 단가 표기)
+    "price": 16900,                      // 숫자 가격을 확인한 딜만 넣는다(없는 딜은 수집 제외). 언제나 총가격
+    "price_label": null,                 // 가격 옆에 붙는 메모(예: "가격 확인 필요")
     "list_price": null,                  // 정가(확인된 경우만)
-    "unit": "팩당 845원",                 // 단가 메모
+    "unit": "팩당 845원",                 // 단가 메모(총가격과 함께 보여 준다)
     "seller": "G마켓",
     "source": "어미새",                   // 원문 커뮤니티
     "cat": "diaper",
@@ -116,6 +116,13 @@ https://click.linkprice.com/click.php?m={머천트}&a=A100710710&l=9999&l_cd1=3&
 딜은 수집 결과에서 빼고 화면에도 내보내지 않습니다(2026-11-28 사용자 요청). 제목에 "29,900원→15,650원"
 같은 표기가 있으면 그 값을 판매가로 씁니다.
 
+**`price` 는 언제나 총가격입니다.** 수집원 목록의 가격은 제목에서 뽑은 값이라 "기저귀 장당 200원대부터"
+같은 **단가**가 총가격으로 잡힐 수 있습니다(2026-11-28, 딜 45607 이 `200원`으로 내보내짐).
+`fetch_deals.py` 는 ① 가격 숫자에 바로 붙은 단가 표기(`장당`·`개당`·`팩당`·`매당`·`병당`·`봉당`,
+`200원/장`, `200원대부터`) ② 1,000원 미만 가격을 단가 오인식으로 보고, 제목에서 총가격을 확인할 수 없으면
+그 딜을 뺍니다. 단가는 `unit`(예: `"팩당 575원"`)에 넣어 화면에 총가격과 함께 보여 줍니다.
+`python3 fetch_deals.py --audit` 로 기존 `deals.json` 전체를 다시 검사할 수 있습니다.
+
 **제목은 잘리지 않고 그대로 보여 줍니다.** 목록·인기 카드 모두 `text-overflow`/`-webkit-line-clamp` 없이
 여러 줄로 늘어나며, 브랜드가 빠진 짧은 제목(`75g 물티슈 20팩`, 상품코드로 시작하는 제목)은
 상품 페이지의 `<title>`/`og:title` 을 읽어 **같은 상품임이 확인될 때만** 그 제목으로 바꾸고,
@@ -129,6 +136,7 @@ python3 fetch_deals.py                    # 최근 3일치 수집 → deals.json
 python3 fetch_deals.py --days 2 --max 20  # 기간·건수 제한
 python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
 python3 fetch_deals.py --relink            # 기존 deals.json 의 클릭 링크만 다시 계산(수집 없음)
+python3 fetch_deals.py --audit             # 기존 deals.json 가격 전수 검사(단가 오인식·1,000원 미만)
 python3 fetch_deals.py --no-affiliate      # 제휴 링크 없이 상품 직링크만
 python3 fetch_deals.py --brand-budget 12   # 한 번에 브랜드를 확인할 제목 수 상한
 ```

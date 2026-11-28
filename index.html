@@ -238,6 +238,7 @@ footer .srcs span{font-size:10.5px; color:var(--ink-3); border:1px solid var(--l
     word-break:keep-all; overflow-wrap:anywhere}
   .row .pricebox{grid-row:1 / span 2}
   .row .unit{display:none}
+  .hot-card .u{display:none}
   footer{padding:18px 0 32px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
@@ -461,7 +462,7 @@ footer .srcs span{font-size:10.5px; color:var(--ink-3); border:1px solid var(--l
         <span class="t">${esc(d.title)}</span>
         <span class="b">
           <span class="p${d.price == null ? ' lab' : ''}">${priceHTML(d, true)}</span>
-          <span class="s">${logoHTML(sellerName(d) || d.source)}${esc(sellerName(d) || d.source)} · ${esc(timeLabel(d.posted_at, updated))}</span>
+          <span class="s">${logoHTML(sellerName(d) || d.source)}${esc(sellerName(d) || d.source)}${d.unit ? `<span class="u"> · ${esc(d.unit)}</span>` : ""} · ${esc(timeLabel(d.posted_at, updated))}</span>
         </span>
       </a>`).join("");
 

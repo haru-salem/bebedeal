@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-28T14:18:22+09:00",
+    "updated_at": "2026-11-28T14:32:22+09:00",
     "window": "2026-11-25 ~ 2026-11-28"
   },
   "categories": [
@@ -845,30 +845,6 @@
       "brand_src": "https://www.29cm.co.kr/products/4374121"
     },
     {
-      "id": "45607",
-      "title": "모모래빗 기저귀 8팩 초초핫딜/장당 200원대 부터~ 무료배송+사은품 증정",
-      "raw": null,
-      "price": 200,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-26T11:10:00+09:00",
-      "hot": false,
-      "url": "https://mkt.shopping.naver.com/link/6b064cb0483d6a15ff379904",
-      "url_kind": "mall",
-      "url_direct": "https://mkt.shopping.naver.com/link/6b064cb0483d6a15ff379904",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80617110?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/45607"
-    },
-    {
       "id": "45193",
       "title": "11시 라방대기) 소베맘 블프 런칭 특가 6만원대 멀티 휴대용 분유포트",
       "raw": "11시 라방대기) 소베맘 블프 런칭 특가 6만원대 멀티 휴대용 분유포트🍼",
@@ -947,7 +923,7 @@
       "price": 6900,
       "price_label": null,
       "list_price": null,
-      "unit": null,
+      "unit": "팩당 575원",
       "seller": "카카오쇼핑",
       "shipping": null,
       "source": "맘스홀릭",
@@ -963,30 +939,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80612924?menuid=599",
       "via": "https://hotdealmoeum.com/deal/38581"
-    },
-    {
-      "id": "36350",
-      "title": "폴햄키즈 후드 경량패딩(오늘까지)",
-      "raw": null,
-      "price": 18590,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-25T14:30:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/36350",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=751679",
-      "via": "https://hotdealmoeum.com/deal/36350"
     }
   ]
 }
