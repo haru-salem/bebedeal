@@ -315,8 +315,8 @@ def extract_urls(markup: str) -> list[str]:
 
 
 def pick_mall_link(urls: list[str], seller: str = "") -> str | None:
-    """후보 중 상품 페이지를 고른다. 판매처가 맞는 링크 → 상세 경로가 있는 링크 순."""
-    mall = [u for u in urls if is_mall(u)]
+    """후보 중 'https' 상품 페이지를 고른다. 판매처가 맞는 링크 → 상세 경로가 있는 링크 순."""
+    mall = [u for u in urls if u.startswith("https://") and is_mall(u)]
     if not mall:
         return None
     hint = SELLER_HINT.get(seller.strip(), "")
@@ -520,9 +520,9 @@ def main() -> int:
         print("원문 링크를 하나도 확인하지 못했다.", file=sys.stderr)
         return 1
 
-    # url 무결성 점검: https/http 이고 cafe.naver.com 이 아닐 것
+    # url 무결성 점검: https 이고 cafe.naver.com 이 아닐 것
     bad = [d["id"] for d in deals
-           if not re.match(r"^https?://", d["url"] or "") or "cafe.naver.com" in (d["url"] or "")]
+           if not (d["url"] or "").startswith("https://") or "cafe.naver.com" in (d["url"] or "")]
     if bad:
         print(f"! 잘못된 url {len(bad)}건: {bad[:5]}", file=sys.stderr)
 
