@@ -28,6 +28,16 @@
     공개 딜 정보 페이지(hotdealmoeum 상세)를 넣는다. cafe.naver.com 은 url 로 쓰지 않는다.
   - 원문 게시물 주소는 origin 필드에 남긴다.
 
+제휴 링크(링크프라이스)
+  - 상품 직링크는 실적코드(A 코드)가 붙은 링크프라이스 딥링크로 감싼다.
+      click.linkprice.com/click.php?m={머천트}&a={A코드}&l=9999&l_cd1=3&l_cd2=0&tu={인코딩한 직링크}
+  - A 코드로 **승인(APR)된 머천트만** 감싼다. 승인 전(REQ) 머천트 링크는 링크프라이스가
+    "승인되지 않은 링크입니다!! [REQ]" 오류 페이지로 보내 클릭이 깨지기 때문이다(2026-11-28 확인).
+  - 승인 여부는 링크프라이스 어필리에이트 API(api.linkprice.com/ci/service/all_merchant)에서
+    매 실행마다 읽고, API를 못 부르면 아래 LINKPRICE_FALLBACK_MERCHANTS 표만 쓴다.
+  - url 에 제휴 링크, url_direct 에 원래 직링크, merchant 에 머천트 ID 를 남긴다.
+  - --relink 로 수집 없이 기존 deals.json 의 링크만 다시 계산할 수 있다.
+
 주의
   - 가격은 수집 시점 값이다. '가격 확인 필요'/'할인 행사' 처럼 숫자가 없는 딜은
     price 를 null 로 두고 price_label 에 원문 표기를 그대로 담는다(값을 지어내지 않는다).
@@ -128,6 +138,54 @@ SELLER_HINT = {
     "탑텐": "topten", "탑텐키즈": "topten", "폴햄": "polham", "폴햄키즈": "polham",
     "뉴발란스": "newbalance", "아디다스": "adidas", "나이키": "nike", "MLB": "mlb",
     "알리익스프레스": "aliexpress", "아마존": "amazon", "아이허브": "iherb",
+}
+
+# ── 링크프라이스 제휴 딥링크 ────────────────────────────────────────────────
+# 최용환 님 실적코드(A코드). 쇼핑몰 상품 직링크를 이 코드가 붙은 제휴 링크로 감싼다.
+LINKPRICE_A_CODE = "A100710710"
+LINKPRICE_CLICK = "https://click.linkprice.com/click.php"
+LINKPRICE_MERCHANT_API = (
+    "https://api.linkprice.com/ci/service/all_merchant/{a_code}/{subscription}/cps/detail")
+
+# 위 API 에서 2026-11-28 에 확인한 값: A100710710 으로 승인(APR)됐고 딥링크가 허용된 머천트만.
+# 11번가(11st)·GS샵(gseshop)·더현대(thehyundai)·G마켓 프로모션(gmarket2)은 승인 신청(REQ) 상태라 뺐다.
+# 무신사·카카오쇼핑·에이블리·쿠팡·네이버쇼핑은 링크프라이스에 해당 머천트가 없다.
+# API 를 못 부를 때 쓰는 대체 표다. 없는 머천트는 딥링크를 만들지 않고 직링크로 둔다.
+LINKPRICE_FALLBACK_MERCHANTS = {
+    "gmarket.co.kr": ("gmarket", "G마켓"),
+    "auction.co.kr": ("auction", "옥션"),
+    "lotteon.com": ("lotteon", "롯데온"),
+    "wconcept.co.kr": ("wconcept", "더블유컨셉코리아"),
+    "hmall.com": ("hmall", "Hmall"),
+    "emart.ssg.com": ("emart", "이마트인터넷쇼핑몰"),
+    "e-himart.co.kr": ("himart", "하이마트쇼핑몰"),
+    "gongyoungshop.kr": ("gongyoung", "공영홈쇼핑"),
+    "nsmall.com": ("nsseshop", "NS홈쇼핑"),
+    "lotteimall.com": ("woori", "롯데홈쇼핑"),
+    "thirtymall.com": ("thirtymall", "떠리몰"),
+    "newpermarket.com": ("newper", "뉴퍼마켓"),
+    "eyoumall.co.kr": ("eyoumall", "이유몰"),
+    "halfclub.com": ("halfclub1", "하프클럽"),
+    "hfashionmall.com": ("hfashion", "H패션몰"),
+    "shoemarker.co.kr": ("smk", "슈마커"),
+    "boribori.co.kr": ("boribori", "보리보리"),
+    "babybjorn.kr": ("babybjorn", "Babybjorn"),
+    "pulmuone.co.kr": ("pulmuone", "#풀무원"),
+    "cjthemarket.com": ("cjbrand", "CJ더마켓"),
+    "wellife.co.kr": ("dswellife", "대상웰라이프"),
+    "kyobobook.co.kr": ("kbbook", "인터넷교보문고"),
+    "yes24.com": ("yes24", "예스이십사"),
+    "ypbooks.co.kr": ("ypbooks", "인터넷영풍문고"),
+    "iherb.com": ("iherb", "아이허브"),
+    "shein.com": ("shein", "쉬인"),
+    "charleskeith.com": ("charlesnk", "찰스앤키스"),
+    "posty.kr": ("posty", "포스티"),
+    "naturerepublic.com": ("naturerep", "네이처리퍼블릭"),
+    "clubclio.co.kr": ("clubclio", "클리오"),
+    "stockx.com": ("stockx", "스탁엑스"),
+    "farfetch.com": ("farfetch", "파페치"),
+    "arket.com": ("arket", "ARKET"),
+    "stories.com": ("stories", "&Otherstories"),
 }
 
 # 원문 게시물 본문을 읽는 방법: direct = 그대로 요청, reader = r.jina.ai 경유
@@ -291,6 +349,80 @@ def clean_params(url: str) -> str:
     return urllib.parse.urlunparse(p._replace(query=urllib.parse.urlencode(keep)))
 
 
+def linkprice_merchants(timeout: int = 10) -> dict[str, tuple[str, str]]:
+    """A 코드로 지금 쓸 수 있는 머천트 표(도메인 → (머천트 ID, 이름)).
+
+    링크프라이스 어필리에이트 API 에서 승인(APR)·딥링크 허용 머천트만 골라 만든다.
+    API 를 못 부르면 확인해 둔 대체 표를 쓴다.
+    (미승인(REQ) 머천트를 감싸면 링크프라이스 오류 페이지로 가 클릭이 깨진다)
+    """
+    url = LINKPRICE_MERCHANT_API.format(a_code=LINKPRICE_A_CODE, subscription="apr")
+    try:
+        body = fetch(url, timeout=timeout, ua="Mozilla/5.0 (compatible; bebedeal/1.0)")
+        rows = json.loads(body)
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as e:
+        print(f"  · 링크프라이스 머천트 목록을 못 읽어 대체 표를 쓴다: {e}", file=sys.stderr)
+        return dict(LINKPRICE_FALLBACK_MERCHANTS)
+    table: dict[str, tuple[str, str]] = {}
+    for m in rows if isinstance(rows, list) else []:
+        if m.get("subscript") != "APR" or m.get("deeplink_yn") != "Y":
+            continue
+        # www·m·shop 같은 하위도메인은 대표 도메인으로 줄여서 받는다(하위도메인은 매칭에서 걸린다).
+        host = re.sub(r"^(?:www\d*|m|c|rd|shop|nol|travel|kr)\.", "",
+                      host_of(m.get("merchant_url") or ""))
+        mid = m.get("merchant_id")
+        if host and mid:
+            table[host] = (mid, m.get("merchant_name") or mid)
+    return table or dict(LINKPRICE_FALLBACK_MERCHANTS)
+
+
+def linkprice_affiliate(url: str,
+                        merchants: dict[str, tuple[str, str]]) -> tuple[str, str, str] | None:
+    """상품 직링크 → (제휴 딥링크, 머천트 ID, 머천트 이름). 매핑된 승인 머천트가 없으면 None."""
+    host = host_of(url)
+    if not host:
+        return None
+    hit = None
+    for domain, (mid, name) in merchants.items():
+        if host == domain or host.endswith("." + domain):
+            if hit is None or len(domain) > len(hit[0]):
+                hit = (domain, mid, name)
+    if not hit:
+        return None
+    _, mid, name = hit
+    # l=9999&l_cd1=3&l_cd2=0 이어야 tu(목적지)가 살아 있다. l=0000(기본 링크)은 몰 메인으로 보낸다.
+    click = "{}?m={}&a={}&l=9999&l_cd1=3&l_cd2=0&tu={}".format(
+        LINKPRICE_CLICK, mid, LINKPRICE_A_CODE, urllib.parse.quote(url, safe=""))
+    return click, mid, name
+
+
+def deal_links(deal_id: str, url: str | None, url_kind: str | None,
+               merchants: dict[str, tuple[str, str]] | None) -> dict:
+    """딜의 클릭 링크를 정한다. 상품 직링크가 승인된 머천트 것이면 제휴 링크로 감싼다."""
+    if url_kind != "mall" or not url:
+        return {"url": f"{BASE}/deal/{deal_id}", "url_kind": "info",
+                "url_direct": None, "affiliate": None, "merchant": None}
+    direct = unwrap_affiliate(url)
+    aff = linkprice_affiliate(direct, merchants) if merchants else None
+    return {
+        "url": aff[0] if aff else direct,
+        "url_kind": "mall",
+        "url_direct": direct,
+        "affiliate": "linkprice" if aff else None,
+        "merchant": aff[1] if aff else None,
+    }
+
+
+def check_links(deals: list[dict]) -> list[str]:
+    """클릭 링크 점검: https 이고 cafe.naver.com 이 아니며, 제휴 링크에는 A 코드가 들어 있을 것."""
+    bad = [d["id"] for d in deals
+           if not (d.get("url") or "").startswith("https://")
+           or "cafe.naver.com" in (d.get("url") or "")]
+    bad += [d["id"] for d in deals
+            if d.get("affiliate") == "linkprice" and LINKPRICE_A_CODE not in (d.get("url") or "")]
+    if bad:
+        print(f"! 잘못된 url {len(bad)}건: {bad[:5]}", file=sys.stderr)
+    return bad
 def normalize_links(cands: list[str]) -> list[str]:
     out, seen = [], set()
     for c in cands:
@@ -418,10 +550,19 @@ def main() -> int:
     ap.add_argument("--link-budget", type=int, default=40,
                     help="한 번에 새로 확인할 원문 링크 수 상한 (기본 40)")
     ap.add_argument("--stats", action="store_true", help="링크 해석 통계를 출력한다")
+    ap.add_argument("--no-affiliate", action="store_true",
+                    help="링크프라이스 제휴 링크로 감싸지 않는다")
+    ap.add_argument("--relink", action="store_true",
+                    help="수집 없이 기존 deals.json 의 클릭 링크만 다시 계산한다(제휴 링크 반영)")
     args = ap.parse_args()
 
     now = datetime.now(KST)
     cutoff = (now - timedelta(days=args.days)).strftime("%Y-%m-%dT%H:%M")
+
+    # 링크프라이스: A 코드로 승인된 머천트 표 (못 읽으면 확인해 둔 대체 표)
+    merchants = None if args.no_affiliate else linkprice_merchants()
+    if merchants:
+        print(f"링크프라이스 {LINKPRICE_A_CODE}: 쓸 수 있는 머천트 {len(merchants)}개")
 
     # 기존 데이터 (손본 제목·카테고리·hot 플래그, 이미 확인한 링크 재사용)
     existing = {}
@@ -431,6 +572,36 @@ def main() -> int:
             existing = {d["id"]: d for d in old.get("deals", [])}
         except (json.JSONDecodeError, KeyError):
             print("! 기존 deals.json 을 읽지 못해 새로 만든다", file=sys.stderr)
+
+    # --relink: 수집원을 다시 읽지 않고 기존 딜의 클릭 링크만 다시 계산한다
+    if args.relink:
+        if not existing:
+            print("! --relink 할 기존 deals.json 이 없다", file=sys.stderr)
+            return 1
+        old_doc = json.loads(args.out.read_text(encoding="utf-8"))
+        deals = []
+        wrapped = 0
+        for d in old_doc.get("deals", []):
+            src = d.get("url_direct") or (d.get("url") if d.get("url_kind") == "mall" else None)
+            links = deal_links(d["id"], src, d.get("url_kind"), merchants)
+            wrapped += 1 if links["affiliate"] else 0
+            d.update(links)
+            deals.append(d)
+        old_doc["deals"] = deals
+        bad = check_links(deals)
+        print(f"링크 재계산 {len(deals)}건 · 제휴 링크 {wrapped}건")
+        if args.dry_run:
+            for d in deals:
+                print(f"  {d['id']} [{d.get('merchant') or d['url_kind']}] {d['seller']} → {d['url']}")
+            return 0 if not bad else 1
+        args.out.write_text(json.dumps(old_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if not args.nojs:
+            args.out.with_suffix(".js").write_text(
+                "// 자동 생성: deals.json → window.DEAL_DATA (file:// 에서도 열리도록)\n"
+                "window.DEAL_DATA = " + json.dumps(old_doc, ensure_ascii=False, indent=2) + ";\n",
+                encoding="utf-8")
+        print(f"저장: {args.out}")
+        return 0 if not bad else 1
 
     # 1~2) 목록 수집
     found: dict[str, dict] = {}
@@ -473,8 +644,10 @@ def main() -> int:
         # 이미 확인한 링크는 그대로 쓴다(상품 링크만 재사용, info 는 다시 시도하지 않음)
         url, url_kind = prev.get("url"), prev.get("url_kind")
         if url and url_kind == "mall":
+            url = unwrap_affiliate(url)  # 예전에 감싸 둔 제휴 링크는 직링크로 되돌려 쓴다
             stats["reused"] += 1
         elif url and url_kind == "info" and prev.get("origin") == origin:
+            url = prev.get("url_direct") or None
             stats["reused"] += 1
         else:
             if origin and budget > 0:
@@ -487,10 +660,12 @@ def main() -> int:
             else:
                 url, url_kind = None, None
 
-        if url_kind == "mall":
+        links = deal_links(did, url, url_kind, merchants)
+        if links["url_kind"] == "mall":
             stats["mall"] += 1
+            if links["affiliate"]:
+                stats["affiliate"] = stats.get("affiliate", 0) + 1
         else:
-            url, url_kind = f"{BASE}/deal/{did}", "info"
             stats["info"] += 1
 
         deal = {
@@ -509,8 +684,11 @@ def main() -> int:
             "note": prev.get("note"),
             "posted_at": r["posted_at"],
             "hot": prev.get("hot", False),
-            "url": url,
-            "url_kind": url_kind,
+            "url": links["url"],
+            "url_kind": links["url_kind"],
+            "url_direct": links["url_direct"],
+            "affiliate": links["affiliate"],
+            "merchant": links["merchant"],
             "origin": origin,
             "via": f"{BASE}/deal/{did}",
         }
@@ -520,11 +698,7 @@ def main() -> int:
         print("원문 링크를 하나도 확인하지 못했다.", file=sys.stderr)
         return 1
 
-    # url 무결성 점검: https 이고 cafe.naver.com 이 아닐 것
-    bad = [d["id"] for d in deals
-           if not (d["url"] or "").startswith("https://") or "cafe.naver.com" in (d["url"] or "")]
-    if bad:
-        print(f"! 잘못된 url {len(bad)}건: {bad[:5]}", file=sys.stderr)
+    bad = check_links(deals)
 
     doc = {
         "site": {
@@ -539,10 +713,12 @@ def main() -> int:
 
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
     if args.stats:
-        print(f"링크: 상품 {stats['mall']}건 · 정보페이지 {stats['info']}건 · 재사용 {stats['reused']}건")
+        print(f"링크: 상품 {stats['mall']}건(제휴 {stats.get('affiliate', 0)}건) · "
+              f"정보페이지 {stats['info']}건 · 재사용 {stats['reused']}건")
     if args.dry_run:
         for d in deals:
-            print(f"  {d['id']} [{d['url_kind']}] {d['seller']} {d['cat']} {d['title'][:30]} → {d['url']}")
+            print(f"  {d['id']} [{d.get('merchant') or d['url_kind']}] {d['seller']} {d['cat']} "
+                  f"{d['title'][:30]} → {d['url']}")
         return 0 if not bad else 1
 
     args.out.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

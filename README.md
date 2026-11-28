@@ -75,13 +75,40 @@ kids-hotdeal/
     "cat": "diaper",
     "posted_at": "2026-11-28T10:54:00+09:00",
     "hot": true,
-    "url": "https://link.gmarket.co.kr/txS3mB42t",   // 클릭 링크: 판매처 상품 페이지(mall) 또는 공개 정보 페이지(info)
+    "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Flink.gmarket.co.kr%2FtxS3mB42t",
     "url_kind": "mall",                            // mall = 쇼핑몰 상품 직링크, info = 공개 딜 정보 페이지
+    "url_direct": "https://link.gmarket.co.kr/txS3mB42t",  // 제휴 링크를 걸기 전의 상품 직링크
+    "affiliate": "linkprice",                     // 링크프라이스 제휴 링크를 건 경우, 아니면 null
+    "merchant": "gmarket",                        // 링크프라이스 머천트 ID (제휴 링크일 때만)
     "origin": "https://eomisae.co.kr/rt/213427361",  // 원문 커뮤니티 게시물(참고용, 클릭 링크 아님)
     "via": "https://hotdealmoeum.com/deal/55681"     // 수집 경로(추적용)
   }]
 }
 ```
+
+## 제휴 링크(링크프라이스)
+
+쇼핑몰 상품 직링크는 실적코드 **`A100710710`** 이 붙은 링크프라이스 딥링크로 감싸서 내보냅니다.
+
+```
+https://click.linkprice.com/click.php?m={머천트}&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu={인코딩한 상품 직링크}
+```
+
+- `l=9999&l_cd1=3&l_cd2=0` 이어야 `tu`(목적지)가 살아 있습니다. 기본 링크 값(`l=0000`)으로 만들면
+  상품 페이지가 아니라 쇼핑몰 메인으로 갑니다(2026-11-28 확인).
+- **A 코드로 승인된 머천트만** 감쌉니다. 승인 전(`REQ`) 머천트 링크를 감싸면 링크프라이스가
+  `승인되지 않은 링크입니다!! [REQ]` 오류 페이지로 보내 클릭이 깨집니다(2026-11-28 확인).
+  그래서 스크립트가 매 실행마다 어필리에이트 API
+  (`api.linkprice.com/ci/service/all_merchant/A100710710/apr/cps/detail`)에서 승인(APR)·딥링크 허용
+  머천트 표를 읽고, API가 막히면 스크립트 안의 `LINKPRICE_FALLBACK_MERCHANTS` 표만 씁니다.
+- 승인되면 자동으로 반영됩니다(스크립트 수정 불필요). 2026-11-28 기준 승인된 곳:
+  G마켓(`gmarket`)·옥션(`auction`)·롯데온(`lotteon`)·W컨셉(`wconcept`)·Hmall(`hmall`)·
+  이마트(`emart`)·하이마트(`himart`)·NS홈쇼핑(`nsseshop`)·공영홈쇼핑(`gongyoung`)·롯데홈쇼핑(`woori`)·
+  보리보리(`boribori`)·베이비비욘(`babybjorn`)·교보문고(`kbbook`)·예스24(`yes24`)·아이허브(`iherb`) 등.
+- 승인 신청만 해 두고 아직 승인되지 않은 곳: 11번가(`11st`)·GS샵(`gseshop`)·더현대(`thehyundai`).
+  링크프라이스에 해당 머천트가 없어 제휴 링크를 걸 수 없는 곳: 무신사·카카오쇼핑·에이블리·쿠팡·네이버쇼핑.
+- `--no-affiliate` 로 제휴 링크 없이 직링크만 만들 수 있고,
+  `--relink` 는 수집원을 다시 읽지 않고 기존 `deals.json` 의 클릭 링크만 다시 계산합니다.
 
 **가격은 확인된 값만 넣습니다.** 원문이 "가격 확인 필요"·"할인 행사"처럼 숫자를 주지 않으면
 `price: null` + `price_label` 로 남기고 화면에서도 금액 대신 그 문구를 보여줍니다.
@@ -92,6 +119,8 @@ kids-hotdeal/
 python3 fetch_deals.py                    # 최근 3일치 수집 → deals.json + deals.js 갱신
 python3 fetch_deals.py --days 2 --max 20  # 기간·건수 제한
 python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
+python3 fetch_deals.py --relink            # 기존 deals.json 의 클릭 링크만 다시 계산(수집 없음)
+python3 fetch_deals.py --no-affiliate      # 제휴 링크 없이 상품 직링크만
 ```
 
 동작: `hotdealmoeum.com` 의 육아 카테고리와 키워드 페이지(`/k/기저귀`, `/k/물티슈` …)를 읽어
@@ -102,6 +131,7 @@ python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
 - 어미새·루리웹·뽐뿌: 직접 요청이 막히면 공개 리더(`r.jina.ai`)로 본문 읽기. 클리앙·딜바다는 직접 요청
 - 링크프라이스 같은 제휴 래퍼는 실제 상품 주소로 풀고, `utm_*` 추적값은 지움
 - 판매처가 맞는 링크를 우선하고, 상품 직링크가 없으면 `url_kind: "info"` 로 공개 딜 정보 페이지를 넣음
+- 승인된 쇼핑몰의 상품 직링크는 링크프라이스 제휴 딥링크로 감쌈(위 「제휴 링크」 참고)
 
 이미 `deals.json` 에 있는 딜은 손본 제목·카테고리·`hot` 플래그를 유지하고,
 한 번 확인한 링크는 다시 확인하지 않습니다(갱신 때 매번 원문을 긁지 않도록).
