@@ -98,6 +98,8 @@ python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
 
 ## 배포
 
+**서비스 주소: https://haru-salem.github.io/bebedeal/** — GitHub Pages(`main` 브랜치, `/ (root)`), 저장소 https://github.com/haru-salem/bebedeal
+
 정적 파일이라 어디에나 그대로 올릴 수 있습니다.
 
 ```bash
@@ -108,11 +110,15 @@ python3 fetch_deals.py --dry-run           # 파일 안 쓰고 결과만 확인
 `deals.json` 을 `fetch` 로 읽는 구조라, 나중에 `index.html` 만 다른 도메인에 두고
 데이터를 API 로 바꾸고 싶을 때도 `deals.json` 경로만 바꾸면 됩니다.
 
-### 주기 갱신 (GitHub Actions)
+### 주기 갱신
 
-`.github/workflows/update-deals.yml` 이 2시간마다 `fetch_deals.py` 를 돌리고
-변경이 있으면 커밋합니다. 저장소 Settings → Actions → Workflow permissions 에서
-"Read and write permissions" 를 켜야 커밋이 됩니다.
+현재는 **Pickle 예약 작업**(`scheduled-actions/🍼-베베딜-육아-핫딜-자동-업데이트`)이 2시간마다
+`fetch_deals.py` 를 돌려 `deals.json`·`deals.js` 를 갱신하고 저장소 `main` 에 커밋·푸시합니다.
+사이트는 http(s)에서 `deals.json` 을 먼저 읽으므로 갱신이 바로 화면에 반영됩니다.
+
+저장소 안에서 GitHub Actions로 돌리고 싶다면 `.github/workflows/update-deals.yml` 을 저장소에 올리면 됩니다.
+(연결된 GitHub App에 워크플로우 파일 작성 권한이 없어 자동으로는 올라가지 않았습니다.)
+그때는 Settings → Actions → Workflow permissions 에서 "Read and write permissions" 도 켜야 커밋이 됩니다.
 
 ## 데이터 출처와 주의
 
