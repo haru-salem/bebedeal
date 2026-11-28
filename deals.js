@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-28T12:47:59+09:00",
+    "updated_at": "2026-11-28T14:00:34+09:00",
     "window": "2026-11-26 ~ 2026-11-28"
   },
   "categories": [
@@ -43,11 +43,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Flink.gmarket.co.kr%2FtxS3mB42t",
       "url_kind": "mall",
-      "origin": "https://eomisae.co.kr/rt/213427361",
-      "via": "https://hotdealmoeum.com/deal/55681",
       "url_direct": "https://link.gmarket.co.kr/txS3mB42t",
       "affiliate": "linkprice",
-      "merchant": "gmarket"
+      "merchant": "gmarket",
+      "origin": "https://eomisae.co.kr/rt/213427361",
+      "via": "https://hotdealmoeum.com/deal/55681"
     },
     {
       "id": "55896",
@@ -67,11 +67,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://naver.me/F4WzpVRP",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80632299?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/55896",
       "url_direct": "https://naver.me/F4WzpVRP",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80632299?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/55896"
     },
     {
       "id": "55245",
@@ -91,11 +91,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://m.gsshop.com/prd/prd.gs?prdid=1127523846&shareType=url_copy",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15040352?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/55245",
       "url_direct": "https://m.gsshop.com/prd/prd.gs?prdid=1127523846&shareType=url_copy",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15040352?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/55245"
     },
     {
       "id": "54499",
@@ -115,11 +115,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://www.musinsa.com/products/7843716",
       "url_kind": "mall",
-      "origin": "https://eomisae.co.kr/os/213399947",
-      "via": "https://hotdealmoeum.com/deal/54499",
       "url_direct": "https://www.musinsa.com/products/7843716",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/213399947",
+      "via": "https://hotdealmoeum.com/deal/54499"
     },
     {
       "id": "53597",
@@ -139,11 +139,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://gift.kakao.com/product/14155017",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630668?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/53597",
       "url_direct": "https://gift.kakao.com/product/14155017",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630668?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/53597"
     },
     {
       "id": "54704",
@@ -163,11 +163,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://hotdealmoeum.com/deal/54704",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630437?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/54704",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630437?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/54704"
     },
     {
       "id": "52501",
@@ -187,11 +187,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/52501",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630204?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/52501",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630204?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/52501"
     },
     {
       "id": "52503",
@@ -211,11 +211,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3Fitemno%3DF681412663",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630169?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/52503",
       "url_direct": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F681412663",
       "affiliate": "linkprice",
-      "merchant": "auction"
+      "merchant": "auction",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630169?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/52503"
     },
     {
       "id": "52289",
@@ -235,11 +235,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://smartstore.naver.com/jiwoolap/products/13678014190",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630057?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/52289",
       "url_direct": "https://smartstore.naver.com/jiwoolap/products/13678014190",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80630057?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/52289"
     },
     {
       "id": "55909",
@@ -259,11 +259,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/55909",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15039949?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/55909",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15039949?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/55909"
     },
     {
       "id": "52169",
@@ -283,11 +283,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/52169",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80629538?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/52169",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80629538?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/52169"
     },
     {
       "id": "52823",
@@ -307,11 +307,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://hotdealmoeum.com/deal/52823",
       "url_kind": "info",
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752319",
-      "via": "https://hotdealmoeum.com/deal/52823",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752319",
+      "via": "https://hotdealmoeum.com/deal/52823"
     },
     {
       "id": "51792",
@@ -331,11 +331,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/51792",
       "url_kind": "info",
-      "origin": "https://post.malltail.com/hotdeals/view/262388",
-      "via": "https://hotdealmoeum.com/deal/51792",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://post.malltail.com/hotdeals/view/262388",
+      "via": "https://hotdealmoeum.com/deal/51792"
     },
     {
       "id": "51766",
@@ -355,11 +355,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://naver.me/FAAFKu66",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625970?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51766",
       "url_direct": "https://naver.me/FAAFKu66",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625970?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51766"
     },
     {
       "id": "51771",
@@ -379,11 +379,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://click.linkprice.com/click.php?m=wconcept&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2FProduct%2F309244063",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625526?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51771",
       "url_direct": "https://www.wconcept.co.kr/Product/309244063",
       "affiliate": "linkprice",
-      "merchant": "wconcept"
+      "merchant": "wconcept",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625526?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51771"
     },
     {
       "id": "51772",
@@ -403,11 +403,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/51772",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625403?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51772",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625403?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51772"
     },
     {
       "id": "51774",
@@ -427,11 +427,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://www.11st.co.kr/products/6934024616",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625354?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51774",
       "url_direct": "https://www.11st.co.kr/products/6934024616",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625354?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51774"
     },
     {
       "id": "51775",
@@ -451,11 +451,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://smartstore.naver.com/kidsvision/products/13662771565",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625254?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51775",
       "url_direct": "https://smartstore.naver.com/kidsvision/products/13662771565",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625254?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51775"
     },
     {
       "id": "51779",
@@ -475,11 +475,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://hotdealmoeum.com/deal/51779",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624882?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51779",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624882?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51779"
     },
     {
       "id": "51880",
@@ -499,11 +499,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/51880",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15038405?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/51880",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15038405?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/51880"
     },
     {
       "id": "51780",
@@ -523,11 +523,11 @@ window.DEAL_DATA = {
       "hot": true,
       "url": "https://brand.naver.com/momorabbitstore/shoppingstory/detail?id=5003137424",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624330?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51780",
       "url_direct": "https://brand.naver.com/momorabbitstore/shoppingstory/detail?id=5003137424",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80624330?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51780"
     },
     {
       "id": "51784",
@@ -547,11 +547,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fs.lotteon.com%2FNefXRts4S3",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80623157?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51784",
       "url_direct": "https://s.lotteon.com/NefXRts4S3",
       "affiliate": "linkprice",
-      "merchant": "lotteon"
+      "merchant": "lotteon",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80623157?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/51784"
     },
     {
       "id": "49351",
@@ -571,11 +571,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/49351",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037905?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/49351",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037905?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/49351"
     },
     {
       "id": "49182",
@@ -595,11 +595,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hi.thehyundai.com/product/40B1614690",
       "url_kind": "mall",
-      "origin": "https://eomisae.co.kr/os/213207580",
-      "via": "https://hotdealmoeum.com/deal/49182",
       "url_direct": "https://hi.thehyundai.com/product/40B1614690",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/213207580",
+      "via": "https://hotdealmoeum.com/deal/49182"
     },
     {
       "id": "48855",
@@ -619,11 +619,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://m.smartstore.naver.com/zavanas/products/5978657692",
       "url_kind": "mall",
-      "origin": "https://eomisae.co.kr/os/213191249",
-      "via": "https://hotdealmoeum.com/deal/48855",
       "url_direct": "https://m.smartstore.naver.com/zavanas/products/5978657692",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/213191249",
+      "via": "https://hotdealmoeum.com/deal/48855"
     },
     {
       "id": "48931",
@@ -643,11 +643,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/48931",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037778?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/48931",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037778?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/48931"
     },
     {
       "id": "48811",
@@ -667,11 +667,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://applink.a-bly.com/riq2ff4",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037770?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/48811",
       "url_direct": "https://applink.a-bly.com/riq2ff4",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037770?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/48811"
     },
     {
       "id": "48696",
@@ -691,11 +691,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/48696",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80622014?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/48696",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80622014?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/48696"
     },
     {
       "id": "48822",
@@ -715,11 +715,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://hotdealmoeum.com/deal/48822",
       "url_kind": "info",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037717?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/48822",
       "url_direct": null,
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15037717?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/48822"
     },
     {
       "id": "48969",
@@ -739,11 +739,11 @@ window.DEAL_DATA = {
       "hot": false,
       "url": "https://smartstore.naver.com/enblancskincare/products/13840231381",
       "url_kind": "mall",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80621871?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/48969",
       "url_direct": "https://smartstore.naver.com/enblancskincare/products/13840231381",
       "affiliate": null,
-      "merchant": null
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80621871?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/48969"
     }
   ]
 };
