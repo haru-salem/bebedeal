@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-29T04:00:51+09:00",
-    "window": "2026-11-27 ~ 2026-11-28"
+    "updated_at": "2026-11-29T06:00:50+09:00",
+    "window": "2026-11-27 ~ 2026-11-29"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "60041",
+      "title": "무탠다드 시티 경량패딩 더스티베이지 69,990",
+      "raw": null,
+      "price": 69990,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-29T05:09:00+09:00",
+      "hot": false,
+      "url": "https://shopping.naver.com/event/6ae00e7e372af778e5ea52b5",
+      "url_kind": "mall",
+      "url_direct": "https://shopping.naver.com/event/6ae00e7e372af778e5ea52b5",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/213539459",
+      "via": "https://hotdealmoeum.com/deal/60041",
+      "thumb": "https://shop-phinf.pstatic.net/20261127_116/1795746743165fRV4s_PNG/11EC9B94%2BEBA8BCEC8AACEBA6ACED8CA8EC8598EBB2A0EC8AA4ED8.png"
+    },
     {
       "id": "59155",
       "title": "디키즈 874 2.3만, 맨투맨 9900, 아이젠하워 4.6 등",
