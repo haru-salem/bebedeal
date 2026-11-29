@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-29T14:00:47+09:00",
+    "updated_at": "2026-11-29T16:00:26+09:00",
     "window": "2026-11-27 ~ 2026-11-29"
   },
   "categories": [
@@ -524,31 +524,6 @@
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752319",
       "via": "https://hotdealmoeum.com/deal/52823",
-      "thumb": null
-    },
-    {
-      "id": "51792",
-      "title": "스페인 자라(ZARA) 블프 40% 세일! 패딩 4만원대, 코트 8만원대",
-      "raw": null,
-      "price": 40000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "몰테일",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-27T13:51:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/51792",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://post.malltail.com/hotdeals/view/262388",
-      "via": "https://hotdealmoeum.com/deal/51792",
       "thumb": null
     }
   ]
