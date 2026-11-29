@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-29T16:00:26+09:00",
+    "updated_at": "2026-11-29T18:00:54+09:00",
     "window": "2026-11-27 ~ 2026-11-29"
   },
   "categories": [
@@ -47,6 +47,31 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15042127?menuid=2",
       "via": "https://hotdealmoeum.com/deal/61144",
+      "thumb": null
+    },
+    {
+      "id": "61918",
+      "title": "휠라키즈 리틀에샤페 운동화 6만원대!!!",
+      "raw": null,
+      "price": 60000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "무신사",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-29T09:48:00+09:00",
+      "hot": false,
+      "url": "https://www.musinsa.com/products/7080813",
+      "url_kind": "mall",
+      "url_direct": "https://www.musinsa.com/products/7080813",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80637445?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/61918",
       "thumb": null
     },
     {
