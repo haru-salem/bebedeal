@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-29T12:00:38+09:00",
+    "updated_at": "2026-11-29T14:00:47+09:00",
     "window": "2026-11-27 ~ 2026-11-29"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "61144",
+      "title": "쿠팡 리키즈 아동용 후드 푸퍼 다운",
+      "raw": null,
+      "price": 51750,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-29T10:53:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/61144",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15042127?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/61144",
+      "thumb": null
+    },
     {
       "id": "60619",
       "title": "시그니앙75 오션 70매 20팩 캡형 75g 고평량 엠보 아기물티슈",
@@ -525,31 +550,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://post.malltail.com/hotdeals/view/262388",
       "via": "https://hotdealmoeum.com/deal/51792",
-      "thumb": null
-    },
-    {
-      "id": "51766",
-      "title": "키즈위드 그림자극장 이야기시네마",
-      "raw": "키즈위드 그림자극장 이야기시네마 반값행사 역대 초초핫딜‼️ 선착순 6만원대🔥🔥",
-      "price": 60000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": "반값 행사·선착순",
-      "posted_at": "2026-11-27T12:11:00+09:00",
-      "hot": true,
-      "url": "https://naver.me/FAAFKu66",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/FAAFKu66",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80625970?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/51766",
       "thumb": null
     }
   ]
