@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-29T18:00:54+09:00",
+    "updated_at": "2026-11-29T20:00:51+09:00",
     "window": "2026-11-27 ~ 2026-11-29"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "62792",
+      "title": "지오다노 덕파이버 패딩 푸퍼",
+      "raw": null,
+      "price": 35000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "공홈",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-29T18:53:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/62792",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752672",
+      "via": "https://hotdealmoeum.com/deal/62792",
+      "thumb": null
+    },
     {
       "id": "61144",
       "title": "쿠팡 리키즈 아동용 후드 푸퍼 다운",
@@ -525,31 +550,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80629538?menuid=599",
       "via": "https://hotdealmoeum.com/deal/52169",
-      "thumb": null
-    },
-    {
-      "id": "52823",
-      "title": "오즈키즈 털안감 캐슈넛 부츠",
-      "raw": null,
-      "price": 21330,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "무신사",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-27T17:15:00+09:00",
-      "hot": true,
-      "url": "https://hotdealmoeum.com/deal/52823",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752319",
-      "via": "https://hotdealmoeum.com/deal/52823",
       "thumb": null
     }
   ]
