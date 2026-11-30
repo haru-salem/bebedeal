@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-11-30T20:00:53+09:00",
+    "updated_at": "2026-11-30T22:00:42+09:00",
     "window": "2026-11-28 ~ 2026-11-30"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "54024",
+      "title": "퍼기 대용량 이유식큐브 할인하네용 10구 1+1 개당 1만원대!! 이유식큐브8P 5천원대 핫딜까지!",
+      "raw": "🧊 퍼기 대용량 이유식큐브 할인하네용 10구 1+1 개당 1만원대!! 이유식큐브8P 5천원대 핫딜까지!🧊",
+      "price": 10000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-30T20:30:00+09:00",
+      "hot": false,
+      "url": "https://brand.naver.com/kidsmile/shoppingstory/detail?id=5003169403&page=1&nt_source=naver_cafe&nt_medium=live.261201",
+      "url_kind": "mall",
+      "url_direct": "https://brand.naver.com/kidsmile/shoppingstory/detail?id=5003169403&page=1&nt_source=naver_cafe&nt_medium=live.261201",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80648777?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/54024",
+      "thumb": null
+    },
     {
       "id": "53947",
       "title": "무신사 탱커 라이트 패딩 자켓 3.99",
@@ -151,7 +176,7 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "53862",
+      "id": "53857",
       "title": "나이키) 사이버 먼데이 SALE 국내가 21만원 키즈 패딩이 약 7만원 대!",
       "raw": null,
       "price": 210000,
@@ -164,15 +189,15 @@ window.DEAL_DATA = {
       "cat": "cloth",
       "kind": null,
       "note": null,
-      "posted_at": "2026-11-30T15:08:00+09:00",
+      "posted_at": "2026-11-30T14:49:00+09:00",
       "hot": false,
-      "url": "https://hotdealmoeum.com/deal/53862",
+      "url": "https://hotdealmoeum.com/deal/53857",
       "url_kind": "info",
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": "https://post.malltail.com/hotdeals/view/262414",
-      "via": "https://hotdealmoeum.com/deal/53862",
+      "origin": "https://post.malltail.com/hotdeals/view/262413",
+      "via": "https://hotdealmoeum.com/deal/53857",
       "thumb": null
     },
     {
@@ -598,31 +623,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752539",
       "via": "https://hotdealmoeum.com/deal/53544",
-      "thumb": null
-    },
-    {
-      "id": "53605",
-      "title": "예뻐서 제꺼도 샀어요!! 타미키즈 클래식 케이블 가디건",
-      "raw": null,
-      "price": 45311,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-28T16:33:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/53605",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80634194?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/53605",
       "thumb": null
     }
   ]
