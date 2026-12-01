@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-02T06:00:51+09:00",
-    "window": "2026-11-30 ~ 2026-12-01"
+    "updated_at": "2026-12-02T08:01:07+09:00",
+    "window": "2026-11-30 ~ 2026-12-02"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "58540",
+      "title": "무신사//키즈 에브리데이 발리 15 보드숏",
+      "raw": null,
+      "price": 4900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-02T00:44:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/58540",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15047809?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/58540",
+      "thumb": null
+    },
     {
       "id": "56788",
       "title": "맘가이드A등급 앙블랑 아기물티슈 80고평량 네이비 20팩",
@@ -648,31 +673,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80648764?menuid=599",
       "via": "https://hotdealmoeum.com/deal/54108",
-      "thumb": null
-    },
-    {
-      "id": "54083",
-      "title": "폴햄키즈 기모 후드티 / 카고 스트레이트 바지 택1",
-      "raw": null,
-      "price": 3000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데온",
-      "shipping": null,
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-30T18:16:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/54083",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752872",
-      "via": "https://hotdealmoeum.com/deal/54083",
       "thumb": null
     }
   ]
