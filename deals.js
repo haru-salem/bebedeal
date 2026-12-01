@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-01T18:01:01+09:00",
+    "updated_at": "2026-12-01T20:00:45+09:00",
     "window": "2026-11-30 ~ 2026-12-01"
   },
   "categories": [
@@ -673,6 +673,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15044517?menuid=2",
       "via": "https://hotdealmoeum.com/deal/53886",
+      "thumb": null
+    },
+    {
+      "id": "53862",
+      "title": "나이키) 사이버 먼데이 SALE 국내가 21만원 키즈 패딩이 약 7만원 대!",
+      "raw": null,
+      "price": 210000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "몰테일",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-11-30T15:08:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/53862",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://post.malltail.com/hotdeals/view/262414",
+      "via": "https://hotdealmoeum.com/deal/53862",
       "thumb": null
     }
   ]
