@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-02T04:01:00+09:00",
+    "updated_at": "2026-12-02T06:00:51+09:00",
     "window": "2026-11-30 ~ 2026-12-01"
   },
   "categories": [
@@ -426,6 +426,31 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
+      "id": "58048",
+      "title": "상하목장 유기농 아기치즈 8종 1~4단계 80매 27640원~",
+      "raw": null,
+      "price": 27640,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "롯데온",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-01T08:56:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2592814783",
+      "url_kind": "mall",
+      "url_direct": "https://www.lotteon.com/p/product/LO2592814783",
+      "affiliate": "linkprice",
+      "merchant": "lotteon",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80651380?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/58048",
+      "thumb": null
+    },
+    {
       "id": "54131",
       "title": "아이러브베베 시그니앙 82평량 물티슈 70매 20팩",
       "raw": null,
@@ -648,31 +673,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752872",
       "via": "https://hotdealmoeum.com/deal/54083",
-      "thumb": null
-    },
-    {
-      "id": "53947",
-      "title": "무신사 탱커 라이트 패딩 자켓 3.99",
-      "raw": null,
-      "price": 39900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-11-30T17:23:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/53947",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/213758751",
-      "via": "https://hotdealmoeum.com/deal/53947",
       "thumb": null
     }
   ]
