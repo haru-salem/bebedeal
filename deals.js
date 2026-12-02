@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-02T20:01:27+09:00",
+    "updated_at": "2026-12-02T22:00:37+09:00",
     "window": "2026-12-01 ~ 2026-12-02"
   },
   "categories": [
@@ -598,31 +598,6 @@ window.DEAL_DATA = {
       "merchant": "auction",
       "origin": "https://eomisae.co.kr/os/213905107",
       "via": "https://hotdealmoeum.com/deal/54772",
-      "thumb": null
-    },
-    {
-      "id": "54766",
-      "title": "골드윈 크리스탈라이트 퍼텍스 퀀텀 패딩 56만원대",
-      "raw": null,
-      "price": 560000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-01T14:32:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/54766",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/213893440",
-      "via": "https://hotdealmoeum.com/deal/54766",
       "thumb": null
     }
   ]
