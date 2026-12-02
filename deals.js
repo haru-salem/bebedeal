@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-03T02:01:02+09:00",
+    "updated_at": "2026-12-03T04:00:57+09:00",
     "window": "2026-12-01 ~ 2026-12-02"
   },
   "categories": [
