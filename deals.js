@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-03T04:00:57+09:00",
+    "updated_at": "2026-12-03T06:00:30+09:00",
     "window": "2026-12-01 ~ 2026-12-02"
   },
   "categories": [
@@ -573,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753203",
       "via": "https://hotdealmoeum.com/deal/55898",
-      "thumb": null
-    },
-    {
-      "id": "55246",
-      "title": "런드리서핑 중성세제 B급 8,900원(무배) 패딩세탁 가능",
-      "raw": null,
-      "price": 8900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-01T17:22:00+09:00",
-      "hot": false,
-      "url": "https://m.smartstore.naver.com/laundrysu...3893732949",
-      "url_kind": "mall",
-      "url_direct": "https://m.smartstore.naver.com/laundrysu...3893732949",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/rt/213928338",
-      "via": "https://hotdealmoeum.com/deal/55246",
       "thumb": null
     }
   ]
