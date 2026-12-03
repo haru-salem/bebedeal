@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-03T20:01:16+09:00",
+    "updated_at": "2026-12-03T22:00:52+09:00",
     "window": "2026-12-01 ~ 2026-12-03"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "70397",
+      "title": "겨울 데일리 패딩으로 딱~ 블루독 에센셜패딩점퍼",
+      "raw": null,
+      "price": 49140,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-03T20:33:00+09:00",
+      "hot": false,
+      "url": "https://naver.me/56XWcSYm",
+      "url_kind": "mall",
+      "url_direct": "https://naver.me/56XWcSYm",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80672301?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/70397",
+      "thumb": "https://contents.lotteon.com/itemimage/20261203140446/LE/12/22/92/59/87/_1/33/94/38/64/4/LE1222925987_1339438644_1.jpg"
+    },
     {
       "id": "69508",
       "title": "스파오키즈 파자마 9,970원 유배 110~20사이즈 고고",
@@ -426,31 +451,6 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "59402",
-      "title": "넘 귀여워요 헬로미니미 토끼 아기띠 워머",
-      "raw": "넘 귀여워요❤️ 헬로미니미 토끼 아기띠 워머",
-      "price": 39900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-02T10:01:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/59402",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80659705?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/59402",
-      "thumb": null
-    },
-    {
       "id": "59496",
       "title": "모모래빗 기저귀 쟁임 이벤트 낮밤 팬티기저귀 12팩 89,900원(49% 할인)",
       "raw": null,
@@ -548,31 +548,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80657944?menuid=599",
       "via": "https://hotdealmoeum.com/deal/56788",
-      "thumb": null
-    },
-    {
-      "id": "56506",
-      "title": "완전 기대이상 문신패딩 100%확신 블랙야크 숏다운 체감16만원대!!(올해 신상)",
-      "raw": "완전 기대이상🥰 문신패딩 100%확신🖤🖤 블랙야크 숏다운 체감16만원대!!(올해 신상🌟)",
-      "price": 160000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-01T22:23:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/FTd6sept",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/FTd6sept",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80657715?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/56506",
       "thumb": null
     }
   ]
