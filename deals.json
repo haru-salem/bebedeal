@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-04T06:00:32+09:00",
-    "window": "2026-12-02 ~ 2026-12-03"
+    "updated_at": "2026-12-04T08:00:30+09:00",
+    "window": "2026-12-02 ~ 2026-12-04"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "74325",
+      "title": "크로커다일 덕다운 숏패딩",
+      "raw": null,
+      "price": 51800,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "카카오쇼핑",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-04T06:11:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/74325",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15052476?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/74325",
+      "thumb": null
+    },
     {
       "id": "72683",
       "title": "[리틀스푼] 아기 유기농 쌀과자 6봉 / 9,900원 무료배송 <떡뻥 2봉 + 롱뻥스틱 2봉 + 소프트팡 2봉>초성퀴즈이벤트 리틀스푼 딸기간식 5종세트 증정",
@@ -497,31 +522,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15048632?menuid=2",
       "via": "https://hotdealmoeum.com/deal/59751",
-      "thumb": null
-    },
-    {
-      "id": "59808",
-      "title": "BAY-B 유아 아동 겨울 방한 방수 패딩 장갑 모음 T멤",
-      "raw": null,
-      "price": 8450,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "11번가",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-02T11:47:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/59808",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80660723?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/59808",
       "thumb": null
     }
   ]
