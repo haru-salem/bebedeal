@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-03T12:00:39+09:00",
+    "updated_at": "2026-12-03T14:00:35+09:00",
     "window": "2026-12-01 ~ 2026-12-03"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "67660",
+      "title": "네파 신상 롱패딩 에센셜 슈퍼롱다운자켓 13만원대",
+      "raw": null,
+      "price": 130000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-03T12:27:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/67660",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80668736?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/67660",
+      "thumb": null
+    },
     {
       "id": "66964",
       "title": "자바나스 구스다운 숏패딩 (블랙,라이트그레이)",
@@ -548,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80657944?menuid=599",
       "via": "https://hotdealmoeum.com/deal/56788",
-      "thumb": null
-    },
-    {
-      "id": "56506",
-      "title": "완전 기대이상 문신패딩 100%확신 블랙야크 숏다운 체감16만원대!!(올해 신상)",
-      "raw": "완전 기대이상🥰 문신패딩 100%확신🖤🖤 블랙야크 숏다운 체감16만원대!!(올해 신상🌟)",
-      "price": 160000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-01T22:23:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/FTd6sept",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/FTd6sept",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80657715?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/56506",
       "thumb": null
     }
   ]
