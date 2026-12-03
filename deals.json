@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-03T18:00:53+09:00",
+    "updated_at": "2026-12-03T20:01:16+09:00",
     "window": "2026-12-01 ~ 2026-12-03"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "69508",
+      "title": "스파오키즈 파자마 9,970원 유배 110~20사이즈 고고",
+      "raw": null,
+      "price": 9970,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "이랜드몰",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-03T16:06:00+09:00",
+      "hot": false,
+      "url": "https://www.elandmall.co.kr/i/item?detailCompositiongroupSn=1&detailCompositionItemNo=2508025211&detailCompositionNum=3&itemNo=2607482047&lowerVendNo=LV16003626",
+      "url_kind": "mall",
+      "url_direct": "https://www.elandmall.co.kr/i/item?detailCompositiongroupSn=1&detailCompositionItemNo=2508025211&detailCompositionNum=3&itemNo=2607482047&lowerVendNo=LV16003626",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15051542?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/69508",
+      "thumb": "https://item.elandrs.com/r/image/item/2026-12-03/c0300554-cc5e-45cc-b680-e0688b0ef81c.jpg"
+    },
     {
       "id": "67660",
       "title": "네파 신상 롱패딩 에센셜 슈퍼롱다운자켓 13만원대",
@@ -472,31 +497,6 @@
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753326",
       "via": "https://hotdealmoeum.com/deal/59284",
-      "thumb": null
-    },
-    {
-      "id": "59209",
-      "title": "상하목장 유기농 아기치즈 1~4단계 80매",
-      "raw": null,
-      "price": 27640,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데온",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "food",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-02T08:57:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2592814783%3Fch_no%3D100870%26ch_dtl_no%3D1035921",
-      "url_kind": "mall",
-      "url_direct": "https://www.lotteon.com/p/product/LO2592814783?ch_no=100870&ch_dtl_no=1035921",
-      "affiliate": "linkprice",
-      "merchant": "lotteon",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80659245?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/59209",
       "thumb": null
     },
     {
