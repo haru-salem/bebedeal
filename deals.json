@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-05T14:00:29+09:00",
+    "updated_at": "2026-12-05T16:00:26+09:00",
     "window": "2026-12-03 ~ 2026-12-05"
   },
   "categories": [
@@ -47,6 +47,31 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80682632?menuid=599",
       "via": "https://hotdealmoeum.com/deal/83259",
+      "thumb": null
+    },
+    {
+      "id": "84088",
+      "title": "미피 아동용 컬러 방한 실내화",
+      "raw": null,
+      "price": 5900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-05T11:01:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/84088",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15054787?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/84088",
       "thumb": null
     },
     {
@@ -522,31 +547,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80672525?menuid=599",
       "via": "https://hotdealmoeum.com/deal/72422",
-      "thumb": null
-    },
-    {
-      "id": "71289",
-      "title": "나이키 키즈 조던 다운 8종",
-      "raw": null,
-      "price": 96040,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-03T20:50:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/71289",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753875",
-      "via": "https://hotdealmoeum.com/deal/71289",
       "thumb": null
     }
   ]
