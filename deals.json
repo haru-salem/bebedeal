@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-05T20:00:37+09:00",
+    "updated_at": "2026-12-05T22:00:40+09:00",
     "window": "2026-12-03 ~ 2026-12-05"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "86852",
+      "title": "아디다스 아스트라스타 부츠",
+      "raw": null,
+      "price": 46490,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "옥션",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-05T20:16:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/86852",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754304",
+      "via": "https://hotdealmoeum.com/deal/86852",
+      "thumb": null
+    },
     {
       "id": "86323",
       "title": "드시모네 키즈프리미엄 2box 72,854",
