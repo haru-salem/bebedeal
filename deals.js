@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-05T22:00:40+09:00",
-    "window": "2026-12-03 ~ 2026-12-05"
+    "updated_at": "2026-12-06T00:00:31+09:00",
+    "window": "2026-12-04 ~ 2026-12-05"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "87465",
+      "title": "유아부터 초딩까지~블루독 기모 트레이닝 상하복세트",
+      "raw": null,
+      "price": 31065,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-05T21:17:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/87465",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80685244?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/87465",
+      "thumb": null
+    },
     {
       "id": "86852",
       "title": "아디다스 아스트라스타 부츠",
@@ -548,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/214484230",
       "via": "https://hotdealmoeum.com/deal/79793",
-      "thumb": null
-    },
-    {
-      "id": "72683",
-      "title": "[리틀스푼] 아기 유기농 쌀과자 6봉 / 9,900원 무료배송 <떡뻥 2봉 + 롱뻥스틱 2봉 + 소프트팡 2봉>초성퀴즈이벤트 리틀스푼 딸기간식 5종세트 증정",
-      "raw": "🌾[리틀스푼] 아기 유기농 쌀과자 6봉 / 9,900원 무료배송📢 <떡뻥 2봉 + 롱뻥스틱 2봉 + 소프트팡 2봉>🌾초성퀴즈이벤트 👉 리틀스푼 딸기간식 5종세트 증정",
-      "price": 9900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "food",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-03T23:25:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/72683",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80673566?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/72683",
       "thumb": null
     }
   ]
