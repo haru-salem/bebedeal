@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-05T12:00:29+09:00",
+    "updated_at": "2026-12-05T14:00:29+09:00",
     "window": "2026-12-03 ~ 2026-12-05"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "83259",
+      "title": "키즈 비타민 꾸미 2박스+성장꾸미+디즈니키링",
+      "raw": null,
+      "price": 27900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "11번가",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-05T11:15:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/83259",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80682632?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/83259",
+      "thumb": null
+    },
     {
       "id": "82237",
       "title": "자동차 좋아하는 애 있는 집은 인제스피디움 무조건이에요;; 키즈카페 카박물관 사우나까지 1박 9만원대부터!!",
@@ -524,31 +549,6 @@ window.DEAL_DATA = {
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753875",
       "via": "https://hotdealmoeum.com/deal/71289",
       "thumb": null
-    },
-    {
-      "id": "70397",
-      "title": "겨울 데일리 패딩으로 딱~ 블루독 에센셜패딩점퍼",
-      "raw": null,
-      "price": 49140,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-03T20:33:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/56XWcSYm",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/56XWcSYm",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80672301?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/70397",
-      "thumb": "https://contents.lotteon.com/itemimage/20261204162227/LE/12/22/92/59/87/_1/33/94/38/64/4/LE1222925987_1339438644_1.jpg"
     }
   ]
 };
