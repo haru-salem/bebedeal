@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-06T08:01:25+09:00",
-    "window": "2026-12-04 ~ 2026-12-05"
+    "updated_at": "2026-12-06T10:01:03+09:00",
+    "window": "2026-12-04 ~ 2026-12-06"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "90318",
+      "title": "마이비데키즈 40매 9개",
+      "raw": null,
+      "price": 9990,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-06T07:36:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/90318",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15056023?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/90318",
+      "thumb": null
+    },
     {
       "id": "87465",
       "title": "유아부터 초딩까지~블루독 기모 트레이닝 상하복세트",
@@ -547,31 +572,6 @@
       "merchant": "lotteon",
       "origin": "https://eomisae.co.kr/os/214479880",
       "via": "https://hotdealmoeum.com/deal/79616",
-      "thumb": null
-    },
-    {
-      "id": "79793",
-      "title": "나나미카 26fw 패딩 머플러 체감 7.5만 언더",
-      "raw": null,
-      "price": 75000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-04T00:00:00+09:00",
-      "hot": false,
-      "url": "https://smartstore.naver.com/tutto-bene/products/12800812381",
-      "url_kind": "mall",
-      "url_direct": "https://smartstore.naver.com/tutto-bene/products/12800812381",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/214484230",
-      "via": "https://hotdealmoeum.com/deal/79793",
       "thumb": null
     }
   ]
