@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-06T14:00:44+09:00",
+    "updated_at": "2026-12-06T16:01:02+09:00",
     "window": "2026-12-04 ~ 2026-12-06"
   },
   "categories": [
@@ -73,6 +73,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80685244?menuid=599",
       "via": "https://hotdealmoeum.com/deal/87465",
+      "thumb": null
+    },
+    {
+      "id": "91993",
+      "title": "자바나스 덕다운 푸퍼 숏 패딩",
+      "raw": null,
+      "price": 48900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "롯데온",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-05T20:33:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/91993",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754305",
+      "via": "https://hotdealmoeum.com/deal/91993",
       "thumb": null
     },
     {
@@ -498,31 +523,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80675183?menuid=599",
       "via": "https://hotdealmoeum.com/deal/75776",
-      "thumb": null
-    },
-    {
-      "id": "75440",
-      "title": "리빙메이트 국산 젖병소재 트라이탄 식판세트",
-      "raw": null,
-      "price": 16290,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "food",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-04T08:22:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/75440",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15052581?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/75440",
       "thumb": null
     }
   ]
