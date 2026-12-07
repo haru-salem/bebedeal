@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-08T06:00:34+09:00",
+    "updated_at": "2026-12-08T08:00:41+09:00",
     "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "105538",
+      "title": "닥스키즈 신발주머니",
+      "raw": null,
+      "price": 8990,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-08T00:02:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/105538",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15059565?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/105538",
+      "thumb": null
+    },
     {
       "id": "103069",
       "title": "[라비킷] 4세대 출수형 분유포트 선착순 구매자 100명께 8만원 상당 두상베개를 드려요 / 초성퀴즈이벤트 진행 중 마이리무버 얼룩제거제 증정",
