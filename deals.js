@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-08T00:00:47+09:00",
-    "window": "2026-12-06 ~ 2026-12-07"
+    "updated_at": "2026-12-08T02:03:54+09:00",
+    "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "103069",
+      "title": "[라비킷] 4세대 출수형 분유포트 선착순 구매자 100명께 8만원 상당 두상베개를 드려요 / 초성퀴즈이벤트 진행 중 마이리무버 얼룩제거제 증정",
+      "raw": "💙[라비킷] 4세대 출수형 분유포트 🍼 선착순 구매자 100명께 8만원 상당 두상베개를 드려요🎁 / 초성퀴즈이벤트 진행 중 👉 마이리무버 얼룩제거제 증정",
+      "price": 80000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-08T00:00:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/103069",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80699795?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/103069",
+      "thumb": null
+    },
     {
       "id": "102000",
       "title": "이너로 입혀요 요즘 날씨에〰탑텐키즈 유아 경량 베스트 8,940원 3장이상무배",
@@ -426,28 +451,28 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "95822",
-      "title": "20여개 출판사 추천 도서 모음! 역대급 도서 프로젝트 <그림책>을 태교로 추천하는 이유와 베스트 도서 모음전 / 도서 구매자 모두, 최대 15,000원 네이버페",
-      "raw": "20여개 출판사 추천 도서 모음! 역대급 도서 프로젝트 <그림책>을 태교로 추천하는 이유와 베스트 도서 모음전 / 도서 구매자 모두, 최대 15,000원 네이버페이 증정! / 🎁댓글이벤트 진행 중",
-      "price": 15000,
+      "id": "103209",
+      "title": "겨울특가 아동 방한양말 5켤레",
+      "raw": null,
+      "price": 6750,
       "price_label": null,
       "list_price": null,
       "unit": null,
-      "seller": "태교",
+      "seller": "기타",
       "shipping": null,
       "source": "맘스홀릭",
-      "cat": "toy",
+      "cat": "cloth",
       "kind": null,
       "note": null,
-      "posted_at": "2026-12-06T22:53:00+09:00",
+      "posted_at": "2026-12-07T00:09:00+09:00",
       "hot": false,
-      "url": "https://hotdealmoeum.com/deal/95822",
+      "url": "https://hotdealmoeum.com/deal/103209",
       "url_kind": "info",
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80691132?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/95822",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80691645?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/103209",
       "thumb": null
     }
   ]
