@@ -847,6 +847,22 @@ def deal_links(deal_id: str, url: str | None, url_kind: str | None,
     }
 
 
+def link_looks_truncated(url: str) -> bool:
+    """본문에 ...로 줄여 쓴 주소는 실제 페이지 주소가 아니다."""
+    return "..." in url or "\u2026" in url or any(ch.isspace() for ch in url)
+
+
+def info_page_ok(deal_id: str, timeout: int = 15) -> bool:
+    """공개 정보 페이지가 실제로 열리는지 확인한다(없는 딜은 '찾는 딜이 없어요')."""
+    try:
+        page = fetch(f"{BASE}/deal/{deal_id}", timeout=timeout)
+    except (urllib.error.URLError, TimeoutError, ValueError, OSError):
+        return False
+    m = HTML_TITLE_RE.search(page) or OG_TITLE_RE.search(page) or OG_TITLE_RE_REV.search(page)
+    title = _html.unescape(m.group(1)) if m else ""
+    return "찾는 딜이 없어요" not in title
+
+
 def check_links(deals: list[dict]) -> list[str]:
     """클릭 링크 점검: https 이고 cafe.naver.com 이 아니며, 제휴 링크에는 A 코드가 들어 있을 것."""
     bad = [d["id"] for d in deals
@@ -862,6 +878,9 @@ def normalize_links(cands: list[str]) -> list[str]:
     for c in cands:
         c = _html.unescape(c.strip()).strip('.,;)\'"')
         if not c.startswith("http"):
+            continue
+        # 본문에 보기 좋게 줄여 쓴 주소(.../s...&page=1)는 실제 페이지가 아니다.
+        if "..." in c or "\u2026" in c or any(ch.isspace() for ch in c):
             continue
         c = unwrap_affiliate(c)
         c = clean_params(c)
@@ -1278,6 +1297,27 @@ def main() -> int:
         return 1
 
     bad = check_links(deals)
+
+    # 깨진 링크는 내보내지 않는다: 잘린 상품 주소는 공개 정보 페이지로 돌리고,
+    # 정보 페이지마저 없는(삭제·만료) 딜은 목록에서 뺀다.
+    kept, gone = [], []
+    for d in deals:
+        url = d.get("url") or ""
+        if d.get("url_kind") == "mall" and not link_looks_truncated(url):
+            kept.append(d)
+            continue
+        if d.get("url_kind") == "mall":
+            d.update(deal_links(d["id"], None, None, merchants))
+        if info_page_ok(d["id"]):
+            kept.append(d)
+        else:
+            gone.append(d["id"])
+    if gone:
+        print(f"정보 페이지가 없는 딜 {len(gone)}건은 제외: {gone}")
+    deals = kept
+    if not deals:
+        print("남은 딜이 없다.", file=sys.stderr)
+        return 1
 
     doc = {
         "site": {

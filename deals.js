@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-07T10:01:58+09:00",
+    "updated_at": "2026-12-07T10:08:55+09:00",
     "window": "2026-12-05 ~ 2026-12-07"
   },
   "categories": [
@@ -66,9 +66,9 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-12-07T08:57:00+09:00",
       "hot": false,
-      "url": "https://m.smartstore.naver.com/artemoa/s...amp;page=1",
-      "url_kind": "mall",
-      "url_direct": "https://m.smartstore.naver.com/artemoa/s...amp;page=1",
+      "url": "https://hotdealmoeum.com/deal/67108",
+      "url_kind": "info",
+      "url_direct": null,
       "affiliate": null,
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/214774959",
@@ -396,7 +396,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754305",
       "via": "https://hotdealmoeum.com/deal/67436",
       "thumb": null
     },
@@ -421,7 +421,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754304",
       "via": "https://hotdealmoeum.com/deal/67437",
       "thumb": null
     },
@@ -446,7 +446,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15055492?menuid=2",
       "via": "https://hotdealmoeum.com/deal/67216",
       "thumb": null
     },
@@ -471,7 +471,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15055371?menuid=2",
       "via": "https://hotdealmoeum.com/deal/67219",
       "thumb": null
     },
@@ -496,7 +496,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754266",
       "via": "https://hotdealmoeum.com/deal/67446",
       "thumb": null
     },
@@ -521,7 +521,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80682632?menuid=599",
       "via": "https://hotdealmoeum.com/deal/67313",
       "thumb": null
     },
@@ -546,7 +546,7 @@ window.DEAL_DATA = {
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15054787?menuid=2",
       "via": "https://hotdealmoeum.com/deal/67243",
       "thumb": null
     },
@@ -566,12 +566,12 @@ window.DEAL_DATA = {
       "note": null,
       "posted_at": "2026-12-05T00:41:00+09:00",
       "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Flink.gmarket.co.kr%2FbLXVVB531",
-      "url_kind": "mall",
-      "url_direct": "https://link.gmarket.co.kr/bLXVVB531",
-      "affiliate": "linkprice",
-      "merchant": "gmarket",
-      "origin": "https://eomisae.co.kr/rt/214226873",
+      "url": "https://hotdealmoeum.com/deal/67319",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80681269?menuid=599",
       "via": "https://hotdealmoeum.com/deal/67319",
       "thumb": null
     }
