@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-08T08:00:41+09:00",
+    "updated_at": "2026-12-08T10:00:56+09:00",
     "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "106263",
+      "title": "쿠팡 스파오키즈 기모셋업 28,450원 큰사이즈 없음",
+      "raw": null,
+      "price": 28450,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-08T08:46:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/106263",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15059839?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/106263",
+      "thumb": null
+    },
     {
       "id": "105538",
       "title": "닥스키즈 신발주머니",
@@ -222,31 +247,6 @@
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/214880154",
       "via": "https://hotdealmoeum.com/deal/100289",
-      "thumb": null
-    },
-    {
-      "id": "100088",
-      "title": "YALE KIDS 공식) 예일키즈 스몰 럭비로고 상하세트 체감가",
-      "raw": null,
-      "price": 20066,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-07T17:59:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/xeFMcy9Y",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/xeFMcy9Y",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15058959?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/100088",
       "thumb": null
     },
     {
@@ -472,31 +472,6 @@
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/214763040",
       "via": "https://hotdealmoeum.com/deal/95893",
-      "thumb": null
-    },
-    {
-      "id": "103209",
-      "title": "겨울특가 아동 방한양말 5켤레",
-      "raw": null,
-      "price": 6750,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-07T00:09:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/103209",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80691645?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/103209",
       "thumb": null
     }
   ]
