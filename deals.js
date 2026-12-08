@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-08T12:00:36+09:00",
+    "updated_at": "2026-12-08T14:00:38+09:00",
     "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
@@ -426,28 +426,28 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "67107",
-      "title": "일부사이즈 가격오름// 쿠팡 /가 예일키즈 아동용 스몰로고 예일 맨투맨 셋업 / 27.900원",
+      "id": "68787",
+      "title": "타고가요 아동용 캐리어 오리지널",
       "raw": null,
-      "price": 27900,
+      "price": 119280,
       "price_label": null,
       "list_price": null,
       "unit": null,
-      "seller": "기타",
+      "seller": "쿠팡",
       "shipping": null,
       "source": "맘이베베",
-      "cat": "cloth",
+      "cat": "toy",
       "kind": null,
       "note": null,
-      "posted_at": "2026-12-07T04:27:00+09:00",
+      "posted_at": "2026-12-07T07:25:00+09:00",
       "hot": false,
-      "url": "https://hotdealmoeum.com/deal/67107",
+      "url": "https://hotdealmoeum.com/deal/68787",
       "url_kind": "info",
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15057504?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/67107",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15057541?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/68787",
       "thumb": null
     }
   ]
