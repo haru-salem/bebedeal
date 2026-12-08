@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-08T16:02:13+09:00",
+    "updated_at": "2026-12-08T18:02:39+09:00",
     "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "109734",
+      "title": "네추럴라이즈 키즈 비타민 꾸미 2박스+알로에스틱 1박스",
+      "raw": null,
+      "price": 22700,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "카카오쇼핑",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-08T17:17:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/109734",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754934",
+      "via": "https://hotdealmoeum.com/deal/109734",
+      "thumb": null
+    },
     {
       "id": "108776",
       "title": "나이키 클럽 써마 핏 다운 패딩",
