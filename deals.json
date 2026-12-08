@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-08T18:02:39+09:00",
+    "updated_at": "2026-12-08T20:00:48+09:00",
     "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "110503",
+      "title": "전쟁용 워모 울 블렌딩 패딩 코트",
+      "raw": null,
+      "price": 35120,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": "무료배송",
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-08T19:05:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4909636515",
+      "url_kind": "mall",
+      "url_direct": "https://item.gmarket.co.kr/Item?goodscode=4909636515",
+      "affiliate": "linkprice",
+      "merchant": "gmarket",
+      "origin": "https://eomisae.co.kr/os/215062709",
+      "via": "https://hotdealmoeum.com/deal/110503",
+      "thumb": null
+    },
     {
       "id": "109734",
       "title": "네추럴라이즈 키즈 비타민 꾸미 2박스+알로에스틱 1박스",
