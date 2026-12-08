@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-09T00:03:25+09:00",
+    "updated_at": "2026-12-09T02:03:24+09:00",
     "window": "2026-12-07 ~ 2026-12-08"
   },
   "categories": [
@@ -376,6 +376,31 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
+      "id": "113208",
+      "title": "지오다노 073925 볼패딩 푸파",
+      "raw": null,
+      "price": 29640,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-08T00:00:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3288569001",
+      "url_kind": "mall",
+      "url_direct": "https://item.gmarket.co.kr/Item?goodscode=3288569001",
+      "affiliate": "linkprice",
+      "merchant": "gmarket",
+      "origin": "https://eomisae.co.kr/os/215105998",
+      "via": "https://hotdealmoeum.com/deal/113208",
+      "thumb": null
+    },
+    {
       "id": "102000",
       "title": "이너로 입혀요 요즘 날씨에〰탑텐키즈 유아 경량 베스트 8,940원 3장이상무배",
       "raw": "이너로 입혀요 요즘 날씨에〰️💕탑텐키즈 유아 경량 베스트 8,940원 3장이상무배",
@@ -473,31 +498,6 @@ window.DEAL_DATA = {
       "merchant": "auction",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80698306?menuid=599",
       "via": "https://hotdealmoeum.com/deal/101444",
-      "thumb": null
-    },
-    {
-      "id": "101194",
-      "title": "아띠래빗 연말선물전 하네요ㅎㅎ 아기병풍 2만원대! 퍼니북 비지북2 신상 첫 런칭 할인~52%",
-      "raw": "아띠래빗 연말선물전 하네요ㅎㅎ🎁❤️ 아기병풍 2만원대! 퍼니북 비지북2 신상 첫 런칭 할인~52%",
-      "price": 20000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-07T20:30:00+09:00",
-      "hot": false,
-      "url": "https://brand.naver.com/attirabbit/shoppingstory/detail?id=5003177876&page=1&nt_source=naver_cafe&nt_medium=live.2612089",
-      "url_kind": "mall",
-      "url_direct": "https://brand.naver.com/attirabbit/shoppingstory/detail?id=5003177876&page=1&nt_source=naver_cafe&nt_medium=live.2612089",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80698282?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/101194",
       "thumb": null
     }
   ]
