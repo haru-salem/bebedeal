@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-10T06:00:31+09:00",
+    "updated_at": "2026-12-10T08:00:39+09:00",
     "window": "2026-12-09 ~ 2026-12-10"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "126967",
+      "title": "월튼키즈 노르딕 양털 플리스 티셔츠 (110-150)",
+      "raw": null,
+      "price": 12560,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-10T02:00:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/126967",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15064248?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/126967",
+      "thumb": null
+    },
     {
       "id": "124998",
       "title": "시그니앙 골드퍼플 70매 20팩 82평량 물티슈",
