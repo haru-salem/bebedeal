@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-10T02:01:42+09:00",
+    "updated_at": "2026-12-10T04:00:26+09:00",
     "window": "2026-12-09 ~ 2026-12-10"
   },
   "categories": [
@@ -298,6 +298,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80713736?menuid=599",
       "via": "https://hotdealmoeum.com/deal/123432",
+      "thumb": null
+    },
+    {
+      "id": "125463",
+      "title": "네파키즈 패딩 슬립온 29,610원 브랜드 신발 ~85% 핫딜 (쿠폰+무배)",
+      "raw": "네파키즈 패딩 슬립온 29,610원🔥 브랜드 신발 ~85% 핫딜 (쿠폰+무배)",
+      "price": 29610,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": "무료배송",
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-09T20:12:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/125463",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80713605?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/125463",
       "thumb": null
     },
     {
@@ -623,31 +648,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80708582?menuid=599",
       "via": "https://hotdealmoeum.com/deal/118371",
-      "thumb": null
-    },
-    {
-      "id": "118181",
-      "title": "스파오키즈 아동 NYC기모 세트 23,450원(농카 22,270원) 110-140사이즈만",
-      "raw": null,
-      "price": 23450,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-09T08:58:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/118181",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15062112?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/118181",
       "thumb": null
     }
   ]
