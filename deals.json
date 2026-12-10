@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-11T06:02:56+09:00",
+    "updated_at": "2026-12-11T08:00:27+09:00",
     "window": "2026-12-09 ~ 2026-12-11"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "137668",
+      "title": "패딩 39000원 유료배송",
+      "raw": null,
+      "price": 39000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "플랙/공식홈",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-11T06:44:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/137668",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15066691?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/137668",
+      "thumb": null
+    },
     {
       "id": "135157",
       "title": "베네통키즈 여아!! 입학/고학년 책가방 71,310원~ 무배",
@@ -647,31 +672,6 @@
       "merchant": "gmarket",
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15063890?menuid=2",
       "via": "https://hotdealmoeum.com/deal/124365",
-      "thumb": null
-    },
-    {
-      "id": "124583",
-      "title": "나이키 FLC 오버사이즈 기모 맨투맨 키즈",
-      "raw": null,
-      "price": 24650,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데아이몰",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-09T22:34:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/124583",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755340",
-      "via": "https://hotdealmoeum.com/deal/124583",
       "thumb": null
     }
   ]
