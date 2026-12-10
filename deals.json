@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-10T22:01:53+09:00",
+    "updated_at": "2026-12-11T00:00:22+09:00",
     "window": "2026-12-09 ~ 2026-12-10"
   },
   "categories": [
@@ -647,31 +647,6 @@
       "merchant": "lotteon",
       "origin": "https://eomisae.co.kr/os/215219805",
       "via": "https://hotdealmoeum.com/deal/123181",
-      "thumb": null
-    },
-    {
-      "id": "123432",
-      "title": "미리 신학기준비~ 내셔널지오그래픽키즈 26년 신상 고학년 하이드백팩",
-      "raw": null,
-      "price": 84580,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-09T20:34:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/123432",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80713736?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/123432",
       "thumb": null
     }
   ]
