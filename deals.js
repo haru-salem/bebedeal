@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-10T12:00:32+09:00",
+    "updated_at": "2026-12-10T14:00:56+09:00",
     "window": "2026-12-09 ~ 2026-12-10"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "79418",
+      "title": "데카트론 러닝 패딩 베스트 런 웜 500 2.7만원 등",
+      "raw": null,
+      "price": 27000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-10T12:15:00+09:00",
+      "hot": false,
+      "url": "https://m.brand.naver.com/decathlonkorea/products/12448527091",
+      "url_kind": "mall",
+      "url_direct": "https://m.brand.naver.com/decathlonkorea/products/12448527091",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/215320750",
+      "via": "https://hotdealmoeum.com/deal/79418",
+      "thumb": null
+    },
     {
       "id": "78833",
       "title": "스파오키즈 공식스토어) 스파오키즈 상하세트 체감가",
@@ -648,31 +673,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80710406?menuid=599",
       "via": "https://hotdealmoeum.com/deal/74620",
-      "thumb": null
-    },
-    {
-      "id": "74621",
-      "title": "커플화가능 유행 안타는 꾸안꾸 베스트템 아디다스키즈 삼바 운동화",
-      "raw": "커플화가능🌟 유행 안타는 꾸안꾸 베스트템❤️❤️ 아디다스키즈 삼바 운동화",
-      "price": 35810,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-09T12:51:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/74621",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80710335?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/74621",
       "thumb": null
     }
   ]
