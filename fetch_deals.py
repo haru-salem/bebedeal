@@ -127,7 +127,7 @@ CAT_RULES = [
 PARTNER_SKIP = ("hotdealmoeum.com", "dongnemart.com", "blog.hotdealmoeum.com")
 
 META_RE = re.compile(
-    r"(?P<price>[^·]+?)\s·\s*(?:(?P<ship>무료배송)\s·\s*)?(?P<seller>[^·]+?)\s·\s*(?P<source>[^·]+?)\s·\s*"
+    r"(?P<price>[^·]+?)\s·\s*(?:(?P<ship>무료배송|배송비\s*[\d,]+원)\s·\s*)?(?P<seller>[^·]+?)\s·\s*(?P<source>[^·]+?)\s·\s*"
     r"(?P<date>\d{4}-\d{2}-\d{2})\s(?P<time>\d{2}:\d{2})"
 )
 DATE_RE = re.compile(r"(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})")
