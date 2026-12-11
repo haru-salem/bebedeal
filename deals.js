@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-12T00:00:42+09:00",
-    "window": "2026-12-10 ~ 2026-12-11"
+    "updated_at": "2026-12-12T02:01:07+09:00",
+    "window": "2026-12-11 ~ 2026-12-11"
   },
   "categories": [
     {
@@ -401,6 +401,31 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
+      "id": "144058",
+      "title": "코코지 하우스와 크리스마스 베스트 기획 세트",
+      "raw": null,
+      "price": 172465,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "마켓컬리",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-11T11:33:00+09:00",
+      "hot": false,
+      "url": "https://www.kurly.com/goods/1002757142",
+      "url_kind": "mall",
+      "url_direct": "https://www.kurly.com/goods/1002757142",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80724676?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/144058",
+      "thumb": "https://3p-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/files/20261211/1dace5f4-ecef-46be-8325-b30fd54bd49f.png"
+    },
+    {
       "id": "139101",
       "title": "스파오키즈 베이직 퍼플리스 집업",
       "raw": null,
@@ -598,31 +623,6 @@ window.DEAL_DATA = {
       "merchant": "gmarket",
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15066540?menuid=2",
       "via": "https://hotdealmoeum.com/deal/134613",
-      "thumb": null
-    },
-    {
-      "id": "134802",
-      "title": "네파키즈 경량 스쿨백(500g)",
-      "raw": null,
-      "price": 36610,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-10T23:43:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/134802",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15066481?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/134802",
       "thumb": null
     }
   ]
