@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-12T20:01:17+09:00",
+    "updated_at": "2026-12-12T22:00:50+09:00",
     "window": "2026-12-11 ~ 2026-12-12"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "149894",
+      "title": "지오지아 시그니처 구스다운 카라넥 패딩코트",
+      "raw": null,
+      "price": 99080,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-12T21:14:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4647985791",
+      "url_kind": "mall",
+      "url_direct": "https://item.gmarket.co.kr/Item?goodscode=4647985791",
+      "affiliate": "linkprice",
+      "merchant": "gmarket",
+      "origin": "https://eomisae.co.kr/os/215697341",
+      "via": "https://hotdealmoeum.com/deal/149894",
+      "thumb": null
+    },
     {
       "id": "149094",
       "title": "더블하트 모유실감 젖병 160ml 2개+젖꼭지 4개+젖병헤드+핸들",
@@ -173,6 +198,31 @@ window.DEAL_DATA = {
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80731237?menuid=599",
       "via": "https://hotdealmoeum.com/deal/147533",
+      "thumb": null
+    },
+    {
+      "id": "149876",
+      "title": "폴햄키즈 겨울 기모 맨투맨",
+      "raw": null,
+      "price": 7920,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "11번가",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-12T09:30:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/149876",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755951",
+      "via": "https://hotdealmoeum.com/deal/149876",
       "thumb": null
     },
     {
@@ -649,31 +699,6 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80724676?menuid=599",
       "via": "https://hotdealmoeum.com/deal/144058",
       "thumb": "https://3p-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/files/20261211/1dace5f4-ecef-46be-8325-b30fd54bd49f.png"
-    },
-    {
-      "id": "139101",
-      "title": "스파오키즈 베이직 퍼플리스 집업",
-      "raw": null,
-      "price": 17950,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데아이몰",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-11T11:06:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/139101",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80724430?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/139101",
-      "thumb": null
     }
   ]
 };
