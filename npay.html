@@ -371,18 +371,20 @@
 
   /* ---------- 열기 ---------- */
   // 팝업이 실제로 열렸는지 최대한 판별 (iOS Safari 는 막아도 프록시 객체를 줄 수 있음)
+  // 열린 창 핸들을 돌려주고, 못 열었으면 null 을 돌려준다.
   function tryOpen(url){
     var w = null;
     try { w = window.open(url, "_blank"); } catch(e){ w = null; }
-    if (!w) return false;
+    if (!w) return null;
     try {
-      if (w.closed === true) return false;
+      if (w.closed === true) return null;
     } catch(e){ /* cross-origin 접근 예외는 열린 것으로 본다 */ }
-    return true;
+    return w;
   }
 
   function openOne(it, autoCheck){
-    var ok = tryOpen(it.url);
+    var w = tryOpen(it.url);
+    var ok = !!w;
     if (ok) {
       if (autoCheck) setDone(it.id, true);
     } else {
@@ -391,24 +393,60 @@
     return ok;
   }
 
+  // 창이 아직 살아 있는지 (교차 출처여도 closed 는 읽을 수 있다)
+  function isStillOpen(w){
+    if (!w) return false;
+    try { return w.closed !== true; } catch(e){ return true; }
+  }
+
+  var VERIFY_DELAY = 1500;
+  var batchTimer = null;
+
   function openBatch(predicate, label){
     var targets = state.items.filter(predicate);
     if (!targets.length) { toast("해당하는 항목이 없어요"); return; }
-    var opened = 0, blocked = 0;
+    var handles = [];      // 실제로 열린 창 핸들만
+    var wasDone = {};      // 열기 전 체크 상태 (되돌릴 때 복원)
+    var blockedNow = 0;
+
     // 사용자 제스처 안에서 동기적으로 시도해야 첫 탭이 열린다
     targets.forEach(function(it){
-      var ok = tryOpen(it.url);
-      if (ok) { opened++; setDone(it.id, true); }
-      else { blocked++; }
+      wasDone[it.id] = isDone(it.id);
+      var w = tryOpen(it.url);
+      if (!w) { blockedNow++; return; }
+      handles.push({ it: it, w: w });
+      setDone(it.id, true);
     });
+
     hideBanner();
-    if (blocked > 0) {
-      showBlocked(blocked, opened);
-    } else {
-      toast(opened + "건 열었어요");
+    clearTimeout(batchTimer);
+
+    if (!handles.length) {
+      // 한 건도 못 열었으면 시작 단계에서 바로 안내
+      showBlocked(blockedNow, 0);
+      toast("팝업이 막혀서 열린 탭이 없어요");
+      return { opened: 0, blocked: blockedNow };
     }
-    if (label && blocked === 0) { /* no-op */ }
-    return { opened: opened, blocked: blocked };
+
+    // 1.5초 뒤, 실제로 살아남은 탭만 '열림'으로 인정하고 나머지는 체크를 되돌린다
+    batchTimer = setTimeout(function(){
+      var opened = 0, closedLate = 0;
+      handles.forEach(function(h){
+        if (isStillOpen(h.w)) { opened++; return; }
+        closedLate++;
+        if (!wasDone[h.it.id]) setDone(h.it.id, false); // 원래 체크돼 있던 건은 유지
+      });
+      var blocked = blockedNow + closedLate;
+      if (blocked > 0) {
+        showBlocked(blocked, opened);
+        toast(opened + "건 열림 · " + blocked + "건 차단");
+      } else {
+        toast(opened + "건 열었어요");
+      }
+    }, VERIFY_DELAY);
+
+    toast(handles.length + "건 여는 중…");
+    return { opened: handles.length, blocked: blockedNow };
   }
 
   function nextUndone(){
