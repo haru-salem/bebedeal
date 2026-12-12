@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-12T10:00:43+09:00",
+    "updated_at": "2026-12-12T12:00:28+09:00",
     "window": "2026-12-11 ~ 2026-12-11"
   },
   "categories": [
@@ -575,6 +575,31 @@
       "thumb": null
     },
     {
+      "id": "139301",
+      "title": "리벤스 시그니처 블랙라벨 물티슈, 캡형, 70gsm, 70매, 10개",
+      "raw": null,
+      "price": 12800,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "토스쇼핑",
+      "shipping": "배송비 6,400원",
+      "source": "뽐뿌",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-11T01:47:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/139301",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755674",
+      "via": "https://hotdealmoeum.com/deal/139301",
+      "thumb": null
+    },
+    {
       "id": "135157",
       "title": "베네통키즈 여아!! 입학/고학년 책가방 71,310원~ 무배",
       "raw": null,
@@ -623,31 +648,6 @@
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15066558?menuid=2",
       "via": "https://hotdealmoeum.com/deal/134834",
       "thumb": "https://image.auction.co.kr/itemimage/5b/6c/59/5b6c59a852.jpg"
-    },
-    {
-      "id": "135306",
-      "title": "NBA키즈 가벼운~ 미디 덕 다운",
-      "raw": null,
-      "price": 81690,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-11T00:31:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4923855779%3Fspm%3Dgmktm.cart.all_cart0.ditem0.278c32f1VFDuf1",
-      "url_kind": "mall",
-      "url_direct": "https://m.gmarket.co.kr/vi/product/4923855779?spm=gmktm.cart.all_cart0.ditem0.278c32f1VFDuf1",
-      "affiliate": "linkprice",
-      "merchant": "gmarket",
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15066549?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/135306",
-      "thumb": null
     }
   ]
 }
