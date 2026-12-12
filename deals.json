@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-13T06:00:51+09:00",
+    "updated_at": "2026-12-13T08:00:50+09:00",
     "window": "2026-12-11 ~ 2026-12-13"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "152267",
+      "title": "베베앙 82g 골드 블랙 캡형 물티슈 70매 20팩",
+      "raw": null,
+      "price": 17410,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "오늘의집",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-13T01:18:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/152267",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756082",
+      "via": "https://hotdealmoeum.com/deal/152267",
+      "thumb": null
+    },
     {
       "id": "150858",
       "title": "블루나 본 물티슈 퓨어 캡형 저자극 대용량 100매, 10팩",
@@ -648,31 +673,6 @@
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15067547?menuid=2",
       "via": "https://hotdealmoeum.com/deal/144294",
       "thumb": null
-    },
-    {
-      "id": "139762",
-      "title": "힙하게 간지나게 매일 입는 등원룩 블랙야크키즈 기모상하복",
-      "raw": "힙하게🖤 간지나게🖤 매일 입는 등원룩🧒👧 블랙야크키즈 기모상하복",
-      "price": 39520,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "옥션",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-11T12:49:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF725233449",
-      "url_kind": "mall",
-      "url_direct": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=F725233449",
-      "affiliate": "linkprice",
-      "merchant": "auction",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80725224?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/139762",
-      "thumb": "https://image.auction.co.kr/itemimage/5b/6c/59/5b6c59a852.jpg"
     }
   ]
 }
