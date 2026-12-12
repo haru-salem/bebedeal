@@ -1,0 +1,110 @@
+{
+  "updated_at": "2026-12-13 00:08 KST",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "kb-insurance",
+      "title": "KB손해보험",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121201_2612_03_1053"
+    },
+    {
+      "id": "modetour",
+      "title": "모두투어",
+      "reward": "12원",
+      "category": "click",
+      "note": "광고 페이지 확인(3초 이상)",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
+    },
+    {
+      "id": "audi",
+      "title": "아우디",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261212_1650"
+    },
+    {
+      "id": "woori-check-1",
+      "title": "Npay 우리체크카드 (1)",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1043"
+    },
+    {
+      "id": "woori-check-2",
+      "title": "Npay 우리체크카드 (2)",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1077"
+    },
+    {
+      "id": "npay-benefit",
+      "title": "Npay 혜택",
+      "reward": "1원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261212"
+    },
+    {
+      "id": "npay-score",
+      "title": "Npay 신용점수",
+      "reward": "1원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_score2_261212"
+    },
+    {
+      "id": "npay-global-japan",
+      "title": "Npay 해외QR결제 일본",
+      "reward": "1원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261212"
+    },
+    {
+      "id": "naver-fortune",
+      "title": "네이버 운세",
+      "reward": "1원",
+      "category": "click",
+      "note": "광고 페이지 확인(3초 이상)",
+      "url": "https://ofw.adison.co/u/naverpay/ads/730013"
+    },
+    {
+      "id": "pension-mission",
+      "title": "연금 혜택 확인",
+      "reward": "20원",
+      "category": "mission",
+      "note": "하단 미래에셋·삼성자산운용 클릭",
+      "url": "https://point.pay.naver.com/mission-detail?dataType=module&rank=7&pageKey=pensionmission&rankType=RANDOM_DAILY&sortCompletedAdToLast=false&mssCode=pensionmission"
+    },
+    {
+      "id": "mycar-banner",
+      "title": "마이카 배너 클릭",
+      "reward": "최대 12원",
+      "category": "mission",
+      "note": "화면 중간 배너 클릭",
+      "url": "https://mycar.naver.com/?from=infoPush"
+    },
+    {
+      "id": "payment-home-scroll",
+      "title": "결제홈 15초 스크롤",
+      "reward": "10원",
+      "category": "mission",
+      "note": "하단 위아래 15초 스크롤 (월 5회)",
+      "url": "https://new-m.pay.naver.com/historybenefit/home"
+    },
+    {
+      "id": "insurance-visit",
+      "title": "보험 방문 랜덤 적립",
+      "reward": "랜덤",
+      "category": "mission",
+      "note": "하루 2~3회",
+      "url": "https://insurance.pay.naver.com/?inflow=point_category"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121201_2612_03_1053
+https://ofw.adison.co/u/naverpay/ads/1287751
+https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261212_1650
+https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1043
+https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261212_1077
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261212
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_score2_261212
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261212
+https://ofw.adison.co/u/naverpay/ads/730013
+https://point.pay.naver.com/mission-detail?dataType=module&rank=7&pageKey=pensionmission&rankType=RANDOM_DAILY&sortCompletedAdToLast=false&mssCode=pensionmission
+https://mycar.naver.com/?from=infoPush
+https://new-m.pay.naver.com/historybenefit/home
+https://insurance.pay.naver.com/?inflow=point_category
