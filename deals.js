@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-13T02:00:51+09:00",
+    "updated_at": "2026-12-13T04:00:47+09:00",
     "window": "2026-12-11 ~ 2026-12-13"
   },
   "categories": [
@@ -273,7 +273,7 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/215637890",
       "via": "https://hotdealmoeum.com/deal/147140",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20260106_74/1767664564798E6vr0_JPEG/8880796622997993_1605368576.jpg?type=o1000"
     },
     {
       "id": "147533",
