@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-13T20:00:52+09:00",
+    "updated_at": "2026-12-13T22:01:17+09:00",
     "window": "2026-12-11 ~ 2026-12-13"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "157264",
+      "title": "팀버랜드 워터프루프 필드 부츠 50%",
+      "raw": null,
+      "price": 109000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-13T20:20:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/157264",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/215815548",
+      "via": "https://hotdealmoeum.com/deal/157264",
+      "thumb": null
+    },
     {
       "id": "154205",
       "title": "리바이스 아우터레인 다운필패딩 52% 15발 재입고",
@@ -648,31 +673,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80728505?menuid=599",
       "via": "https://hotdealmoeum.com/deal/142647",
-      "thumb": null
-    },
-    {
-      "id": "142440",
-      "title": "크림소다랩 후드 패딩 카모 레터링 셔츠 블랙",
-      "raw": null,
-      "price": 10710,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-11T20:39:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/142440",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/215563997",
-      "via": "https://hotdealmoeum.com/deal/142440",
       "thumb": null
     }
   ]
