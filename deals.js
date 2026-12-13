@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-14T06:00:26+09:00",
+    "updated_at": "2026-12-14T08:00:49+09:00",
     "window": "2026-12-12 ~ 2026-12-14"
   },
   "categories": [
@@ -51,28 +51,28 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "158935",
-      "title": "아이러브베베 시그니앙75 선셋 70매 20팩 75평량 물티슈",
+      "id": "158950",
+      "title": "시그니앙 선셋 물티슈 75평량 70매 20팩",
       "raw": null,
       "price": 14940,
       "price_label": null,
       "list_price": null,
       "unit": null,
       "seller": "오늘의집",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
+      "shipping": null,
+      "source": "맘이베베",
       "cat": "diaper",
       "kind": null,
       "note": null,
-      "posted_at": "2026-12-14T00:08:00+09:00",
+      "posted_at": "2026-12-14T00:07:00+09:00",
       "hot": false,
-      "url": "https://hotdealmoeum.com/deal/158935",
+      "url": "https://hotdealmoeum.com/deal/158950",
       "url_kind": "info",
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756229",
-      "via": "https://hotdealmoeum.com/deal/158935",
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071658?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/158950",
       "thumb": null
     },
     {
