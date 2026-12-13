@@ -369,6 +369,31 @@ def unit_price_reason(price: int | None, price_text: str = "", title: str = "") 
     return None
 
 
+# 숫자 바로 뒤: '78,000원 상당' = 증정품 가치 표기 (상품 가격이 아니다)
+# 2026-12-14 02시: '분유쉐이커(78,000원 상당)까지 득템' 카시트 딜이 78,000원으로 잡혔다.
+GIFT_VALUE_RE = re.compile(r"([\d,]{3,})\s*원\s*상당")
+
+
+def gift_value_reason(price: int | None, price_text: str = "", title: str = "") -> str | None:
+    """가격으로 읽은 숫자가 'N원 상당'(증정품 가치) 표기에서 나왔으면 이유를 돌려준다."""
+    if not price:
+        return None
+    for text in (price_text or "", title or ""):
+        for m in GIFT_VALUE_RE.finditer(text):
+            try:
+                v = int(m.group(1).replace(",", ""))
+            except ValueError:
+                continue
+            if v != price:
+                continue
+            # 같은 문맥에 상품 가격으로 볼 다른 숫자가 없을 때만 증정품 가치로 본다
+            others = [n for n in re.findall(r"([\d,]{3,})\s*원", text)
+                      if n.replace(",", "") != m.group(1).replace(",", "")]
+            if not others:
+                return f"증정품 가치 표기('{m.group(0).strip()}')"
+    return None
+
+
 def extract_unit_text(text: str) -> str | None:
     """제목의 '팩당 1,190원' 같은 단가 표기를 꺼낸다(총가격과 함께 보여 줄 unit)."""
     m = UNIT_TEXT_RE.search(text or "")
@@ -388,6 +413,8 @@ def price_suspects(deals: list[dict]) -> list[tuple[dict, str]]:
             out.append((d, "가격 없음"))
             continue
         why = unit_price_reason(p, d.get("price_label") or "", d.get("raw") or d.get("title") or "")
+        if not why:
+            why = gift_value_reason(p, d.get("price_label") or "", d.get("raw") or d.get("title") or "")
         if why:
             out.append((d, why))
     return out
@@ -1171,6 +1198,7 @@ def main() -> int:
         price, label = parse_price(r["price_text"])
         t_price, t_list = title_prices(r["title"])
         unit_why = None
+        gift_why = None
         if t_price:  # 제목에 '정가→판매가'가 있으면 그 판매가가 총가격이다
             price, label = t_price, None
         else:
@@ -1179,11 +1207,17 @@ def main() -> int:
                 print(f"  · {did} 단가로 보이는 가격 → 제외 ({unit_why})")
                 stats["unit_suspect"] = stats.get("unit_suspect", 0) + 1
                 price, label = None, None
+            else:
+                gift_why = gift_value_reason(price, r["price_text"], r["title"])
+                if gift_why:  # 증정품 가치를 상품 가격으로 읽은 딜도 총가격을 모르므로 뺀다
+                    print(f"  · {did} 증정품 가치로 보이는 가격 → 제외 ({gift_why})")
+                    stats["gift_value"] = stats.get("gift_value", 0) + 1
+                    price, label = None, None
         list_price = prev.get("list_price") or t_list
 
         # 숫자 가격을 확인하지 못한 딜(가격 확인 필요·할인 행사 등)은 목록에서 뺀다.
         if not price or price <= 0:
-            if not unit_why:
+            if not unit_why and not gift_why:
                 stats["no_price"] += 1
                 print(f"  · {did} 가격 없음('{r['price_text']}') → 제외")
             continue
@@ -1332,6 +1366,8 @@ def main() -> int:
 
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
     print_thumb_stats(deals, stats)
+    if stats.get("gift_value"):
+        print(f"증정품 가치를 상품 가격으로 읽은 딜 {stats['gift_value']}건은 목록에서 제외했다")
     if stats["no_price"]:
         print(f"가격 없는 딜 {stats['no_price']}건은 목록에서 제외했다")
     if stats.get("unit_suspect"):
