@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-13T16:00:46+09:00",
+    "updated_at": "2026-12-13T18:00:36+09:00",
     "window": "2026-12-11 ~ 2026-12-13"
   },
   "categories": [
@@ -575,6 +575,31 @@
       "thumb": null
     },
     {
+      "id": "155708",
+      "title": "폴햄키즈 플리스 맨투맨/조거팬츠/스트레이트팬츠 11종 택1",
+      "raw": null,
+      "price": 13360,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "옥션",
+      "shipping": "배송비 3,000원",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-11T22:10:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/155708",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755913",
+      "via": "https://hotdealmoeum.com/deal/155708",
+      "thumb": null
+    },
+    {
       "id": "142983",
       "title": "밑창이 안전해보여요! MLB키즈 에어 데일리 패딩부츠",
       "raw": null,
@@ -647,31 +672,6 @@
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/215563997",
       "via": "https://hotdealmoeum.com/deal/142440",
-      "thumb": null
-    },
-    {
-      "id": "143412",
-      "title": "초초핫딜 겁나쌈‼하기스 네이처메이드/밤부 기저귀 3박스",
-      "raw": "초초핫딜🌈❤️ 겁나쌈‼️하기스 네이처메이드/밤부 기저귀 3박스",
-      "price": 145870,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-11T20:35:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/143412",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80728397?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/143412",
       "thumb": null
     }
   ]
