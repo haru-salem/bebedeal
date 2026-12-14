@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-14T16:00:43+09:00",
+    "updated_at": "2026-12-14T18:00:26+09:00",
     "window": "2026-12-13 ~ 2026-12-14"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "162422",
+      "title": "여수 히든베이 키즈룸 진짜 싸게떴어요 오션뷰에 인피니티풀 무제한 1박 11만원대부터",
+      "raw": null,
+      "price": 110000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-14T14:40:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/162422",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80743699?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/162422",
+      "thumb": null
+    },
     {
       "id": "161743",
       "title": "무탠다드 탱커 라이트패딩 4.3 / 데님퍼티그 1.7",
@@ -548,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756080",
       "via": "https://hotdealmoeum.com/deal/154031",
-      "thumb": null
-    },
-    {
-      "id": "150858",
-      "title": "블루나 본 물티슈 퓨어 캡형 저자극 대용량 100매, 10팩",
-      "raw": null,
-      "price": 4295,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "토스쇼핑",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-13T00:42:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/150858",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/rt/215725044",
-      "via": "https://hotdealmoeum.com/deal/150858",
       "thumb": null
     }
   ]
