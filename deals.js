@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-15T02:00:57+09:00",
+    "updated_at": "2026-12-15T04:02:54+09:00",
     "window": "2026-12-13 ~ 2026-12-14"
   },
   "categories": [
@@ -326,31 +326,6 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "161350",
-      "title": "스키장 시즌 준비하세요! 아동 스키장갑",
-      "raw": null,
-      "price": 7000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-14T11:54:00+09:00",
-      "hot": false,
-      "url": "https://smartstore.naver.com/ski-p/products/11213187690",
-      "url_kind": "mall",
-      "url_direct": "https://smartstore.naver.com/ski-p/products/11213187690",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80742316?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/161350",
-      "thumb": null
-    },
-    {
       "id": "161995",
       "title": "베베드 물티슈 20팩 15800원 무배 완전 초핫딜이네요!!!",
       "raw": null,
@@ -573,6 +548,31 @@ window.DEAL_DATA = {
       "merchant": "auction",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80738858?menuid=599",
       "via": "https://hotdealmoeum.com/deal/158224",
+      "thumb": null
+    },
+    {
+      "id": "157264",
+      "title": "팀버랜드 워터프루프 필드 부츠 50%",
+      "raw": null,
+      "price": 109000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-13T20:20:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/157264",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/215815548",
+      "via": "https://hotdealmoeum.com/deal/157264",
       "thumb": null
     }
   ]
