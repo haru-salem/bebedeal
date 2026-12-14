@@ -1,45 +1,133 @@
 {
-  "updated_at": "2026-12-13 21:05 KST",
-  "date": "2026-12-13",
+  "updated_at": "2026-12-14 21:03 KST",
+  "date": "2026-12-14",
   "items": [
     {
-      "id": "modetour",
+      "id": "db-insurance-15",
+      "title": "DB손해보험",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121401_2612_1113"
+    },
+    {
+      "id": "kanu-15",
+      "title": "카누",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121402_2612_1133"
+    },
+    {
+      "id": "samsung-sec-15",
+      "title": "삼성증권",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121404_2612_1715"
+    },
+    {
+      "id": "modetour-12",
       "title": "모두투어",
       "reward": "12원",
       "category": "click",
-      "note": "광고 페이지 확인(매일 08시 초기화)",
+      "note": "광고 페이지 확인 (매일 08시 초기화)",
       "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
     },
     {
-      "id": "npay-benefit",
+      "id": "philippines-10",
+      "title": "필리핀 관광부",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121405_2612_1022"
+    },
+    {
+      "id": "centrum-10",
+      "title": "센트룸",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261214_1727"
+    },
+    {
+      "id": "centrum-5-1",
+      "title": "센트룸 (1)",
+      "reward": "5원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261214_1728"
+    },
+    {
+      "id": "centrum-5-2",
+      "title": "센트룸 (2)",
+      "reward": "5원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261214_1788"
+    },
+    {
+      "id": "naver-calendar-5",
+      "title": "네이버 캘린더",
+      "reward": "5원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120107_2612_1214"
+    },
+    {
+      "id": "npay-snack-quiz-2",
+      "title": "Npay 간식 선물 퀴즈",
+      "reward": "2원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=snc_20261211_snowgift_1500"
+    },
+    {
+      "id": "npay-benefit-1",
       "title": "Npay 혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261213"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261214"
     },
     {
-      "id": "npay-mycar-1",
-      "title": "Npay 마이카 (1)",
+      "id": "npay-loan-1",
+      "title": "Npay 대출",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_261213"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_261214"
     },
     {
-      "id": "npay-mycar-2",
-      "title": "Npay 마이카 (2)",
+      "id": "npay-wooricard-1",
+      "title": "Npay 우리카드",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_e_261213"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261214"
     },
     {
-      "id": "naver-fortune",
+      "id": "saenghwal-1",
+      "title": "생활공작소",
+      "reward": "1원",
+      "category": "click",
+      "note": "광고 페이지 확인",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1000112"
+    },
+    {
+      "id": "kanu-1",
+      "title": "카누",
+      "reward": "1원",
+      "category": "click",
+      "note": "광고 페이지 확인",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1295366"
+    },
+    {
+      "id": "naver-fortune-1",
       "title": "네이버 운세",
       "reward": "1원",
       "category": "click",
-      "note": "광고 페이지 확인(매일 자정 초기화)",
+      "note": "광고 페이지 확인 (매일 자정 초기화)",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013"
     },
     {
@@ -67,20 +155,20 @@
       "url": "https://new-m.pay.naver.com/historybenefit/home"
     },
     {
-      "id": "shopping-live",
-      "title": "쇼핑라이브 적립",
-      "reward": "건당 1원",
-      "category": "mission",
-      "note": "방송 예정/다시보기 클릭",
-      "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
-    },
-    {
       "id": "npay-home-toast",
       "title": "Npay 여기 누르면",
       "reward": "3원",
       "category": "mission",
       "note": "화면 중앙 아래 적립 버튼 클릭",
       "url": "https://home.pay.naver.com/?from=main_pay_icon"
+    },
+    {
+      "id": "shopping-live",
+      "title": "쇼핑라이브 적립",
+      "reward": "건당 1원",
+      "category": "mission",
+      "note": "방송 예정/다시보기 클릭",
+      "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
       "id": "insurance-visit",
