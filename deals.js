@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-15T00:02:19+09:00",
+    "updated_at": "2026-12-15T02:00:57+09:00",
     "window": "2026-12-13 ~ 2026-12-14"
   },
   "categories": [
@@ -573,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": "auction",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80738858?menuid=599",
       "via": "https://hotdealmoeum.com/deal/158224",
-      "thumb": null
-    },
-    {
-      "id": "157264",
-      "title": "팀버랜드 워터프루프 필드 부츠 50%",
-      "raw": null,
-      "price": 109000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-13T20:20:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/157264",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/215815548",
-      "via": "https://hotdealmoeum.com/deal/157264",
       "thumb": null
     }
   ]
