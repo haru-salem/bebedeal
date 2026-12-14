@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-14T08:00:49+09:00",
+    "updated_at": "2026-12-14T10:00:30+09:00",
     "window": "2026-12-12 ~ 2026-12-14"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "160549",
+      "title": "MLB 롱패딩 89,000원(120-150)",
+      "raw": null,
+      "price": 89000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-14T08:18:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/160549",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071884?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/160549",
+      "thumb": null
+    },
     {
       "id": "158936",
       "title": "유아세제 1.3L 대용량 4900원 초핫딜요!!",
@@ -73,31 +98,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071658?menuid=2",
       "via": "https://hotdealmoeum.com/deal/158950",
-      "thumb": null
-    },
-    {
-      "id": "158220",
-      "title": "가격 급락↘ 내꺼 샀다가 결국 아이것도 사버림 블랙야크키즈 푸퍼다운 8만원대",
-      "raw": "가격 급락↘️ 내꺼 샀다가 결국 아이것도 사버림😂 블랙야크키즈 푸퍼다운 8만원대❣️",
-      "price": 80000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-13T22:22:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/158220",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80739055?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/158220",
       "thumb": null
     },
     {
@@ -648,31 +648,6 @@ window.DEAL_DATA = {
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80731237?menuid=599",
       "via": "https://hotdealmoeum.com/deal/147533",
-      "thumb": null
-    },
-    {
-      "id": "149876",
-      "title": "폴햄키즈 겨울 기모 맨투맨",
-      "raw": null,
-      "price": 7920,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "11번가",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-12T09:30:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/149876",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755951",
-      "via": "https://hotdealmoeum.com/deal/149876",
       "thumb": null
     }
   ]
