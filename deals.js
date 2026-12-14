@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-15T06:00:25+09:00",
-    "window": "2026-12-13 ~ 2026-12-14"
+    "updated_at": "2026-12-15T08:00:36+09:00",
+    "window": "2026-12-13 ~ 2026-12-15"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "166815",
+      "title": "상하목장 아기 치즈 1단계~3단계 60매 17900원(50프로 쿠폰 적용)",
+      "raw": null,
+      "price": 17900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "토스쇼핑",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-15T01:18:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/166815",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074176?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/166815",
+      "thumb": null
+    },
     {
       "id": "164647",
       "title": "패딩산거 너무 맘에 들어요 블랙야크 신상 숏후디다운 체감 16만원대",
@@ -548,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": "auction",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80738858?menuid=599",
       "via": "https://hotdealmoeum.com/deal/158224",
-      "thumb": null
-    },
-    {
-      "id": "157264",
-      "title": "팀버랜드 워터프루프 필드 부츠 50%",
-      "raw": null,
-      "price": 109000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-13T20:20:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/157264",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/215815548",
-      "via": "https://hotdealmoeum.com/deal/157264",
       "thumb": null
     }
   ]
