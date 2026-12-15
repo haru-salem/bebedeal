@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-15T10:00:39+09:00",
+    "updated_at": "2026-12-15T12:00:21+09:00",
     "window": "2026-12-13 ~ 2026-12-15"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "167927",
+      "title": "최애 분유포트에용ㅎㅎㅎ!! 리웨이 분유포트",
+      "raw": null,
+      "price": 54800,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": "무료배송",
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-15T10:18:00+09:00",
+      "hot": false,
+      "url": "https://brand.naver.com/liway/products/7370292278",
+      "url_kind": "mall",
+      "url_direct": "https://brand.naver.com/liway/products/7370292278",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80749386?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/167927",
+      "thumb": "https://shop-phinf.pstatic.net/20261117_8/17948785722689zACw_PNG/67199652386099555_1351351310.png?type=o1000"
+    },
     {
       "id": "166815",
       "title": "상하목장 아기 치즈 1단계~3단계 60매 17900원(50프로 쿠폰 적용)",
@@ -548,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80738903?menuid=599",
       "via": "https://hotdealmoeum.com/deal/158306",
-      "thumb": null
-    },
-    {
-      "id": "158224",
-      "title": "옷 한 벌로 두 벌 입히는 효자템!블루독 양면 패딩점퍼",
-      "raw": "🧸옷 한 벌로 두 벌 입히는 효자템!🎀블루독 양면 패딩점퍼",
-      "price": 73950,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "옥션",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-13T21:56:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2Fdetailview.aspx%3Fitemno%3DF730365543%26BCODE%3D",
-      "url_kind": "mall",
-      "url_direct": "https://itempage3.auction.co.kr/detailview.aspx?itemno=F730365543&BCODE=",
-      "affiliate": "linkprice",
-      "merchant": "auction",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80738858?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/158224",
       "thumb": null
     }
   ]
