@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-15T16:01:26+09:00",
+    "updated_at": "2026-12-15T18:00:32+09:00",
     "window": "2026-12-14 ~ 2026-12-15"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "169441",
+      "title": "캐나다구스 롯지패딩",
+      "raw": null,
+      "price": 996440,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-15T16:24:00+09:00",
+      "hot": false,
+      "url": "https://m.smartstore.naver.com/fabstyle/products/13836266770?NaPm=ct%3Dmxo92nyr%7Cci%3Dshoppingvertical%7Ctr%3Dtdlrnk%7Chk%3D3c13d5917afc5d522d30347de0b9dbf69a0cfec1",
+      "url_kind": "mall",
+      "url_direct": "https://m.smartstore.naver.com/fabstyle/products/13836266770?NaPm=ct%3Dmxo92nyr%7Cci%3Dshoppingvertical%7Ctr%3Dtdlrnk%7Chk%3D3c13d5917afc5d522d30347de0b9dbf69a0cfec1",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216101760",
+      "via": "https://hotdealmoeum.com/deal/169441",
+      "thumb": null
+    },
     {
       "id": "168605",
       "title": "데카트론 러닝 패딩 베스트 런 웜 500 2.7만원, 러닝 비니 8천원",
