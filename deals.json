@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-15T14:00:40+09:00",
+    "updated_at": "2026-12-15T16:01:26+09:00",
     "window": "2026-12-14 ~ 2026-12-15"
   },
   "categories": [
@@ -247,6 +247,31 @@
       "merchant": "gmarket",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80746451?menuid=599",
       "via": "https://hotdealmoeum.com/deal/164730",
+      "thumb": null
+    },
+    {
+      "id": "169096",
+      "title": "cj)네파 트레킹 방한화 부츠",
+      "raw": null,
+      "price": 63750,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "CJ온스타일",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-14T20:22:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/169096",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756469",
+      "via": "https://hotdealmoeum.com/deal/169096",
       "thumb": null
     },
     {
@@ -522,31 +547,6 @@
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80740816?menuid=599",
       "via": "https://hotdealmoeum.com/deal/160918",
-      "thumb": null
-    },
-    {
-      "id": "160549",
-      "title": "MLB 롱패딩 89,000원(120-150)",
-      "raw": null,
-      "price": 89000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-14T08:18:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/160549",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071884?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/160549",
       "thumb": null
     }
   ]
