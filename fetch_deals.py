@@ -142,7 +142,7 @@ MALL_DOMAINS = (
     "lotteon.com", "gsshop.com", "gsshop.co.kr", "hmall.com", "thehyundai.com",
     "lotteshopping.com", "ssfshop.com", "ssg.com", "emart.ssg.com",
     "musinsa.com", "wconcept.co.kr", "29cm.co.kr", "a-bly.com", "ably.kr",
-    "ohouse.com", "kurly.com", "marketkurly.com", "oliveyoung.co.kr",
+    "ohouse.com", "kurly.com", "marketkurly.com", "oliveyoung.co.kr", "toss.shopping",
     "himart.com", "tmon.co.kr", "wemakeprice.com", "interpark.com", "yes24.com",
     "uniclo.co.kr", "uniqlo.com", "nike.com", "adidas.co.kr", "newbalance.co.kr",
     "converse.co.kr", "vans.co.kr", "crocs.co.kr", "fila.co.kr", "mlb-korea.com",
@@ -160,6 +160,7 @@ SELLER_HINT = {
     "카카오선물하기": "kakao", "롯데온": "lotteon", "GS샵": "gsshop", "무신사": "musinsa",
     "W컨셉": "wconcept", "에이블리": "a-bly", "SSG": "ssg", "올리브영": "oliveyoung",
     "컬리": "kurly", "오늘의집": "ohouse", "29CM": "29cm", "하이마트": "himart",
+    "토스쇼핑": "toss.shopping", "토스": "toss.shopping",
     "티몬": "tmon", "위메프": "wemakeprice", "인터파크": "interpark",
     "탑텐": "topten", "탑텐키즈": "topten", "폴햄": "polham", "폴햄키즈": "polham",
     "뉴발란스": "newbalance", "아디다스": "adidas", "나이키": "nike", "MLB": "mlb",
@@ -242,6 +243,8 @@ NON_PRODUCT = (
     "malltail.com", "hotdealmoeum.com", "dongnemart.com", "google.com", "apple.com",
     "adobe.com", "w3.org", "schema.org", "gstatic.com", "googletagmanager.com",
     "doubleclick.net", "kakao.co.kr", "nate.com", "daum.net", "navercorp.com",
+    # 원문 페이지에 섞여 오는 광고/브랜드 목록 링크는 상품 페이지가 아니다
+    "musinsa.com/brand/", "musinsa.com/brands/", "musinsa.com/ranking",
 )
 
 URL_RE = re.compile(r"https?://[^\s<>\"'\)\]}]+")
