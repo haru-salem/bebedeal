@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-16T20:04:46+09:00",
+    "updated_at": "2026-12-16T22:03:27+09:00",
     "window": "2026-12-15 ~ 2026-12-16"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "179906",
+      "title": "휘뚜루로 입히기 딱좋음!! 폴햄키즈 기모 맨투맨, 스트레이트 팬츠",
+      "raw": null,
+      "price": 14330,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-16T20:16:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/179906",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80762118?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/179906",
+      "thumb": null
+    },
     {
       "id": "179179",
       "title": "카파 경량 패딩",
@@ -399,31 +424,6 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80749386?menuid=599",
       "via": "https://hotdealmoeum.com/deal/167927",
       "thumb": "https://shop-phinf.pstatic.net/20261117_8/17948785722689zACw_PNG/67199652386099555_1351351310.png?type=o1000"
-    },
-    {
-      "id": "166815",
-      "title": "상하목장 아기 치즈 1단계~3단계 60매 17900원(50프로 쿠폰 적용)",
-      "raw": null,
-      "price": 17900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "토스쇼핑",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-15T01:18:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/166815",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074176?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/166815",
-      "thumb": null
     }
   ]
 };
