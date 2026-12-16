@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-16T08:00:36+09:00",
+    "updated_at": "2026-12-16T10:00:31+09:00",
     "window": "2026-12-14 ~ 2026-12-16"
   },
   "categories": [
@@ -47,6 +47,31 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076389?menuid=2",
       "via": "https://hotdealmoeum.com/deal/172622",
+      "thumb": null
+    },
+    {
+      "id": "175070",
+      "title": "로로샤 아동용 후리스집업",
+      "raw": null,
+      "price": 5200,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "에이블리",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-16T00:06:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/175070",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076376?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/175070",
       "thumb": null
     },
     {
@@ -522,31 +547,6 @@
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/215920399",
       "via": "https://hotdealmoeum.com/deal/161743",
-      "thumb": null
-    },
-    {
-      "id": "161303",
-      "title": "조공용)피레넥스 빈티지 미틱 패딩 31만/스텐 패딩 36.0/마렉 자켓 17.0 (65%세일)",
-      "raw": null,
-      "price": 310000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-14T11:58:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/161303",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/215905687",
-      "via": "https://hotdealmoeum.com/deal/161303",
       "thumb": null
     }
   ]
