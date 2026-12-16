@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-17T00:03:01+09:00",
-    "window": "2026-12-15 ~ 2026-12-16"
+    "updated_at": "2026-12-17T02:05:01+09:00",
+    "window": "2026-12-15 ~ 2026-12-17"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "181002",
+      "title": "베베앙 데일리 비데 물티슈 캡형, 60매, 10팩",
+      "raw": null,
+      "price": 8900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "토스쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-17T00:11:00+09:00",
+      "hot": false,
+      "url": "https://toss.shopping/t/16707551",
+      "url_kind": "mall",
+      "url_direct": "https://toss.shopping/t/16707551",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/rt/216340490",
+      "via": "https://hotdealmoeum.com/deal/181002",
+      "thumb": "https://shopping.toss.im/live/temp/2025-06-05/f19b42f0-7bc7-4a21-b91b-7089d83de9fd.png"
+    },
     {
       "id": "180710",
       "title": "무탠다드 하이넥 패딩 블루종 2.8만, 데님 라이크 재킷 3.4만",
