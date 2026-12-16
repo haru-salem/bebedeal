@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-16T18:00:58+09:00",
-    "window": "2026-12-14 ~ 2026-12-16"
+    "updated_at": "2026-12-16T20:04:46+09:00",
+    "window": "2026-12-15 ~ 2026-12-16"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "179179",
+      "title": "카파 경량 패딩",
+      "raw": null,
+      "price": 16000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-16T19:02:00+09:00",
+      "hot": false,
+      "url": "https://brand.naver.com/kappa_online/products/13736933859",
+      "url_kind": "mall",
+      "url_direct": "https://brand.naver.com/kappa_online/products/13736933859",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216293324",
+      "via": "https://hotdealmoeum.com/deal/179179",
+      "thumb": null
+    },
     {
       "id": "176903",
       "title": "SSG/나이키 스포츠웨어 클럽 써마 핏 패딩 재킷 IB2976-010/₩120,087 (카드혜택가 ₩114,083)",
@@ -397,56 +422,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074176?menuid=2",
       "via": "https://hotdealmoeum.com/deal/166815",
-      "thumb": null
-    },
-    {
-      "id": "164647",
-      "title": "패딩산거 너무 맘에 들어요 블랙야크 신상 숏후디다운 체감 16만원대",
-      "raw": "패딩산거 너무 맘에 들어요🖤 블랙야크 신상 숏후디다운 체감 16만원대🤍🤍",
-      "price": 160000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-14T22:22:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/GcAfj9hx",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/GcAfj9hx",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80747102?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/164647",
-      "thumb": null
-    },
-    {
-      "id": "164616",
-      "title": "실사 저희 둘째 입혔어요 오가닉맘 패딩",
-      "raw": "실사⭕️ 저희 둘째 입혔어요🧸 오가닉맘 패딩",
-      "price": 30510,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-14T21:49:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/164616",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80746883?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/164616",
       "thumb": null
     }
   ]
