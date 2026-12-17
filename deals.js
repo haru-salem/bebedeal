@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-17T20:01:24+09:00",
+    "updated_at": "2026-12-17T22:01:44+09:00",
     "window": "2026-12-16 ~ 2026-12-17"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "187824",
+      "title": "쉐어러스 양털부츠 및 울 슬리퍼",
+      "raw": null,
+      "price": 44390,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "롯데온",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-17T19:31:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/187824",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757273",
+      "via": "https://hotdealmoeum.com/deal/187824",
+      "thumb": null
+    },
     {
       "id": "186329",
       "title": "조공용) 250사이즈 크록스 스텀프 라인드 쇼티 부츠",
@@ -523,31 +548,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/216293324",
       "via": "https://hotdealmoeum.com/deal/179179",
-      "thumb": null
-    },
-    {
-      "id": "176903",
-      "title": "SSG/나이키 스포츠웨어 클럽 써마 핏 패딩 재킷 IB2976-010/₩120,087 (카드혜택가 ₩114,083)",
-      "raw": null,
-      "price": 120087,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "SSG",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-16T13:04:00+09:00",
-      "hot": false,
-      "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000743036551&siteNo=6009&salestrNo=1004",
-      "url_kind": "mall",
-      "url_direct": "https://www.ssg.com/item/itemView.ssg?itemId=1000743036551&siteNo=6009&salestrNo=1004",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/216245965",
-      "via": "https://hotdealmoeum.com/deal/176903",
       "thumb": null
     }
   ]
