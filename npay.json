@@ -1,38 +1,46 @@
 {
-  "updated_at": "2026-12-16 21:05 KST",
-  "date": "2026-12-16",
+  "updated_at": "2026-12-17 21:08 KST",
+  "date": "2026-12-17",
   "items": [
     {
-      "id": "gmarket-membership-15",
-      "title": "지마켓 꼭 멤버십",
-      "reward": "15원",
-      "category": "click",
-      "note": "페이지 방문/클릭 즉시 적립",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121603_2612_1535"
-    },
-    {
-      "id": "birdapp-15",
-      "title": "버드앱",
-      "reward": "15원",
-      "category": "click",
-      "note": "페이지 방문/클릭 즉시 적립",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121602_2612_1131"
-    },
-    {
-      "id": "nespresso-10-1",
-      "title": "네스프레소 (1)",
+      "id": "polaroid-10",
+      "title": "폴라로이드 (1)",
       "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261216_1612"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1555"
     },
     {
-      "id": "nespresso-10-2",
-      "title": "네스프레소 (2)",
-      "reward": "10원",
+      "id": "naver-bird-5",
+      "title": "네이버 버드",
+      "reward": "5원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121602_2612_1217"
+    },
+    {
+      "id": "polaroid-4",
+      "title": "폴라로이드 (2)",
+      "reward": "4원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261216_1677"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1333"
+    },
+    {
+      "id": "polaroid-3-1",
+      "title": "폴라로이드 (3)",
+      "reward": "3원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1422"
+    },
+    {
+      "id": "polaroid-3-2",
+      "title": "폴라로이드 (4)",
+      "reward": "3원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1501"
     },
     {
       "id": "npay-benefit-1",
@@ -40,31 +48,23 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261216"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261217"
     },
     {
-      "id": "npay-moneycard-1",
-      "title": "Npay 머니카드",
+      "id": "npay-loan-1",
+      "title": "Npay 대출",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycard_261216"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_261217"
     },
     {
-      "id": "npay-loan-house-1",
-      "title": "Npay 주택담보대출",
+      "id": "npay-global-japan-1",
+      "title": "Npay 해외QR결제 일본",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261216"
-    },
-    {
-      "id": "picamall-1",
-      "title": "피카몰",
-      "reward": "1원",
-      "category": "click",
-      "note": "광고 페이지 확인",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1015617"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261217"
     },
     {
       "id": "pension-mission",
@@ -87,8 +87,8 @@
       "title": "제주항공",
       "reward": "12원",
       "category": "mission",
-      "note": "돌아온 네이버페이 (~12/22)",
-      "url": "https://point.pay.naver.com/mission-detail?dataType=category&rank=16&pageKey=quickreward&rankType=RANDOM&mssCode=quickreward"
+      "note": "모바일용 (매일 08시 초기화)",
+      "url": "https://ofw.adison.co/u/naverpay/ads/889076"
     },
     {
       "id": "mycar-banner",
@@ -99,27 +99,27 @@
       "url": "https://mycar.naver.com/?from=infoPush"
     },
     {
-      "id": "branddraw-10",
+      "id": "brand-draw-10",
       "title": "매일 브랜드뽑기",
       "reward": "10원",
       "category": "mission",
-      "note": "14시 오픈 · 빨간 문구 시 클릭",
+      "note": "매일 14시 초기화 · 뽑기 후 결제하러 가기 클릭",
       "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab"
     },
     {
-      "id": "payment-home-scroll",
-      "title": "결제홈 15초 스크롤",
+      "id": "history-scroll",
+      "title": "결제홈 깜짝 방문",
       "reward": "10원",
       "category": "mission",
-      "note": "하단 위아래 15초 스크롤 (월 5회)",
+      "note": "하단 위아래 스크롤 15초 (월 5회)",
       "url": "https://new-m.pay.naver.com/historybenefit/home"
     },
     {
-      "id": "npay-home-toast",
+      "id": "npay-here-3",
       "title": "Npay 여기 누르면",
       "reward": "3원",
       "category": "mission",
-      "note": "화면 중앙 아래 적립 버튼 클릭",
+      "note": "모바일 화면 중앙 적립 버튼 클릭",
       "url": "https://home.pay.naver.com/?from=main_pay_icon"
     },
     {
@@ -127,23 +127,31 @@
       "title": "네이버 운세",
       "reward": "1원",
       "category": "mission",
-      "note": "광고 페이지 확인 (매일 자정 초기화)",
+      "note": "매일 적립 (착지 후 자동 이동)",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013"
+    },
+    {
+      "id": "fastest-benefit-1",
+      "title": "가장 빠른 즉시적립 혜택 보기",
+      "reward": "1원",
+      "category": "mission",
+      "note": "매일 10시 초기화",
+      "url": "https://ofw.adison.co/u/naverpay/ads/67823"
     },
     {
       "id": "shopping-live",
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "방송 예정/다시보기 클릭 (오늘 19건)",
+      "note": "오늘 방송 미리보기 13건",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
-      "id": "insurance-visit",
-      "title": "보험 방문 랜덤 적립",
+      "id": "insurance-random",
+      "title": "보험 방문 랜덤 포인트",
       "reward": "랜덤",
       "category": "mission",
-      "note": "하루 2~3회",
+      "note": "하루 3회 참여",
       "url": "https://insurance.pay.naver.com/?inflow=point_category"
     }
   ]
