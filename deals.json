@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-17T16:01:15+09:00",
+    "updated_at": "2026-12-17T18:00:32+09:00",
     "window": "2026-12-16 ~ 2026-12-17"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "186329",
+      "title": "조공용) 250사이즈 크록스 스텀프 라인드 쇼티 부츠",
+      "raw": null,
+      "price": 40820,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-17T15:41:00+09:00",
+      "hot": false,
+      "url": "https://link.coupang.com/a/jx7ErEnSii",
+      "url_kind": "mall",
+      "url_direct": "https://link.coupang.com/a/jx7ErEnSii",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216430754",
+      "via": "https://hotdealmoeum.com/deal/186329",
+      "thumb": null
+    },
     {
       "id": "185931",
       "title": "수아레우먼 라이트시어쉘패딩 54850원 (실착있음)",
