@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-17 21:08 KST",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18 21:05 KST",
+  "date": "2026-12-18",
   "items": [
     {
-      "id": "polaroid-10",
-      "title": "폴라로이드 (1)",
+      "id": "nol-15",
+      "title": "NOL",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121801_2612_1607"
+    },
+    {
+      "id": "samsungfire-15",
+      "title": "삼성화재",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121802_2612_1822"
+    },
+    {
+      "id": "meritz-10",
+      "title": "메리츠증권",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지 방문/클릭 즉시 적립",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121101_2612_1513"
+    },
+    {
+      "id": "naver-bird-10-1",
+      "title": "네이버 버드 (1)",
       "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1555"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261218_1135"
     },
     {
-      "id": "naver-bird-5",
-      "title": "네이버 버드",
-      "reward": "5원",
-      "category": "click",
-      "note": "페이지 방문/클릭 즉시 적립",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121602_2612_1217"
-    },
-    {
-      "id": "polaroid-4",
-      "title": "폴라로이드 (2)",
-      "reward": "4원",
+      "id": "naver-bird-10-2",
+      "title": "네이버 버드 (2)",
+      "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1333"
-    },
-    {
-      "id": "polaroid-3-1",
-      "title": "폴라로이드 (3)",
-      "reward": "3원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1422"
-    },
-    {
-      "id": "polaroid-3-2",
-      "title": "폴라로이드 (4)",
-      "reward": "3원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261217_1501"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261218_1137"
     },
     {
       "id": "npay-benefit-1",
@@ -48,23 +48,31 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261217"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261218"
     },
     {
-      "id": "npay-loan-1",
-      "title": "Npay 대출",
+      "id": "npay-mycar-1",
+      "title": "Npay 마이카",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_261217"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_261218"
     },
     {
-      "id": "npay-global-japan-1",
-      "title": "Npay 해외QR결제 일본",
+      "id": "npay-loan-house-1",
+      "title": "Npay 주택담보대출",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261217"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261218"
+    },
+    {
+      "id": "sensmom-1",
+      "title": "센스맘",
+      "reward": "1원",
+      "category": "click",
+      "note": "광고 페이지 확인",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1030704"
     },
     {
       "id": "pension-mission",
@@ -143,7 +151,7 @@
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "오늘 방송 미리보기 13건",
+      "note": "오늘 방송 미리보기 확인",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
