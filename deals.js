@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-18T16:00:51+09:00",
+    "updated_at": "2026-12-18T18:00:24+09:00",
     "window": "2026-12-17 ~ 2026-12-18"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "193742",
+      "title": "무탠다드 아톰맛 코어 클래식 패딩자켓 3.9발",
+      "raw": null,
+      "price": 39000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "무신사",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-18T16:50:00+09:00",
+      "hot": false,
+      "url": "https://www.musinsa.com/products/4326722",
+      "url_kind": "mall",
+      "url_direct": "https://www.musinsa.com/products/4326722",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216591720",
+      "via": "https://hotdealmoeum.com/deal/193742",
+      "thumb": null
+    },
     {
       "id": "193189",
       "title": "무탠다드 데일리 푸퍼 숏 패딩 재킷",
@@ -98,6 +123,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80774019?menuid=599",
       "via": "https://hotdealmoeum.com/deal/192736",
+      "thumb": null
+    },
+    {
+      "id": "193542",
+      "title": "뉴발란스키즈 Classic Sports 후드 패딩 점퍼",
+      "raw": null,
+      "price": 29110,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-18T12:42:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/193542",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081641?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/193542",
       "thumb": null
     },
     {
@@ -548,31 +598,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079450?menuid=2",
       "via": "https://hotdealmoeum.com/deal/185473",
-      "thumb": null
-    },
-    {
-      "id": "189162",
-      "title": "키즈 유아 스키장갑 패딩 벙어리 손가락 장갑 세일",
-      "raw": "키즈 유아 스키장갑 패딩 벙어리 손가락 장갑 세일🔥🔥",
-      "price": 5000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-17T12:12:00+09:00",
-      "hot": false,
-      "url": "https://m.smartstore.naver.com/kikikoko1/products/3725651559",
-      "url_kind": "mall",
-      "url_direct": "https://m.smartstore.naver.com/kikikoko1/products/3725651559",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80766366?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/189162",
       "thumb": null
     }
   ]
