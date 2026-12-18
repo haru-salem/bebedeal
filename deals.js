@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-18T18:00:24+09:00",
+    "updated_at": "2026-12-18T20:00:47+09:00",
     "window": "2026-12-17 ~ 2026-12-18"
   },
   "categories": [
@@ -25,6 +25,56 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "194393",
+      "title": "굿라이프웍스 오버사이즈 포켓 아노락 패딩",
+      "raw": null,
+      "price": 22350,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "롯데온",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-18T19:17:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fon.lotteon.com%2Fdf9xuxe",
+      "url_kind": "mall",
+      "url_direct": "https://on.lotteon.com/df9xuxe",
+      "affiliate": "linkprice",
+      "merchant": "lotteon",
+      "origin": "https://eomisae.co.kr/os/216619610",
+      "via": "https://hotdealmoeum.com/deal/194393",
+      "thumb": null
+    },
+    {
+      "id": "194179",
+      "title": "경량패딩 조끼",
+      "raw": null,
+      "price": 5500,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-18T18:29:00+09:00",
+      "hot": false,
+      "url": "https://smartstore.naver.com/samilplus/products/11228154659",
+      "url_kind": "mall",
+      "url_direct": "https://smartstore.naver.com/samilplus/products/11228154659",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216612606",
+      "via": "https://hotdealmoeum.com/deal/194179",
+      "thumb": null
+    },
     {
       "id": "193742",
       "title": "무탠다드 아톰맛 코어 클래식 패딩자켓 3.9발",
@@ -98,7 +148,7 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/216572624",
       "via": "https://hotdealmoeum.com/deal/193111",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20261117_281/1794900349615SRIeU_JPEG/142047830418344912_1584237255.jpg?type=o1000"
     },
     {
       "id": "192736",
@@ -273,7 +323,7 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/216531487",
       "via": "https://hotdealmoeum.com/deal/191878",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20261208_76/1796688697241e7Ujk_JPEG/18049148320007556_1285704791.jpg?type=o1000"
     },
     {
       "id": "191662",
@@ -549,56 +599,6 @@ window.DEAL_DATA = {
       "origin": "https://eomisae.co.kr/os/216405201",
       "via": "https://hotdealmoeum.com/deal/185499",
       "thumb": "https://img.29cm.co.kr/next-product/2023/12/08/16a2515d406e4b1ba3cd338d4123f528_20231208153613.jpg?width=1200&format=webp"
-    },
-    {
-      "id": "185419",
-      "title": "오프라벨)블루독퍼부츠 27,800,브라운강아지부츠",
-      "raw": null,
-      "price": 23040,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-17T12:44:00+09:00",
-      "hot": false,
-      "url": "https://m.shopping.naver.com/window-products/outlet/12438353722?NaPm=ct%3Dmxr0ilqp%7Cci%3Dcheckout%7Ctr%3Dppc%7Ctrx%3Dnull%7Chk%3Da0f43b030be032e4981583ea3f2d852db72ec691",
-      "url_kind": "mall",
-      "url_direct": "https://m.shopping.naver.com/window-products/outlet/12438353722?NaPm=ct%3Dmxr0ilqp%7Cci%3Dcheckout%7Ctr%3Dppc%7Ctrx%3Dnull%7Chk%3Da0f43b030be032e4981583ea3f2d852db72ec691",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079486?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/185419",
-      "thumb": null
-    },
-    {
-      "id": "185473",
-      "title": "유아동)오프라벨 블루독 벨벳메리제인 12,420원(빨강,분홍 품절)",
-      "raw": null,
-      "price": 12420,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-17T12:30:00+09:00",
-      "hot": false,
-      "url": "https://m.shopping.naver.com/window-products/outlet/13821686853?NaPm=ct%3Dmxr0by9w%7Cci%3Dshoppingwindow%7Ctr%3Dswl%7Chk%3D8231c3fc8ea2d88e9ba202d04526219c9f2e0ae7",
-      "url_kind": "mall",
-      "url_direct": "https://m.shopping.naver.com/window-products/outlet/13821686853?NaPm=ct%3Dmxr0by9w%7Cci%3Dshoppingwindow%7Ctr%3Dswl%7Chk%3D8231c3fc8ea2d88e9ba202d04526219c9f2e0ae7",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079450?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/185473",
-      "thumb": null
     }
   ]
 };
