@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-18T08:00:32+09:00",
-    "window": "2026-12-16 ~ 2026-12-17"
+    "updated_at": "2026-12-18T10:00:42+09:00",
+    "window": "2026-12-17 ~ 2026-12-18"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "191662",
+      "title": "예일키즈 아동용 예일 컬러 블럭 푸퍼 패딩",
+      "raw": null,
+      "price": 20800,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-18T07:08:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/191662",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080918?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/191662",
+      "thumb": null
+    },
     {
       "id": "188962",
       "title": "무탠 코듀라 러닝 슬링백 1.3/아톰맛 패딩 3.9/다운 패딩 3.9",
@@ -499,31 +524,6 @@ window.DEAL_DATA = {
       "origin": "https://eomisae.co.kr/rt/216340490",
       "via": "https://hotdealmoeum.com/deal/181002",
       "thumb": "https://shopping.toss.im/live/temp/2025-06-05/f19b42f0-7bc7-4a21-b91b-7089d83de9fd.png"
-    },
-    {
-      "id": "180710",
-      "title": "무탠다드 하이넥 패딩 블루종 2.8만, 데님 라이크 재킷 3.4만",
-      "raw": null,
-      "price": 28000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "무신사",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-16T23:20:00+09:00",
-      "hot": false,
-      "url": "https://www.musinsa.com/products/3790843",
-      "url_kind": "mall",
-      "url_direct": "https://www.musinsa.com/products/3790843",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/216292211",
-      "via": "https://hotdealmoeum.com/deal/180710",
-      "thumb": null
     }
   ]
 };
