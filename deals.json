@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-19T04:03:33+09:00",
-    "window": "2026-12-17 ~ 2026-12-18"
+    "updated_at": "2026-12-19T06:00:33+09:00",
+    "window": "2026-12-17 ~ 2026-12-19"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "195887",
+      "title": "무탠다드 아톰맛 코어 클래식 패딩자켓 3.9",
+      "raw": null,
+      "price": 39000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "무신사",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-19T02:00:00+09:00",
+      "hot": false,
+      "url": "https://www.musinsa.com/products/4326722",
+      "url_kind": "mall",
+      "url_direct": "https://www.musinsa.com/products/4326722",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216664825",
+      "via": "https://hotdealmoeum.com/deal/195887",
+      "thumb": null
+    },
     {
       "id": "195207",
       "title": "물티슈 미니 캡형 20매 10개",
@@ -172,31 +197,6 @@
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/216612606",
       "via": "https://hotdealmoeum.com/deal/194179",
-      "thumb": null
-    },
-    {
-      "id": "193742",
-      "title": "무탠다드 아톰맛 코어 클래식 패딩자켓 3.9발",
-      "raw": null,
-      "price": 39000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "무신사",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-18T16:50:00+09:00",
-      "hot": false,
-      "url": "https://www.musinsa.com/products/4326722",
-      "url_kind": "mall",
-      "url_direct": "https://www.musinsa.com/products/4326722",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/216591720",
-      "via": "https://hotdealmoeum.com/deal/193742",
       "thumb": null
     },
     {
