@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-19T22:00:26+09:00",
+    "updated_at": "2026-12-20T00:00:31+09:00",
     "window": "2026-12-18 ~ 2026-12-19"
   },
   "categories": [
@@ -624,31 +624,6 @@ window.DEAL_DATA = {
       "origin": "https://eomisae.co.kr/os/216531487",
       "via": "https://hotdealmoeum.com/deal/191878",
       "thumb": "https://shop-phinf.pstatic.net/20261208_76/1796688697241e7Ujk_JPEG/18049148320007556_1285704791.jpg?type=o1000"
-    },
-    {
-      "id": "191662",
-      "title": "예일키즈 아동용 예일 컬러 블럭 푸퍼 패딩",
-      "raw": null,
-      "price": 20800,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-18T07:08:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/191662",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080918?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/191662",
-      "thumb": null
     }
   ]
 };
