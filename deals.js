@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-19T16:00:41+09:00",
-    "window": "2026-12-17 ~ 2026-12-19"
+    "updated_at": "2026-12-19T18:00:28+09:00",
+    "window": "2026-12-18 ~ 2026-12-19"
   },
   "categories": [
     {
@@ -25,6 +25,56 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "198984",
+      "title": "트렉스타 에버 웜 롱패딩 블랙",
+      "raw": null,
+      "price": 43000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "토스쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-19T16:36:00+09:00",
+      "hot": false,
+      "url": "https://toss.shopping/t/2690567761",
+      "url_kind": "mall",
+      "url_direct": "https://toss.shopping/t/2690567761",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216730989",
+      "via": "https://hotdealmoeum.com/deal/198984",
+      "thumb": "https://shopping.toss.im/live/temp/2026-10-15/3fd5bb3d-bb5e-4982-bec0-5ab6c2930148.jpeg"
+    },
+    {
+      "id": "198793",
+      "title": "무탠다드 유러피안 덕 나일론 메탈 패딩",
+      "raw": null,
+      "price": 39900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "무신사",
+      "shipping": "무료배송",
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-19T15:47:00+09:00",
+      "hot": false,
+      "url": "https://www.musinsa.com/products/3275347",
+      "url_kind": "mall",
+      "url_direct": "https://www.musinsa.com/products/3275347",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/216731397",
+      "via": "https://hotdealmoeum.com/deal/198793",
+      "thumb": null
+    },
     {
       "id": "198609",
       "title": "트릴리온 시어쉘 패딩 3.4만, 와이드 데님, 헨리넥 9900",
@@ -599,31 +649,6 @@ window.DEAL_DATA = {
       "origin": "https://eomisae.co.kr/os/216649049",
       "via": "https://hotdealmoeum.com/deal/195495",
       "thumb": null
-    },
-    {
-      "id": "188962",
-      "title": "무탠 코듀라 러닝 슬링백 1.3/아톰맛 패딩 3.9/다운 패딩 3.9",
-      "raw": null,
-      "price": 39000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-17T23:29:00+09:00",
-      "hot": false,
-      "url": "https://shopping.naver.com/event/6abb6696d466d222314b253d",
-      "url_kind": "mall",
-      "url_direct": "https://shopping.naver.com/event/6abb6696d466d222314b253d",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/216463540",
-      "via": "https://hotdealmoeum.com/deal/188962",
-      "thumb": "https://shop-phinf.pstatic.net/20241030_210/1730266087409G3vL9_PNG/598137c5-6d03-4ee0-a931-69aa4c52d9e0.png"
     }
   ]
 };
