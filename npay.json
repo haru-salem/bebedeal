@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-18 21:05 KST",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-19 21:10 KST",
+  "date": "2026-12-19",
   "items": [
     {
-      "id": "nol-15",
-      "title": "NOL",
+      "id": "kb-insurance-15",
+      "title": "KB손해보험",
       "reward": "15원",
       "category": "click",
-      "note": "페이지 방문/클릭 즉시 적립",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121801_2612_1607"
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121901_2612_04_1632"
     },
     {
-      "id": "samsungfire-15",
-      "title": "삼성화재",
-      "reward": "15원",
+      "id": "skt-roaming-12",
+      "title": "SK Telecom T 로밍",
+      "reward": "12원",
       "category": "click",
-      "note": "페이지 방문/클릭 즉시 적립",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121802_2612_1822"
+      "note": "자정 오픈 · 마감 빠름 (광고 페이지 확인)",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1284617"
     },
     {
-      "id": "meritz-10",
-      "title": "메리츠증권",
+      "id": "audi-10",
+      "title": "아우디",
       "reward": "10원",
       "category": "click",
-      "note": "페이지 방문/클릭 즉시 적립",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121101_2612_1513"
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261219_1418"
     },
     {
       "id": "naver-bird-10-1",
@@ -32,7 +32,7 @@
       "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261218_1135"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261219_1139"
     },
     {
       "id": "naver-bird-10-2",
@@ -40,7 +40,7 @@
       "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261218_1137"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261219_1141"
     },
     {
       "id": "npay-benefit-1",
@@ -48,7 +48,7 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261218"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261219"
     },
     {
       "id": "npay-mycar-1",
@@ -56,23 +56,15 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_261218"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_e_261219"
     },
     {
-      "id": "npay-loan-house-1",
-      "title": "Npay 주택담보대출",
+      "id": "npay-hyundai-capital-1",
+      "title": "Npay 현대캐피탈 중고차금융",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261218"
-    },
-    {
-      "id": "sensmom-1",
-      "title": "센스맘",
-      "reward": "1원",
-      "category": "click",
-      "note": "광고 페이지 확인",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1030704"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_u_261219"
     },
     {
       "id": "pension-mission",
