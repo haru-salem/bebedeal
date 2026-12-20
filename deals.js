@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-21T06:00:34+09:00",
+    "updated_at": "2026-12-21T08:00:31+09:00",
     "window": "2026-12-19 ~ 2026-12-21"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "207169",
+      "title": "고평량(80gsm) 물티슈 20팩",
+      "raw": null,
+      "price": 24800,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-21T07:25:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/207169",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/rt/216932453",
+      "via": "https://hotdealmoeum.com/deal/207169",
+      "thumb": null
+    },
     {
       "id": "206374",
       "title": "DD쉘 패딩 거즈화이트",
@@ -73,6 +98,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/216909734",
       "via": "https://hotdealmoeum.com/deal/206362",
+      "thumb": null
+    },
+    {
+      "id": "207179",
+      "title": "키즈꼬모 기모 상하복 2세트",
+      "raw": null,
+      "price": 17520,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": "무료배송",
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-21T00:44:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/207179",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085816?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/207179",
       "thumb": null
     },
     {
@@ -573,31 +623,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80779876?menuid=599",
       "via": "https://hotdealmoeum.com/deal/198584",
-      "thumb": null
-    },
-    {
-      "id": "198489",
-      "title": "게스 본사 패딩 57,470원 / 청바지",
-      "raw": null,
-      "price": 31680,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-19T10:58:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/198489",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757572",
-      "via": "https://hotdealmoeum.com/deal/198489",
       "thumb": null
     }
   ]
