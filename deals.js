@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-20T10:00:31+09:00",
-    "window": "2026-12-18 ~ 2026-12-19"
+    "updated_at": "2026-12-20T12:00:29+09:00",
+    "window": "2026-12-18 ~ 2026-12-20"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "203134",
+      "title": "밤부베베 / 출산선물 세트 (말랑이 거즈 6장 + 부드러운 손싸개)",
+      "raw": null,
+      "price": 25080,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "에이블리",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-20T08:42:00+09:00",
+      "hot": false,
+      "url": "https://mobile.a-bly.com/goods/78293694",
+      "url_kind": "mall",
+      "url_direct": "https://mobile.a-bly.com/goods/78293694",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80783844?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/203134",
+      "thumb": null
+    },
     {
       "id": "200207",
       "title": "코코지 하우스 크리스마스 마켓 핫딜 엄청 싸네요",
@@ -573,31 +598,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80773492?menuid=599",
       "via": "https://hotdealmoeum.com/deal/192576",
-      "thumb": null
-    },
-    {
-      "id": "192386",
-      "title": "폴햄키즈 플리스 기모 맨투맨/플리스 기모 조거 스트레이트 팬츠 30% 12,460원 유배",
-      "raw": null,
-      "price": 12460,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-18T11:30:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/192386",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081478?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/192386",
       "thumb": null
     }
   ]
