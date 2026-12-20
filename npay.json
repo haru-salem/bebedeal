@@ -1,46 +1,30 @@
 {
-  "updated_at": "2026-12-19 21:10 KST",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-20 21:05 KST",
+  "date": "2026-12-20",
   "items": [
     {
-      "id": "kb-insurance-15",
-      "title": "KB손해보험",
-      "reward": "15원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121901_2612_04_1632"
-    },
-    {
-      "id": "skt-roaming-12",
-      "title": "SK Telecom T 로밍",
-      "reward": "12원",
-      "category": "click",
-      "note": "자정 오픈 · 마감 빠름 (광고 페이지 확인)",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1284617"
-    },
-    {
-      "id": "audi-10",
-      "title": "아우디",
+      "id": "highend-holiday-10",
+      "title": "HIGHEND 홀리데이",
       "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261219_1418"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261220_1549"
     },
     {
-      "id": "naver-bird-10-1",
-      "title": "네이버 버드 (1)",
-      "reward": "10원",
+      "id": "highend-holiday-5-1",
+      "title": "HIGHEND 홀리데이 (1)",
+      "reward": "5원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261219_1139"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261220_1550"
     },
     {
-      "id": "naver-bird-10-2",
-      "title": "네이버 버드 (2)",
-      "reward": "10원",
+      "id": "highend-holiday-5-2",
+      "title": "HIGHEND 홀리데이 (2)",
+      "reward": "5원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261219_1141"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261220_1577"
     },
     {
       "id": "npay-benefit-1",
@@ -48,23 +32,23 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261219"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261220"
     },
     {
-      "id": "npay-mycar-1",
-      "title": "Npay 마이카",
+      "id": "npay-payment-benefit-1",
+      "title": "Npay 결제혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_e_261219"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_seasonal_261220"
     },
     {
-      "id": "npay-hyundai-capital-1",
-      "title": "Npay 현대캐피탈 중고차금융",
+      "id": "npay-global-china-1",
+      "title": "Npay 해외QR결제 중국",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_mycar_u_261219"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261220"
     },
     {
       "id": "pension-mission",
