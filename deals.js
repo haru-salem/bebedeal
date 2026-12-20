@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-20T20:00:28+09:00",
+    "updated_at": "2026-12-20T22:00:27+09:00",
     "window": "2026-12-18 ~ 2026-12-20"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "205566",
+      "title": "행운드림 화장지 3겹 30m 2팩 (16,998원) 고평량 물티슈 70매 10팩 (9,552원) 숨 각티슈 280매 12각(12,773원)/무료",
+      "raw": null,
+      "price": 16998,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "알리익스프레스",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-20T20:31:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/205566",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=109296",
+      "via": "https://hotdealmoeum.com/deal/205566",
+      "thumb": null
+    },
     {
       "id": "204762",
       "title": "프릭스스토어 립스탑 시어 2WAY 패딩 7.9발",
@@ -523,31 +548,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082428?menuid=2",
       "via": "https://hotdealmoeum.com/deal/195225",
-      "thumb": null
-    },
-    {
-      "id": "194393",
-      "title": "굿라이프웍스 오버사이즈 포켓 아노락 패딩",
-      "raw": null,
-      "price": 22350,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데온",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-18T19:17:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fon.lotteon.com%2Fdf9xuxe",
-      "url_kind": "mall",
-      "url_direct": "https://on.lotteon.com/df9xuxe",
-      "affiliate": "linkprice",
-      "merchant": "lotteon",
-      "origin": "https://eomisae.co.kr/os/216619610",
-      "via": "https://hotdealmoeum.com/deal/194393",
       "thumb": null
     }
   ]
