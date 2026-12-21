@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-22T06:03:30+09:00",
+    "updated_at": "2026-12-22T08:00:51+09:00",
     "window": "2026-12-21 ~ 2026-12-22"
   },
   "categories": [
@@ -598,6 +598,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086741?menuid=2",
       "via": "https://hotdealmoeum.com/deal/208713",
+      "thumb": null
+    },
+    {
+      "id": "212408",
+      "title": "더블하트 모유실감 3세대 PPSU 젖병 160ml 4개+베이비 오일세트",
+      "raw": null,
+      "price": 66650,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": "무료배송",
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-21T13:14:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/212408",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80791394?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/212408",
       "thumb": null
     },
     {
