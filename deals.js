@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-21T16:00:36+09:00",
+    "updated_at": "2026-12-21T18:00:40+09:00",
     "window": "2026-12-20 ~ 2026-12-21"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "209209",
+      "title": "리바이스 윈터 세일 최대 50%! 국내 15만원대 517 부츠컷 진 6만원대",
+      "raw": null,
+      "price": 150000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "몰테일",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-21T16:40:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/209209",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://post.malltail.com/hotdeals/view/262692",
+      "via": "https://hotdealmoeum.com/deal/209209",
+      "thumb": null
+    },
     {
       "id": "208341",
       "title": "아빠새) 키즈 애니멀 털귀마개 7,270원, 하트 맨투맨 티셔츠 8,010원 / 호텔 키링 4,170원 외",
@@ -598,31 +623,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80783844?menuid=599",
       "via": "https://hotdealmoeum.com/deal/203134",
-      "thumb": null
-    },
-    {
-      "id": "205114",
-      "title": "두다x강다니엘 에디션 베베앙 물티슈 캡형 75평량 70매 총20팩",
-      "raw": null,
-      "price": 16530,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데온",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-20T00:03:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2554812484",
-      "url_kind": "mall",
-      "url_direct": "https://www.lotteon.com/p/product/LO2554812484",
-      "affiliate": "linkprice",
-      "merchant": "lotteon",
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80783118?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/205114",
       "thumb": null
     }
   ]
