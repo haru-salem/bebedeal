@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-22T04:00:33+09:00",
-    "window": "2026-12-21 ~ 2026-12-21"
+    "updated_at": "2026-12-22T06:03:30+09:00",
+    "window": "2026-12-21 ~ 2026-12-22"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "211893",
+      "title": "베베앙 물티슈 82gsm 70매 20팩",
+      "raw": null,
+      "price": 18800,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "오늘의집",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-22T04:02:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/211893",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/rt/217083872",
+      "via": "https://hotdealmoeum.com/deal/211893",
+      "thumb": null
+    },
     {
       "id": "210789",
       "title": "노스페이스 데이드라이브 온볼패딩 13만",
@@ -622,31 +647,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80790901?menuid=599",
       "via": "https://hotdealmoeum.com/deal/208149",
-      "thumb": null
-    },
-    {
-      "id": "210679",
-      "title": "월튼키즈 아동용 체리플라워미니하트기모 상하의 세트",
-      "raw": null,
-      "price": 16100,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-21T10:57:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/210679",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086339?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/210679",
       "thumb": null
     }
   ]
