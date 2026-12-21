@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-21T12:00:31+09:00",
-    "window": "2026-12-19 ~ 2026-12-21"
+    "updated_at": "2026-12-21T14:00:32+09:00",
+    "window": "2026-12-20 ~ 2026-12-21"
   },
   "categories": [
     {
@@ -24,6 +24,56 @@
     }
   ],
   "deals": [
+    {
+      "id": "208211",
+      "title": "보들보들 촉감예술 울딸 최애~ 베네통키즈 벨로아 상하복",
+      "raw": "보들보들🫧 촉감예술🎀 울딸 최애~🥰 베네통키즈 벨로아 상하복",
+      "price": 38320,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "롯데온",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-21T12:51:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fs.lotteon.com%2Fso_V6d-YEH",
+      "url_kind": "mall",
+      "url_direct": "https://s.lotteon.com/so_V6d-YEH",
+      "affiliate": "linkprice",
+      "merchant": "lotteon",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80791204?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/208211",
+      "thumb": null
+    },
+    {
+      "id": "208149",
+      "title": "한파대비!넘 추워져서 급하게 질러요! 아이더 신상 롱롱패딩",
+      "raw": "❄️한파대비!❄️넘 추워져서 급하게 질러요! 아이더 신상 롱롱패딩",
+      "price": 166420,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-21T12:05:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/208149",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80790901?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/208149",
+      "thumb": null
+    },
     {
       "id": "207494",
       "title": "아빠새) 어그 UGG 키즈 테디베어 플러프 트래퍼 아동 겨울 방한 곰돌이 털모자 41,000~",
@@ -547,31 +597,6 @@
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80783118?menuid=599",
       "via": "https://hotdealmoeum.com/deal/205114",
-      "thumb": null
-    },
-    {
-      "id": "200207",
-      "title": "코코지 하우스 크리스마스 마켓 핫딜 엄청 싸네요",
-      "raw": null,
-      "price": 89900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-19T20:30:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/200207",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80782010?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/200207",
       "thumb": null
     }
   ]
