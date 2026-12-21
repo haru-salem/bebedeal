@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-21T10:00:32+09:00",
+    "updated_at": "2026-12-21T12:00:31+09:00",
     "window": "2026-12-19 ~ 2026-12-21"
   },
   "categories": [
@@ -573,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80782010?menuid=599",
       "via": "https://hotdealmoeum.com/deal/200207",
-      "thumb": null
-    },
-    {
-      "id": "200147",
-      "title": "온 가족 겨울내의 준비~마른파이브 남여 히트터치 오리지널세트+키즈 히트터치세트",
-      "raw": null,
-      "price": 29900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-19T20:22:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/200147",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80781970?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/200147",
       "thumb": null
     }
   ]
