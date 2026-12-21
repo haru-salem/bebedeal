@@ -1,30 +1,62 @@
 {
-  "updated_at": "2026-12-20 21:05 KST",
-  "date": "2026-12-20",
+  "updated_at": "2026-12-21 21:05 KST",
+  "date": "2026-12-21",
   "items": [
     {
-      "id": "highend-holiday-10",
-      "title": "HIGHEND 홀리데이",
+      "id": "lotte-mart-zeta-15",
+      "title": "롯데마트 제타",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122102_2612_1137"
+    },
+    {
+      "id": "kurly-nmart-15",
+      "title": "컬리N마트",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120108_2612_1026"
+    },
+    {
+      "id": "db-insurance-10",
+      "title": "DB손해보험",
       "reward": "10원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261220_1549"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261221_2612_2_1522"
     },
     {
-      "id": "highend-holiday-5-1",
-      "title": "HIGHEND 홀리데이 (1)",
+      "id": "korean-red-ginseng-10",
+      "title": "정관장",
+      "reward": "10원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261221_1716"
+    },
+    {
+      "id": "korean-red-ginseng-5-1",
+      "title": "정관장 (1)",
       "reward": "5원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261220_1550"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261221_1755"
     },
     {
-      "id": "highend-holiday-5-2",
-      "title": "HIGHEND 홀리데이 (2)",
+      "id": "korean-red-ginseng-5-2",
+      "title": "정관장 (2)",
       "reward": "5원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261220_1577"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261221_1766"
+    },
+    {
+      "id": "naver-booking-5",
+      "title": "네이버예약",
+      "reward": "5원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026112401_2612_1221"
     },
     {
       "id": "npay-benefit-1",
@@ -32,23 +64,23 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261220"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261221"
     },
     {
-      "id": "npay-payment-benefit-1",
-      "title": "Npay 결제혜택",
+      "id": "npay-loan-1",
+      "title": "Npay 대출",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_seasonal_261220"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_261221"
     },
     {
-      "id": "npay-global-china-1",
-      "title": "Npay 해외QR결제 중국",
+      "id": "npay-wooricard-1",
+      "title": "Npay 우리카드",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261220"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261221"
     },
     {
       "id": "pension-mission",
