@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-22T08:00:51+09:00",
+    "updated_at": "2026-12-22T10:00:41+09:00",
     "window": "2026-12-21 ~ 2026-12-22"
   },
   "categories": [
@@ -648,31 +648,6 @@ window.DEAL_DATA = {
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80791204?menuid=599",
       "via": "https://hotdealmoeum.com/deal/208211",
-      "thumb": null
-    },
-    {
-      "id": "208149",
-      "title": "한파대비!넘 추워져서 급하게 질러요! 아이더 신상 롱롱패딩",
-      "raw": "❄️한파대비!❄️넘 추워져서 급하게 질러요! 아이더 신상 롱롱패딩",
-      "price": 166420,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-21T12:05:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/208149",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80790901?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/208149",
       "thumb": null
     }
   ]
