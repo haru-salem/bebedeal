@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-23T08:01:24+09:00",
+    "updated_at": "2026-12-23T10:00:34+09:00",
     "window": "2026-12-22 ~ 2026-12-23"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "219429",
+      "title": "디키즈 더블니 85283 루즈핏 데님팬츠 3.4",
+      "raw": null,
+      "price": 34000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-23T08:22:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/219429",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/217246739",
+      "via": "https://hotdealmoeum.com/deal/219429",
+      "thumb": null
+    },
     {
       "id": "219151",
       "title": "어린이 패딩 조끼! 6,910원 잠바안에 입히세요!!",
