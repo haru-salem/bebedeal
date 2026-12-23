@@ -1,38 +1,30 @@
 {
-  "updated_at": "2026-12-22 21:05 KST",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23 21:05 KST",
+  "date": "2026-12-23",
   "items": [
-    {
-      "id": "naver-calendar-5",
-      "title": "네이버 캘린더",
-      "reward": "5원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120107_2612_1222"
-    },
     {
       "id": "npay-benefit-1",
       "title": "Npay 혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261222"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261223"
     },
     {
-      "id": "npay-loan-house-1",
-      "title": "Npay 주택담보대출",
+      "id": "npay-advice-1",
+      "title": "Npay 보험 상담",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261222"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261223"
     },
     {
-      "id": "npay-global-japan-1",
-      "title": "Npay 해외QR결제 일본",
+      "id": "npay-moneycard-y-1",
+      "title": "Npay 머니카드 Y",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261222"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycardY_261223"
     },
     {
       "id": "pension-mission",
