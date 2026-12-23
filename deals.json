@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-24T02:00:28+09:00",
+    "updated_at": "2026-12-24T04:02:25+09:00",
     "window": "2026-12-22 ~ 2026-12-23"
   },
   "categories": [
@@ -172,7 +172,7 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80804613?menuid=599",
       "via": "https://hotdealmoeum.com/deal/220361",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20211012_153/1634004120000gQbHf_JPEG/35139899713932944_941802572.jpg?type=o1000"
     },
     {
       "id": "219920",
