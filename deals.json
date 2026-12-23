@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-23T14:00:38+09:00",
+    "updated_at": "2026-12-23T16:00:31+09:00",
     "window": "2026-12-22 ~ 2026-12-23"
   },
   "categories": [
@@ -97,7 +97,7 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80805535?menuid=599",
       "via": "https://hotdealmoeum.com/deal/220527",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20261127_181/1795768959451ktMPi_PNG/123125147436368327_14136705.png?type=o1000"
     },
     {
       "id": "220230",
@@ -550,28 +550,28 @@
       "thumb": null
     },
     {
-      "id": "214000",
-      "title": "F/CE. 퍼텍스 미니멀 패딩 파카 52.7",
+      "id": "220948",
+      "title": "오늘의집//상하치즈 유기농 아기치즈 60매",
       "raw": null,
-      "price": 527000,
+      "price": 21015,
       "price_label": null,
       "list_price": null,
       "unit": null,
       "seller": "기타",
       "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
+      "source": "맘스홀릭",
+      "cat": "food",
       "kind": null,
       "note": null,
-      "posted_at": "2026-12-22T12:59:00+09:00",
+      "posted_at": "2026-12-22T16:12:00+09:00",
       "hot": false,
-      "url": "https://hotdealmoeum.com/deal/214000",
+      "url": "https://hotdealmoeum.com/deal/220948",
       "url_kind": "info",
       "url_direct": null,
       "affiliate": null,
       "merchant": null,
-      "origin": "https://eomisae.co.kr/os/217129396",
-      "via": "https://hotdealmoeum.com/deal/214000",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80800353?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/220948",
       "thumb": null
     }
   ]
