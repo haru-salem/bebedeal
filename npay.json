@@ -1,30 +1,54 @@
 {
-  "updated_at": "2026-12-23 21:05 KST",
-  "date": "2026-12-23",
+  "updated_at": "2026-12-24 21:09 KST",
+  "date": "2026-12-24",
   "items": [
+    {
+      "id": "iherb-15",
+      "title": "아이허브",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122301_2612_1030"
+    },
+    {
+      "id": "dokkaebi-15",
+      "title": "도깨비의 세계",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭 (저녁 18시 신규)",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122401_2612_1038"
+    },
+    {
+      "id": "npay-enpay-2",
+      "title": "Npay 엔페이",
+      "reward": "2원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=snc_20261223_qrevent_1400"
+    },
     {
       "id": "npay-benefit-1",
       "title": "Npay 혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261223"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261224"
     },
     {
-      "id": "npay-advice-1",
-      "title": "Npay 보험 상담",
+      "id": "npay-driver-1",
+      "title": "Npay 운전자보험",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261223"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_driver_261224"
     },
     {
-      "id": "npay-moneycard-y-1",
-      "title": "Npay 머니카드 Y",
+      "id": "npay-global-china-1",
+      "title": "Npay 해외QR결제 중국",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycardY_261223"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261224"
     },
     {
       "id": "pension-mission",
@@ -103,7 +127,7 @@
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "오늘 방송 미리보기 확인",
+      "note": "오늘 방송 미리보기 확인 (오늘 6건 예고)",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
