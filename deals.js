@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-25T04:00:43+09:00",
+    "updated_at": "2026-12-25T06:00:46+09:00",
     "window": "2026-12-23 ~ 2026-12-25"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "225858",
+      "title": "부릉부릉 유아용 스텐 젓가락, 8세트",
+      "raw": null,
+      "price": 6700,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T01:43:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/225858",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094257?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/225858",
+      "thumb": null
+    },
     {
       "id": "225312",
       "title": "디키즈 프렌치테리 빅로고 스웻셔츠 1.4발 등",
@@ -624,31 +649,6 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80805437?menuid=599",
       "via": "https://hotdealmoeum.com/deal/222299",
       "thumb": null
-    },
-    {
-      "id": "220230",
-      "title": "29cm 수아레 라이트 시어쉘 패딩 점퍼 - 6 COLOR",
-      "raw": null,
-      "price": 69590,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "29CM",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-23T11:25:00+09:00",
-      "hot": false,
-      "url": "https://www.29cm.co.kr/products/3564895",
-      "url_kind": "mall",
-      "url_direct": "https://www.29cm.co.kr/products/3564895",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/217274749",
-      "via": "https://hotdealmoeum.com/deal/220230",
-      "thumb": "https://img.29cm.co.kr/item/202609/11f1b59065d2d55594a32b999937882d.jpg?width=1200&format=webp"
     }
   ]
 };
