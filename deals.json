@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-24T20:00:38+09:00",
+    "updated_at": "2026-12-24T22:00:44+09:00",
     "window": "2026-12-23 ~ 2026-12-24"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "224577",
+      "title": "초초초힛딜!!!!남아 여아 공용! 네파키즈 덕다운 롱패딩 6만원대!! 득템하세요",
+      "raw": "🔥🔥초초초힛딜!!!!남아 여아 공용! 네파키즈 덕다운 롱패딩 6만원대!! 득템하세요♥️",
+      "price": 60000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-24T21:29:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/224577",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80815890?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/224577",
+      "thumb": null
+    },
     {
       "id": "223954",
       "title": "선착순 100명!! 베르블랑 아기 섬유유연제 1L",
@@ -622,31 +647,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090402?menuid=2",
       "via": "https://hotdealmoeum.com/deal/219920",
-      "thumb": null
-    },
-    {
-      "id": "219429",
-      "title": "디키즈 더블니 85283 루즈핏 데님팬츠 3.4",
-      "raw": null,
-      "price": 34000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-23T08:22:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/219429",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/217246739",
-      "via": "https://hotdealmoeum.com/deal/219429",
       "thumb": null
     }
   ]
