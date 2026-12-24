@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-25T02:00:44+09:00",
-    "window": "2026-12-23 ~ 2026-12-24"
+    "updated_at": "2026-12-25T04:00:43+09:00",
+    "window": "2026-12-23 ~ 2026-12-25"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "225312",
+      "title": "디키즈 프렌치테리 빅로고 스웻셔츠 1.4발 등",
+      "raw": null,
+      "price": 14000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "무신사",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T01:35:00+09:00",
+      "hot": false,
+      "url": "https://www.musinsa.com/products/5419379",
+      "url_kind": "mall",
+      "url_direct": "https://www.musinsa.com/products/5419379",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/217520003",
+      "via": "https://hotdealmoeum.com/deal/225312",
+      "thumb": null
+    },
     {
       "id": "224962",
       "title": "스케쳐스 25F/W 여성 글레이셜 울트라 부츠",
@@ -624,31 +649,6 @@ window.DEAL_DATA = {
       "origin": "https://eomisae.co.kr/os/217274749",
       "via": "https://hotdealmoeum.com/deal/220230",
       "thumb": "https://img.29cm.co.kr/item/202609/11f1b59065d2d55594a32b999937882d.jpg?width=1200&format=webp"
-    },
-    {
-      "id": "220072",
-      "title": "소프트 저자극 비데물티슈 캡형 100매 10개 16,910원 무배!!",
-      "raw": null,
-      "price": 16910,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-23T10:28:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/220072",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80804907?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/220072",
-      "thumb": null
     }
   ]
 };
