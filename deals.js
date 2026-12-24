@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-24T18:01:27+09:00",
+    "updated_at": "2026-12-24T20:00:38+09:00",
     "window": "2026-12-23 ~ 2026-12-24"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "223954",
+      "title": "선착순 100명!! 베르블랑 아기 섬유유연제 1L",
+      "raw": null,
+      "price": 7900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "카카오쇼핑",
+      "shipping": "무료배송",
+      "source": "맘스홀릭",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-24T17:49:00+09:00",
+      "hot": false,
+      "url": "https://store.kakao.com/vertblanc/products/247015450",
+      "url_kind": "mall",
+      "url_direct": "https://store.kakao.com/vertblanc/products/247015450",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80815025?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/223954",
+      "thumb": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261221175946_192cd6b3b16546ce83bde8c0060759e4.jpg"
+    },
     {
       "id": "223102",
       "title": "탑텐키즈 하이넥 패딩점퍼",
@@ -623,31 +648,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/217246739",
       "via": "https://hotdealmoeum.com/deal/219429",
-      "thumb": null
-    },
-    {
-      "id": "219879",
-      "title": "스파오키즈 아동 주니어 공용 하이브리드 다운 오로라 퍼 탈착 후드 푸퍼 140",
-      "raw": null,
-      "price": 40520,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-23T06:22:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/219879",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090129?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/219879",
       "thumb": null
     }
   ]
