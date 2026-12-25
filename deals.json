@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-26T00:01:07+09:00",
+    "updated_at": "2026-12-26T02:00:40+09:00",
     "window": "2026-12-24 ~ 2026-12-25"
   },
   "categories": [
@@ -173,6 +173,31 @@
       "origin": "https://eomisae.co.kr/rt/217558872",
       "via": "https://hotdealmoeum.com/deal/227525",
       "thumb": "https://shopping.toss.im/live/temp/2026-07-10/b1471f30-3348-4bc2-9571-6d3eb2e84f1e.png"
+    },
+    {
+      "id": "230602",
+      "title": "슈펜키즈 양말 5개 3650원~",
+      "raw": null,
+      "price": 3650,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T11:28:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/230602",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094674?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/230602",
+      "thumb": null
     },
     {
       "id": "227409",
@@ -522,7 +547,7 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80812169?menuid=599",
       "via": "https://hotdealmoeum.com/deal/222880",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20261225_197/1798196012252yjgEj_JPEG/23962786341346596_1295581390.jpg?type=o1000"
     },
     {
       "id": "222631",
@@ -672,56 +697,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092323?menuid=2",
       "via": "https://hotdealmoeum.com/deal/222174",
-      "thumb": null
-    },
-    {
-      "id": "222185",
-      "title": "스파오키즈 아동용 하이브리드 다운 베이직 후드 푸퍼",
-      "raw": null,
-      "price": 39660,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "쿠팡",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T01:23:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/222185",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092256?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/222185",
-      "thumb": null
-    },
-    {
-      "id": "222197",
-      "title": "풋볼스탠다드 패딩 맨투맨 팬츠 기획전",
-      "raw": null,
-      "price": 34500,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "패션플러스",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T00:28:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/222197",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758645",
-      "via": "https://hotdealmoeum.com/deal/222197",
       "thumb": null
     }
   ]
