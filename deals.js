@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-25T22:00:48+09:00",
-    "window": "2026-12-23 ~ 2026-12-25"
+    "updated_at": "2026-12-26T00:01:07+09:00",
+    "window": "2026-12-24 ~ 2026-12-25"
   },
   "categories": [
     {
@@ -73,6 +73,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/217595316",
       "via": "https://hotdealmoeum.com/deal/229347",
+      "thumb": null
+    },
+    {
+      "id": "230314",
+      "title": "동원 덴마크 아기치즈 100매 29,970원 매당 299원!",
+      "raw": null,
+      "price": 29970,
+      "price_label": null,
+      "list_price": null,
+      "unit": "매당 299원",
+      "seller": "롯데온",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "food",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T16:59:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2654341804",
+      "url_kind": "mall",
+      "url_direct": "https://www.lotteon.com/p/product/LO2654341804",
+      "affiliate": "linkprice",
+      "merchant": "lotteon",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80818923?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/230314",
       "thumb": null
     },
     {
@@ -698,31 +723,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758645",
       "via": "https://hotdealmoeum.com/deal/222197",
-      "thumb": null
-    },
-    {
-      "id": "222288",
-      "title": "앙블랑 세이프 인디핑크 아기물티슈 휴대캡형 12팩 6,900원 할인중이요",
-      "raw": null,
-      "price": 6900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-23T22:10:00+09:00",
-      "hot": false,
-      "url": "https://brand.naver.com/enblanc/products/13949516260",
-      "url_kind": "mall",
-      "url_direct": "https://brand.naver.com/enblanc/products/13949516260",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80809810?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/222288",
       "thumb": null
     }
   ]
