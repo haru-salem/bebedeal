@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-25T20:00:55+09:00",
+    "updated_at": "2026-12-25T22:00:48+09:00",
     "window": "2026-12-23 ~ 2026-12-25"
   },
   "categories": [
@@ -198,6 +198,31 @@ window.DEAL_DATA = {
       "merchant": "gmarket",
       "origin": "https://eomisae.co.kr/rt/217540650",
       "via": "https://hotdealmoeum.com/deal/226992",
+      "thumb": null
+    },
+    {
+      "id": "229847",
+      "title": "베네통키즈 아동용 플리스 배색 보온 트루퍼캡 QCCPP1461",
+      "raw": null,
+      "price": 15250,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T07:33:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/229847",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094343?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/229847",
       "thumb": null
     },
     {
