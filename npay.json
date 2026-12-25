@@ -1,30 +1,14 @@
 {
-  "updated_at": "2026-12-24 21:09 KST",
-  "date": "2026-12-24",
+  "updated_at": "2026-12-25 21:10 KST",
+  "date": "2026-12-25",
   "items": [
     {
-      "id": "iherb-15",
-      "title": "아이허브",
+      "id": "samsungfire-15",
+      "title": "삼성화재",
       "reward": "15원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122301_2612_1030"
-    },
-    {
-      "id": "dokkaebi-15",
-      "title": "도깨비의 세계",
-      "reward": "15원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭 (저녁 18시 신규)",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122401_2612_1038"
-    },
-    {
-      "id": "npay-enpay-2",
-      "title": "Npay 엔페이",
-      "reward": "2원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=snc_20261223_qrevent_1400"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122501_2612_1439"
     },
     {
       "id": "npay-benefit-1",
@@ -32,23 +16,23 @@
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261224"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261225"
     },
     {
-      "id": "npay-driver-1",
-      "title": "Npay 운전자보험",
+      "id": "npay-spay-1",
+      "title": "Npay 삼성페이",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_driver_261224"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_spay_261225"
     },
     {
-      "id": "npay-global-china-1",
-      "title": "Npay 해외QR결제 중국",
+      "id": "npay-loan-house-1",
+      "title": "Npay 주택담보대출",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261224"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261225"
     },
     {
       "id": "pension-mission",
@@ -65,14 +49,6 @@
       "category": "mission",
       "note": "광고 페이지 확인 (매일 08시 초기화)",
       "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
-    },
-    {
-      "id": "jejuair-12",
-      "title": "제주항공",
-      "reward": "12원",
-      "category": "mission",
-      "note": "모바일용 (매일 08시 초기화)",
-      "url": "https://ofw.adison.co/u/naverpay/ads/889076"
     },
     {
       "id": "mycar-banner",
@@ -127,7 +103,7 @@
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "오늘 방송 미리보기 확인 (오늘 6건 예고)",
+      "note": "오늘 방송 미리보기 확인 (오늘 라이브 2건: 10:30·20:00)",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {

@@ -1,12 +1,9 @@
-https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122301_2612_1030
-https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122401_2612_1038
-https://campaign2.naver.com/npay/v2/click-point/?eventId=snc_20261223_qrevent_1400
-https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261224
-https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_driver_261224
-https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261224
+https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122501_2612_1439
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261225
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_spay_261225
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261225
 https://point.pay.naver.com/mission-detail?dataType=module&rank=7&pageKey=pensionmission&rankType=RANDOM_DAILY&sortCompletedAdToLast=false&mssCode=pensionmission
 https://ofw.adison.co/u/naverpay/ads/1287751
-https://ofw.adison.co/u/naverpay/ads/889076
 https://mycar.naver.com/?from=infoPush
 https://campaign2.naver.com/npay/branddraw/?from=pointtab
 https://new-m.pay.naver.com/historybenefit/home
