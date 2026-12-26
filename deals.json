@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-26T10:00:30+09:00",
+    "updated_at": "2026-12-26T12:00:27+09:00",
     "window": "2026-12-24 ~ 2026-12-26"
   },
   "categories": [
@@ -72,6 +72,31 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80820482?menuid=599",
       "via": "https://hotdealmoeum.com/deal/231019",
+      "thumb": null
+    },
+    {
+      "id": "232231",
+      "title": "1등급 브라운물티슈 프리미엄블루 20팩+휴대 4팩 톡딜 초핫딜(지금행사가격보다 더싸요!)",
+      "raw": null,
+      "price": 31900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "카카오쇼핑",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T22:09:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/232231",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80819980?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/232231",
       "thumb": null
     },
     {
@@ -672,31 +697,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092513?menuid=2",
       "via": "https://hotdealmoeum.com/deal/222473",
-      "thumb": null
-    },
-    {
-      "id": "222344",
-      "title": "굿라이프웍스 포켓아노락 패딩 77% 2.9만",
-      "raw": null,
-      "price": 29000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": "무료배송",
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T09:17:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/222344",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/217408268",
-      "via": "https://hotdealmoeum.com/deal/222344",
       "thumb": null
     }
   ]
