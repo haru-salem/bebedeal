@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-27T02:00:46+09:00",
-    "window": "2026-12-24 ~ 2026-12-26"
+    "updated_at": "2026-12-27T04:00:44+09:00",
+    "window": "2026-12-24 ~ 2026-12-27"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "235131",
+      "title": "무신사·29CM 곡괭이 | 코드그라피, 디키즈, 챔피온 11종 / 10,000원~",
+      "raw": null,
+      "price": 10000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "무신사",
+      "shipping": "무료배송",
+      "source": "어미새",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-27T02:14:00+09:00",
+      "hot": false,
+      "url": "https://www.musinsa.com/products/5853641",
+      "url_kind": "mall",
+      "url_direct": "https://www.musinsa.com/products/5853641",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/217766280",
+      "via": "https://hotdealmoeum.com/deal/235131",
+      "thumb": null
+    },
     {
       "id": "234617",
       "title": "베베드 물티슈 대용량 100매입 10팩 8900원!!! 할인해요~~",
@@ -573,56 +598,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80815890?menuid=599",
       "via": "https://hotdealmoeum.com/deal/224577",
-      "thumb": null
-    },
-    {
-      "id": "223954",
-      "title": "선착순 100명!! 베르블랑 아기 섬유유연제 1L",
-      "raw": null,
-      "price": 7900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "카카오쇼핑",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T17:49:00+09:00",
-      "hot": false,
-      "url": "https://store.kakao.com/vertblanc/products/247015450",
-      "url_kind": "mall",
-      "url_direct": "https://store.kakao.com/vertblanc/products/247015450",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80815025?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/223954",
-      "thumb": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261221175946_192cd6b3b16546ce83bde8c0060759e4.jpg"
-    },
-    {
-      "id": "224972",
-      "title": "드시모네 키즈스텝1 3박스 +키즈스텝2 15일분",
-      "raw": null,
-      "price": 115370,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T13:35:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/224972",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093134?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/224972",
       "thumb": null
     }
   ]
