@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-27T00:00:38+09:00",
+    "updated_at": "2026-12-27T02:00:46+09:00",
     "window": "2026-12-24 ~ 2026-12-26"
   },
   "categories": [
@@ -623,31 +623,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093134?menuid=2",
       "via": "https://hotdealmoeum.com/deal/224972",
-      "thumb": null
-    },
-    {
-      "id": "223102",
-      "title": "탑텐키즈 하이넥 패딩점퍼",
-      "raw": null,
-      "price": 34110,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "옥션",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T13:01:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/223102",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093060?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/223102",
       "thumb": null
     }
   ]
