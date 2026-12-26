@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-26T18:00:38+09:00",
+    "updated_at": "2026-12-26T20:00:43+09:00",
     "window": "2026-12-24 ~ 2026-12-26"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "233425",
+      "title": "마인드브릿지 베이직 후드 푸퍼 숏 패딩",
+      "raw": null,
+      "price": 39450,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "롯데온",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-26T17:50:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/233425",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759022",
+      "via": "https://hotdealmoeum.com/deal/233425",
+      "thumb": null
+    },
     {
       "id": "232384",
       "title": "82g고평량 시그니앙 블랙라벨 20팩 캡형 엠보 70매 아기물티슈 20,900",
@@ -223,7 +248,7 @@ window.DEAL_DATA = {
       "merchant": "lotteon",
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80818923?menuid=599",
       "via": "https://hotdealmoeum.com/deal/230314",
-      "thumb": null
+      "thumb": "https://contents.lotteon.com/itemimage/20261224165506/LO/26/54/34/18/04/_2/65/43/41/80/5/LO2654341804_2654341805_1.jpg"
     },
     {
       "id": "228345",
@@ -451,6 +476,31 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
+      "id": "233684",
+      "title": "낮밤팩 기저귀 쟁이세요. 하기스 네이처메이드+맥스드라이 2박스딜",
+      "raw": null,
+      "price": 101880,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "옥션",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-24T23:31:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF385138963",
+      "url_kind": "mall",
+      "url_direct": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F385138963",
+      "affiliate": "linkprice",
+      "merchant": "auction",
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80816462?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/233684",
+      "thumb": null
+    },
+    {
       "id": "224577",
       "title": "초초초힛딜!!!!남아 여아 공용! 네파키즈 덕다운 롱패딩 6만원대!! 득템하세요",
       "raw": "🔥🔥초초초힛딜!!!!남아 여아 공용! 네파키즈 덕다운 롱패딩 6만원대!! 득템하세요♥️",
@@ -623,56 +673,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/217418925",
       "via": "https://hotdealmoeum.com/deal/222657",
-      "thumb": null
-    },
-    {
-      "id": "222880",
-      "title": "네추럴라이즈 키즈 비타민꾸미 3+1",
-      "raw": null,
-      "price": 36900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "맘스홀릭",
-      "cat": "food",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T10:57:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/ID1m1EVh",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/ID1m1EVh",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80812169?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/222880",
-      "thumb": "https://shop-phinf.pstatic.net/20261225_197/1798196012252yjgEj_JPEG/23962786341346596_1295581390.jpg?type=o1000"
-    },
-    {
-      "id": "222631",
-      "title": "휘뚜루마뚜루 패딩 찾았어요!! 알래스카 숏패딩",
-      "raw": null,
-      "price": 149000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-24T10:02:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/222631",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80811678?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/222631",
       "thumb": null
     }
   ]
