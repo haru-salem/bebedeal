@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-28T06:00:38+09:00",
+    "updated_at": "2026-12-28T08:00:37+09:00",
     "window": "2026-12-26 ~ 2026-12-28"
   },
   "categories": [
@@ -523,31 +523,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096043?menuid=2",
       "via": "https://hotdealmoeum.com/deal/232384",
-      "thumb": null
-    },
-    {
-      "id": "232081",
-      "title": "베베앙 물티슈 캡형 75평량 70매 총20팩 10500원 상생쿠폰 끝!!!",
-      "raw": null,
-      "price": 10500,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-26T10:01:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/232081",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095921?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/232081",
       "thumb": null
     }
   ]
