@@ -1,46 +1,30 @@
 {
-  "updated_at": "2026-12-26 21:05 KST",
-  "date": "2026-12-26",
+  "updated_at": "2026-12-27 21:10 KST",
+  "date": "2026-12-27",
   "items": [
-    {
-      "id": "kb-insurance-15",
-      "title": "KB손해보험",
-      "reward": "15원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122601_2612_0959"
-    },
-    {
-      "id": "audi-10",
-      "title": "아우디",
-      "reward": "10원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261226_1756"
-    },
     {
       "id": "npay-benefit-1",
       "title": "Npay 혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261226"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261227"
     },
     {
-      "id": "npay-starbucks-1",
-      "title": "Npay 스타벅스 QR 결제",
+      "id": "npay-event-1",
+      "title": "Npay 이벤트",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_starbucks_261226"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_event_1227"
     },
     {
-      "id": "npay-popular-insur-1",
-      "title": "Npay 인기 보험",
+      "id": "npay-overseastrip-1",
+      "title": "Npay 해외여행 페이백",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_popular_insur_261226"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_overseastrip_261227"
     },
     {
       "id": "pension-mission",
@@ -103,7 +87,7 @@
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "오늘 방송 미리보기 확인 (예고 1원 3건 안내)",
+      "note": "오늘 방송 미리보기 확인 (예고 1원 0건 안내)",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
