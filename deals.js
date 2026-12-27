@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-27T18:00:40+09:00",
+    "updated_at": "2026-12-27T20:00:50+09:00",
     "window": "2026-12-25 ~ 2026-12-27"
   },
   "categories": [
@@ -173,31 +173,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80826136?menuid=599",
       "via": "https://hotdealmoeum.com/deal/236432",
-      "thumb": null
-    },
-    {
-      "id": "236336",
-      "title": "스파오키즈 오로라 푸퍼",
-      "raw": null,
-      "price": 31722,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "SSG",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-27T10:41:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/236336",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097341?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/236336",
       "thumb": null
     },
     {
@@ -599,6 +574,31 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80818923?menuid=599",
       "via": "https://hotdealmoeum.com/deal/230314",
       "thumb": "https://contents.lotteon.com/itemimage/20261224165506/LO/26/54/34/18/04/_2/65/43/41/80/5/LO2654341804_2654341805_1.jpg"
+    },
+    {
+      "id": "228345",
+      "title": "GU 웜 후디드 패딩파카 3.9발",
+      "raw": null,
+      "price": 39000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-25T14:37:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/228345",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/217571303",
+      "via": "https://hotdealmoeum.com/deal/228345",
+      "thumb": null
     }
   ]
 };
