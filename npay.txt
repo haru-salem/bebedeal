@@ -1,6 +1,7 @@
-https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261227
-https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_event_1227
-https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_overseastrip_261227
+https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228
+https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261228
 https://point.pay.naver.com/mission-detail?dataType=module&rank=7&pageKey=pensionmission&rankType=RANDOM_DAILY&sortCompletedAdToLast=false&mssCode=pensionmission
 https://mycar.naver.com/?from=infoPush
 https://campaign2.naver.com/npay/branddraw/?from=pointtab
