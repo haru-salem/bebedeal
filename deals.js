@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-28T10:00:31+09:00",
+    "updated_at": "2026-12-28T12:00:32+09:00",
     "window": "2026-12-26 ~ 2026-12-28"
   },
   "categories": [
@@ -498,31 +498,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759022",
       "via": "https://hotdealmoeum.com/deal/233425",
-      "thumb": null
-    },
-    {
-      "id": "232384",
-      "title": "82g고평량 시그니앙 블랙라벨 20팩 캡형 엠보 70매 아기물티슈 20,900",
-      "raw": null,
-      "price": 20900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-26T11:06:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/232384",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096043?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/232384",
       "thumb": null
     }
   ]
