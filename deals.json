@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-29T00:00:42+09:00",
-    "window": "2026-12-27 ~ 2026-12-28"
+    "updated_at": "2026-12-29T02:00:41+09:00",
+    "window": "2026-12-27 ~ 2026-12-29"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "241561",
+      "title": "하기스 매직컴포트 밴드/팬티 기저귀 3박스",
+      "raw": null,
+      "price": 94320,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": "무료배송",
+      "source": "뽐뿌",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-29T00:13:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/241561",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759410",
+      "via": "https://hotdealmoeum.com/deal/241561",
+      "thumb": null
+    },
     {
       "id": "240857",
       "title": "특가전 행사 아디다스키즈 운동화 균일가 특가 행사중",
@@ -397,56 +422,6 @@
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80828984?menuid=599",
       "via": "https://hotdealmoeum.com/deal/237696",
-      "thumb": null
-    },
-    {
-      "id": "237924",
-      "title": "네파 26FW 여성 롱패딩 7M82087",
-      "raw": null,
-      "price": 150150,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "롯데온",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-27T21:17:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/237924",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759185",
-      "via": "https://hotdealmoeum.com/deal/237924",
-      "thumb": null
-    },
-    {
-      "id": "237453",
-      "title": "아빠새) 아림클로젯 - 아기 멜빵 바디슈트",
-      "raw": null,
-      "price": 37670,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "기타",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-27T20:44:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/237453",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/217855762",
-      "via": "https://hotdealmoeum.com/deal/237453",
       "thumb": null
     }
   ]
