@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-29T08:00:35+09:00",
+    "updated_at": "2026-12-29T10:00:30+09:00",
     "window": "2026-12-27 ~ 2026-12-29"
   },
   "categories": [
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "242787",
+      "title": "밀레 아동 볼패딩 20,420원(카드할인)",
+      "raw": null,
+      "price": 20420,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "쿠팡",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-29T07:17:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/242787",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100588?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/242787",
+      "thumb": null
+    },
     {
       "id": "241561",
       "title": "하기스 매직컴포트 밴드/팬티 기저귀 3박스",
