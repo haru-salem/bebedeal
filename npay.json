@@ -1,38 +1,30 @@
 {
-  "updated_at": "2026-12-28 21:10 KST",
-  "date": "2026-12-28",
+  "updated_at": "2026-12-29 21:10 KST",
+  "date": "2026-12-29",
   "items": [
-    {
-      "id": "hanwha-carrot-15",
-      "title": "한화손보 캐롯 자동차보험",
-      "reward": "15원",
-      "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭 (~2027-01-03)",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
-    },
     {
       "id": "npay-benefit-1",
       "title": "Npay 혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229"
     },
     {
-      "id": "npay-wooricard-1",
-      "title": "Npay 우리카드",
+      "id": "jegeo-jaws-1",
+      "title": "제거죠스 스토어",
       "reward": "1원",
       "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228"
+      "note": "광고 페이지 확인",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1313814"
     },
     {
-      "id": "npay-global-china-1",
-      "title": "Npay 해외QR결제 중국",
+      "id": "newtrione-1",
+      "title": "뉴트리원 스토어",
       "reward": "1원",
       "category": "click",
-      "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261228"
+      "note": "광고 페이지 확인",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1044636"
     },
     {
       "id": "pension-mission",
@@ -95,7 +87,7 @@
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "오늘 방송 미리보기 확인 (예고 1원 6건 안내)",
+      "note": "오늘 방송 미리보기 확인 (예고 1원 9건 안내)",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
