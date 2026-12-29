@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-30T00:01:17+09:00",
-    "window": "2026-12-29 ~ 2026-12-29"
+    "updated_at": "2026-12-30T02:00:40+09:00",
+    "window": "2026-12-29 ~ 2026-12-30"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "248852",
+      "title": "베베숲 휴대용 물티슈 랜덤박스 12개",
+      "raw": null,
+      "price": 5670,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "11번가",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-30T00:27:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/248852",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102496?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/248852",
+      "thumb": null
+    },
     {
       "id": "246873",
       "title": "패딩 반값할인 세르 덕다운 후디 점퍼",
