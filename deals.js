@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-31T00:00:41+09:00",
+    "updated_at": "2026-12-31T02:01:07+09:00",
     "window": "2026-12-29 ~ 2026-12-30"
   },
   "categories": [
@@ -398,6 +398,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102496?menuid=2",
       "via": "https://hotdealmoeum.com/deal/248852",
+      "thumb": null
+    },
+    {
+      "id": "259722",
+      "title": "아빠새) 무신사 키즈 스케이트삭스 5팩",
+      "raw": null,
+      "price": 9900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-30T00:00:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/259722",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/218310593",
+      "via": "https://hotdealmoeum.com/deal/259722",
       "thumb": null
     },
     {
