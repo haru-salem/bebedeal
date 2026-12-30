@@ -1,30 +1,38 @@
 {
-  "updated_at": "2026-12-29 21:10 KST",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-30 21:10 KST",
+  "date": "2026-12-30",
   "items": [
+    {
+      "id": "lg-health-15",
+      "title": "LG생활건강 건강기능식품몰",
+      "reward": "15원",
+      "category": "click",
+      "note": "페이지에서 '포인트 받기' 클릭 (~2027-01-19)",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123001_2612_1035"
+    },
     {
       "id": "npay-benefit-1",
       "title": "Npay 혜택",
       "reward": "1원",
       "category": "click",
       "note": "페이지에서 '포인트 받기' 클릭",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229"
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261230"
     },
     {
-      "id": "jegeo-jaws-1",
-      "title": "제거죠스 스토어",
+      "id": "npay-advice-1",
+      "title": "Npay 보험 상담",
       "reward": "1원",
       "category": "click",
-      "note": "광고 페이지 확인",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1313814"
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261230"
     },
     {
-      "id": "newtrione-1",
-      "title": "뉴트리원 스토어",
+      "id": "npay-seasonal-1",
+      "title": "Npay 결제혜택 – 연말 럭키드로우",
       "reward": "1원",
       "category": "click",
-      "note": "광고 페이지 확인",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1044636"
+      "note": "페이지에서 '포인트 받기' 클릭",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_seasonal_261230"
     },
     {
       "id": "pension-mission",
@@ -87,7 +95,7 @@
       "title": "쇼핑라이브 적립",
       "reward": "건당 1원",
       "category": "mission",
-      "note": "오늘 방송 미리보기 확인 (예고 1원 9건 안내)",
+      "note": "오늘 방송 미리보기 확인 (예고 1원 11건 안내)",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
     },
     {
