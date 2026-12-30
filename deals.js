@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-30T14:01:08+09:00",
+    "updated_at": "2026-12-30T16:01:06+09:00",
     "window": "2026-12-29 ~ 2026-12-30"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "254860",
+      "title": "아빠새) 오즈키즈 컬러퍼즐 후리스 후드 점퍼",
+      "raw": null,
+      "price": 25030,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "cloth",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-30T14:04:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/254860",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/218239570",
+      "via": "https://hotdealmoeum.com/deal/254860",
+      "thumb": null
+    },
     {
       "id": "254417",
       "title": "진짜!! 리얼 딸기우유색 블랙야크키즈 신상 푸퍼다운 98,190원(엄마랑 커플템)",
@@ -98,6 +123,31 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80845482?menuid=599",
       "via": "https://hotdealmoeum.com/deal/254152",
+      "thumb": null
+    },
+    {
+      "id": "255790",
+      "title": "대발이 인기 전집 모음전 초핫딜 만나요 배워요 스티커북 전래 수학 과학 등 2만원대~ 다있어요‼",
+      "raw": "대발이 인기 전집 모음전 초핫딜🔥 만나요 배워요 스티커북 전래 수학 과학 등 2만원대~ 다있어요‼️",
+      "price": 20000,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘스홀릭",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-30T12:00:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/255790",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80845432?menuid=599",
+      "via": "https://hotdealmoeum.com/deal/255790",
       "thumb": null
     },
     {
@@ -523,31 +573,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://bbasak.com/bbs/board.php?bo_table=bbasak3&wr_id=12370",
       "via": "https://hotdealmoeum.com/deal/246788",
-      "thumb": null
-    },
-    {
-      "id": "243443",
-      "title": "인디핑크 휴대용 물티슈 12팩 4900원(네멤무배)",
-      "raw": null,
-      "price": 4900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": "무료배송",
-      "source": "맘이베베",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-29T11:02:00+09:00",
-      "hot": false,
-      "url": "https://m.brand.naver.com/enblanc/products/13971930801",
-      "url_kind": "mall",
-      "url_direct": "https://m.brand.naver.com/enblanc/products/13971930801",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100954?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/243443",
       "thumb": null
     }
   ]
