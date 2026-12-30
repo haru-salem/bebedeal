@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-31T06:00:56+09:00",
+    "updated_at": "2026-12-31T08:00:39+09:00",
     "window": "2026-12-29 ~ 2026-12-30"
   },
   "categories": [
@@ -598,31 +598,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://bbasak.com/bbs/board.php?bo_table=bbasak3&wr_id=12372",
       "via": "https://hotdealmoeum.com/deal/248184",
-      "thumb": null
-    },
-    {
-      "id": "245725",
-      "title": "블랙야크키즈 후드 헤비 푸퍼 다운자켓",
-      "raw": null,
-      "price": 98190,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "뽐뿌",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-29T17:21:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/245725",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759528",
-      "via": "https://hotdealmoeum.com/deal/245725",
       "thumb": null
     }
   ]
