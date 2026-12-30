@@ -2,7 +2,7 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-30T22:00:41+09:00",
+    "updated_at": "2026-12-31T00:00:41+09:00",
     "window": "2026-12-29 ~ 2026-12-30"
   },
   "categories": [
@@ -597,31 +597,6 @@
       "merchant": null,
       "origin": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759528",
       "via": "https://hotdealmoeum.com/deal/245725",
-      "thumb": null
-    },
-    {
-      "id": "245014",
-      "title": "유니클로 볼륨 패딩 (일본판)",
-      "raw": null,
-      "price": 59427,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "LF몰",
-      "shipping": null,
-      "source": "어미새",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-29T16:43:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/245014",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://eomisae.co.kr/os/218115167",
-      "via": "https://hotdealmoeum.com/deal/245014",
       "thumb": null
     }
   ]
