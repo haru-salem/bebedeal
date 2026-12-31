@@ -2,8 +2,8 @@
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-31T08:00:39+09:00",
-    "window": "2026-12-29 ~ 2026-12-30"
+    "updated_at": "2026-12-31T10:00:40+09:00",
+    "window": "2026-12-29 ~ 2026-12-31"
   },
   "categories": [
     {
@@ -24,6 +24,31 @@
     }
   ],
   "deals": [
+    {
+      "id": "263166",
+      "title": "아빠새) 노스페이스 키즈 익스플로러 백팩",
+      "raw": null,
+      "price": 32730,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-31T08:53:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/263166",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/218339217",
+      "via": "https://hotdealmoeum.com/deal/263166",
+      "thumb": null
+    },
     {
       "id": "258583",
       "title": "내복 초핫딜 사세요탑텐키즈 베이비 온에어 립배색 셋업 7,500원 사이즈80부터~",
@@ -548,56 +573,6 @@
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101942?menuid=2",
       "via": "https://hotdealmoeum.com/deal/246149",
       "thumb": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486825/item/krgoods_15_486825_3x4.jpg"
-    },
-    {
-      "id": "247392",
-      "title": "세실리에 반센 키즈 플리스자켓/베스트",
-      "raw": null,
-      "price": 19900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "유니클로",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-29T18:45:00+09:00",
-      "hot": false,
-      "url": "https://www.uniqlo.com/kr/ko/products/E492772-000/00?colorDisplayCode=69&sizeDisplayCode=130&pldDisplayCode=000",
-      "url_kind": "mall",
-      "url_direct": "https://www.uniqlo.com/kr/ko/products/E492772-000/00?colorDisplayCode=69&sizeDisplayCode=130&pldDisplayCode=000",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101936?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/247392",
-      "thumb": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492772/item/krgoods_10_492772_3x4.jpg"
-    },
-    {
-      "id": "248184",
-      "title": "뉴발란스키즈 Playground_플리스 배색 베스트 NK9HG4103U64",
-      "raw": null,
-      "price": 74300,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "빠삭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-29T17:48:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/248184",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://bbasak.com/bbs/board.php?bo_table=bbasak3&wr_id=12372",
-      "via": "https://hotdealmoeum.com/deal/248184",
-      "thumb": null
     }
   ]
 }
