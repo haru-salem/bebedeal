@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-31T22:01:23+09:00",
+    "updated_at": "2027-01-01T00:00:40+09:00",
     "window": "2026-12-30 ~ 2026-12-31"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "268678",
+      "title": "아빠새) 탑텐키즈 벨로아 라운지 셋업 10,440원(멤버십)",
+      "raw": null,
+      "price": 10440,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "네이버쇼핑",
+      "shipping": null,
+      "source": "어미새",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-31T22:22:00+09:00",
+      "hot": false,
+      "url": "https://m.brand.naver.com/toptenkids/products/12491675411?nl-query=%ED%83%91%ED%85%90%ED%82%A4%EC%A6%88&nl-ts-pid=jzia%2BlqoieKssQCflOl-233969&NaPm=ci%3Djzia%2BlqoieKssQCflOl-233969%7Cct%3Dmybiu0za%7Ctr%3Dsbfu%7Csn%3D1442726%7Chk%3Daa876862c77016f2ddddb61cd9d415aaf8ff0add",
+      "url_kind": "mall",
+      "url_direct": "https://m.brand.naver.com/toptenkids/products/12491675411?nl-query=%ED%83%91%ED%85%90%ED%82%A4%EC%A6%88&nl-ts-pid=jzia%2BlqoieKssQCflOl-233969&NaPm=ci%3Djzia%2BlqoieKssQCflOl-233969%7Cct%3Dmybiu0za%7Ctr%3Dsbfu%7Csn%3D1442726%7Chk%3Daa876862c77016f2ddddb61cd9d415aaf8ff0add",
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://eomisae.co.kr/os/218431020",
+      "via": "https://hotdealmoeum.com/deal/268678",
+      "thumb": null
+    },
     {
       "id": "266955",
       "title": "아빠새) 바브키즈 주니어 주노 코듀로이 팬츠",
@@ -474,56 +499,6 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80845405?menuid=599",
       "via": "https://hotdealmoeum.com/deal/254420",
       "thumb": null
-    },
-    {
-      "id": "256472",
-      "title": "트루맘 뉴클래스 2단계 800g, 6개 [원산지:상세설명에 표시]",
-      "raw": null,
-      "price": 264800,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "빠삭",
-      "cat": "toy",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-30T11:19:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/256472",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://bbasak.com/bbs/board.php?bo_table=bbasak3&wr_id=12373",
-      "via": "https://hotdealmoeum.com/deal/256472",
-      "thumb": null
-    },
-    {
-      "id": "253707",
-      "title": "베베드 아기곰 대용량 물티슈 10팩",
-      "raw": null,
-      "price": 8900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘스홀릭",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-30T10:59:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/5fdi2T3i",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/5fdi2T3i",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80844958?menuid=599",
-      "via": "https://hotdealmoeum.com/deal/253707",
-      "thumb": "https://shop-phinf.pstatic.net/20261111_6/1794373420620KaID3_JPEG/26345042305551169_85392809.jpg?type=o1000"
     }
   ]
 };
