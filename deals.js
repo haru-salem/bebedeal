@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2026-12-31T10:00:40+09:00",
+    "updated_at": "2026-12-31T12:00:33+09:00",
     "window": "2026-12-29 ~ 2026-12-31"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "263895",
+      "title": "이마트 오프) 포멀비 키즈 3in1 복숭아향+사과향 1000ml (2개이상)",
+      "raw": null,
+      "price": 10950,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "기타",
+      "shipping": null,
+      "source": "맘이베베",
+      "cat": "toy",
+      "kind": null,
+      "note": null,
+      "posted_at": "2026-12-31T08:56:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/263895",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104782?menuid=2",
+      "via": "https://hotdealmoeum.com/deal/263895",
+      "thumb": null
+    },
     {
       "id": "263166",
       "title": "아빠새) 노스페이스 키즈 익스플로러 백팩",
