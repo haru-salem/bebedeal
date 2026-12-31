@@ -65,6 +65,13 @@
   python3 fetch_deals.py --thumbs                # 수집 없이 기존 deals.json 의 썸네일만 채우기
   python3 fetch_deals.py --thumbs --refresh-thumbs   # 확인된 썸네일도 다시 확인
 
+필터·중복 제거 (2027-01-01 사용자 승인)
+  - 반려동물(강아지·고양이·반려·애견·펫·바크테릭스) 딜과 성인·공용 성별 표기(공용·남성·여성·남자·여자·성인)
+    딜은 뺀다. 단 제목에 키즈 표기(여아·남아·아동·키즈·주니어·유아·베이비·신생아 등)가 분명하면 유지한다.
+  - /category/baby 에서 온 딜은 육아로 믿되 위 제외 규칙을 적용하고, 키워드(/k/...) 검색에서 들어온 딜은
+    제목에 육아·키즈 화이트리스트(BABY_WHITELIST)가 있을 때만 남긴다.
+  - 같은 상품 링크(상품 ID) 또는 같은 제목의 딜은 1건만 남긴다(직링크 → 최신 → 저가 우선).
+
 주의
   - 사이트 구조가 바뀌면 LIST_BLOCK / META_RE 정규식을 손봐야 한다.
 """
@@ -89,13 +96,21 @@ KST = timezone(timedelta(hours=9))
 HERE = Path(__file__).resolve().parent
 
 BASE = "https://hotdealmoeum.com"
+# 수집 경로. /category/baby 만 '육아 카테고리'로 신뢰하고, 키워드(/k/...) 페이지에서 들어온 딜은
+# 제목이 육아·키즈 화이트리스트를 통과할 때만 남긴다(2027-01-01 추가).
+# 2027-01-01 확인: /k/이유식·/k/아기 는 계속 404 라 뺐고, 200 이면서 육아/키즈 딜이 있는
+# 키워드(기저귀·물티슈·분유·장난감·레고·유모차·카시트)를 넣었다.
+# /k/부츠·/k/패딩 은 성인 딜이 훨씬 많아 화이트리스트 통과분(아디다스키즈·베베누보 등)만 남긴다.
+BABY_CATEGORY_PATH = "/category/baby"
 LIST_PATHS = [
-    "/category/baby",   # 육아 카테고리 전체(기본 수집원)
+    BABY_CATEGORY_PATH,  # 육아 카테고리 전체(기본 수집원, 새벽엔 2~3건으로 준다)
     "/k/기저귀",
     "/k/물티슈",
     "/k/분유",
-    "/k/이유식",
-    "/k/아기",
+    "/k/장난감",
+    "/k/레고",
+    "/k/유모차",
+    "/k/카시트",
     "/k/부츠",
     "/k/패딩",
 ]  # 없는 키워드 페이지는 404 로 넘어간다.
@@ -123,6 +138,136 @@ CAT_RULES = [
              "유모차", "카시트", "아기띠", "히프시트", "목욕", "욕조", "침대", "범퍼",
              "이용권", "체험", "물놀이", "미끄럼"]),
 ]
+# '레고 원피스'처럼 다른 카테고리 낱말이 섞여도 장난감임이 분명한 말은 의류·식품보다 먼저 본다.
+TOY_FIRST_WORDS = ("레고", "듀플로", "장난감", "블록", "인형", "세이펜", "벽보", "그림자극장")
+# '젖병세정제'·'젖병세척솔'·'젖병소독기'처럼 '젖병'이 들어간 용품은 분유·이유식(food)이 아니다.
+BOTTLE_SUPPLY_HINTS = ("세정", "세척", "세제", "소독", "건조", "솔")
+
+# ── 육아 무관 딜 제외 + 육아 화이트리스트 (2027-01-01, 사용자 승인) ──────────
+# 수집원 /category/baby 가 새벽에 2~3건으로 주는 동안 /k/패딩·/k/부츠 로 성인 의류와
+# 강아지 패딩(바크테릭스)이 대거 들어왔다. 육아 딜만 남기도록 제목으로 거른다.
+# 1) 반려동물 딜은 어느 수집원에서 왔든 뺀다.
+#    ('12펫'은 페트병 표기, '카펫'은 바닥재라서 '펫' 단독이 아니라 펫 관련 낱말일 때만 잡는다)
+PET_RE = re.compile(
+    r"강아지|고양이|반려|애견|애완|댕댕|냥이|멍멍|바크테릭스|"
+    r"펫\s*(?:용품|프렌즈|샵|푸드|밀크|케어|티켓|카페|호텔|용|용품)")
+# 2) 성인·공용 성별 표기. 단, 제목에 키즈 표기가 분명하면(여아·남아·아동·키즈 등) 유지한다.
+ADULT_GENDER_WORDS = ("공용", "남성", "여성", "남자", "여자", "성인")
+ADULT_KEEP_EXCEPT = ("성인",)  # 키즈 표기가 있어도 '성인용'은 뺀다
+# 3) 키즈 표기가 명확한 말
+KID_MARKERS = (
+    "아기", "유아", "아동", "어린이", "키즈", "주니어", "베이비", "신생아", "여아", "남아",
+    "초등", "백일", "돌상", "돌잔치", "배냇", "우주복", "수면조끼",
+)
+# 4) /category/baby 가 아닌 키워드 검색에서 들어온 딜은 제목에 이 말이 있어야 육아 딜로 본다.
+BABY_WHITELIST = KID_MARKERS + (
+    "기저귀", "물티슈", "분유", "이유식", "젖병", "쪽쪽이", "노리개", "유모차", "카시트",
+    "아기띠", "히프시트", "장난감", "블록", "레고", "듀플로", "인형", "세이펜", "벽보",
+    "유산균", "아기치즈", "출산", "임산부", "태교", "육아",
+    # 육아 브랜드
+    "하기스", "팸퍼스", "모모래빗", "마미포코", "아이러브베베", "베베누보", "블루독",
+    "베베숲", "베베앙", "앙블랑", "블루나", "매직컴포트",
+)
+# 5) 키즈 표기 없이 이 브랜드만 단독으로 나온 패딩·부츠·의류는 성인 딜로 본다.
+ADULT_APPAREL_BRANDS = (
+    "트렉스타", "머렐", "르까프", "코몽트", "네파", "블랙야크", "K2", "노스페이스", "캉골",
+    "후아유", "제로플래닛", "쉐어러스", "팀버랜드", "토트넘", "맨시티", "푸마", "나이키",
+    "아디다스", "뉴발란스", "MLB", "무탠다드", "유니클로", "지오다노", "캐나다구스",
+    "몽클레어", "노드랙", "GAP", "밀레", "슈펜", "아크테릭스", "파타고니아", "디스커버리",
+    "내셔널지오그래픽", "살로몬", "크록스", "컨버스", "반스", "휠라", "리복", "아식스",
+    "데상트", "르꼬끄", "피엘라벤",
+)
+
+
+def exclude_reason(title: str, from_baby_category: bool = False) -> str | None:
+    """제목이 성인·반려동물 딜이거나 육아와 무관하면 이유를, 통과하면 None 을 돌려준다."""
+    t = title or ""
+    if PET_RE.search(t):
+        return "반려동물 딜"
+    has_kid = any(m in t for m in KID_MARKERS)
+    for w in ADULT_GENDER_WORDS:
+        if w in t and not (has_kid and w not in ADULT_KEEP_EXCEPT):
+            return f"성인·공용 표기('{w}')"
+    if not has_kid and any(b in t for b in ADULT_APPAREL_BRANDS):
+        return "성인 브랜드 단독 딜"
+    if not from_baby_category and not any(w in t for w in BABY_WHITELIST):
+        return "육아 무관(키워드 검색 유입)"
+    return None
+
+
+def norm_title(title: str) -> str:
+    """제목 중복 비교용: 소문자로 맞추고 한글·영문·숫자만 남긴다."""
+    return re.sub(r"[^0-9a-z가-힣]+", "", (title or "").lower())
+
+
+def product_key(url: str | None) -> str | None:
+    """상품 링크 → 상품을 구분하는 키(예: auction:F621681689, gmarket:3486483024).
+
+    같은 상품이 다른 딜(다른 커뮤니티 글)로 올라와도 같은 키가 나오도록 상품 ID 를 뽑는다.
+    상품 ID 를 못 찾으면 호스트+경로로 대신한다.
+    """
+    if not url or not str(url).startswith("http"):
+        return None
+    u = clean_params(unwrap_affiliate(url))
+    p = urllib.parse.urlparse(u)
+    host = re.sub(r"^(?:www\d*|m|mobile|mitem|item|itempage\d*|smartstore|brand|shopping|s)\.", "",
+                  p.netloc.lower())
+    q = {k.lower(): v for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)}
+    if "auction.co.kr" in host:
+        for k in ("itemno", "p"):
+            if q.get(k):
+                return "auction:" + q[k]
+    if "gmarket.co.kr" in host:
+        for k in ("goodscode", "goodscode".lower()):
+            if q.get(k):
+                return "gmarket:" + q[k]
+    for domain, prefix in (("11st.co.kr", "11st"), ("coupang.com", "coupang")):
+        if domain in host:
+            m = re.search(r"/products?/(\d+)", p.path)
+            if m:
+                return f"{prefix}:{m.group(1)}"
+    if "naver" in host:
+        m = re.search(r"/products?/(\d+)", p.path)
+        if m:
+            return "naver:" + m.group(1)
+    if "lotteon.com" in host:
+        m = re.search(r"/(\d+)/?$", p.path)
+        if m:
+            return "lotteon:" + m.group(1)
+    path = p.path.rstrip("/")
+    if not path:
+        return host + ("?" + urllib.parse.urlencode(sorted(q.items())) if q else "")
+    return host + path
+
+
+def dedupe_deals(deals: list[dict], stats: dict | None = None) -> list[dict]:
+    """같은 상품(상품 링크 키 또는 정규화 제목이 같은 딜)은 1건만 남긴다.
+
+    남길 1건은 직링크(mall) → 최신 등록 → 낮은 가격 순으로 고른다.
+    """
+    def rank(d: dict):
+        try:
+            ts = -datetime.fromisoformat(d.get("posted_at") or "").timestamp()
+        except ValueError:
+            ts = 0
+        return (0 if d.get("url_kind") == "mall" else 1, ts, d.get("price") or 0)
+
+    kept, seen_pk, seen_title = [], set(), set()
+    for d in sorted(deals, key=rank):
+        pk = product_key(d.get("url_direct")) if d.get("url_kind") == "mall" else None
+        nt = norm_title(d.get("title") or "")
+        if (pk and pk in seen_pk) or (nt and nt in seen_title):
+            if stats is not None:
+                stats["dup"] = stats.get("dup", 0) + 1
+            print(f"  · {d['id']} 중복 → 제외 ({pk or nt[:30]})")
+            continue
+        if pk:
+            seen_pk.add(pk)
+        if nt:
+            seen_title.add(nt)
+        kept.append(d)
+    kept.sort(key=lambda d: (d.get("posted_at") or "", d.get("id") or ""), reverse=True)
+    return kept
 
 PARTNER_SKIP = ("hotdealmoeum.com", "dongnemart.com", "blog.hotdealmoeum.com")
 
@@ -764,9 +909,23 @@ def find_thumb(deal: dict, prev: dict, stats: dict, refresh: bool = False) -> st
 
 def categorize(title: str, seller: str = "", source: str = "") -> str:
     body = f"{title} {seller}"
-    for key, words in CAT_RULES:
-        if any(w in body for w in words):
-            return key
+    # ① 기저귀·물티슈가 가장 확실하다
+    for w in CAT_RULES[0][1]:
+        if w in body:
+            return "diaper"
+    # ② 레고·장난감처럼 장난감임이 분명한 말은 '원피스'(레고 원피스) 같은 의류 낱말보다 먼저 본다
+    if any(w in body for w in TOY_FIRST_WORDS):
+        return "toy"
+    # ③ 분유·이유식: '젖병세정제'·'젖병세척솔' 처럼 젖병 관련 용품은 식품이 아니다
+    food_body = body
+    if "젖병" in food_body and any(h in food_body for h in BOTTLE_SUPPLY_HINTS):
+        food_body = food_body.replace("젖병", "")
+    if any(w in food_body for w in CAT_RULES[1][1]):
+        return "food"
+    # ④ 의류·신발
+    if any(w in body for w in CAT_RULES[2][1]):
+        return "cloth"
+    # ⑤ 나머지는 장난감·용품
     return "toy"
 
 
@@ -1091,6 +1250,11 @@ def main() -> int:
                 dropped += 1
                 print(f"  · {d['id']} 제외: {why}")
                 continue
+            ex_why = exclude_reason(d.get("title") or d.get("raw") or "", True)
+            if ex_why:  # 성인·반려동물 딜은 링크 재계산에서도 뺄다
+                dropped += 1
+                print(f"  · {d['id']} 제외: {ex_why}")
+                continue
             src = d.get("url_direct") or (d.get("url") if d.get("url_kind") == "mall" else None)
             links = deal_links(d["id"], src, d.get("url_kind"), merchants)
             wrapped += 1 if links["affiliate"] else 0
@@ -1105,6 +1269,7 @@ def main() -> int:
             else:
                 d["thumb"] = prev_thumb
             deals.append(d)
+        deals = dedupe_deals(deals, tstats)
         old_doc["deals"] = deals
         bad = check_links(deals)
         print(f"링크 재계산 {len(deals)}건 · 제휴 링크 {wrapped}건 · 가격 없음 제외 {dropped}건")
@@ -1168,7 +1333,7 @@ def main() -> int:
             print(f"  {d['id']} {d.get('price')}원 · {why} · {d.get('title', '')[:60]}")
         return 1
 
-    # 1~2) 목록 수집
+    # 1~2) 목록 수집 (어느 경로에서 왔는지 paths 에 남긴다)
     found: dict[str, dict] = {}
     for path in LIST_PATHS:
         url = BASE + path
@@ -1183,16 +1348,56 @@ def main() -> int:
         for r in rows:
             if r["posted_at"] < cutoff:
                 continue
-            found.setdefault(r["id"], r)
+            if r["id"] in found:
+                found[r["id"]]["paths"].add(path)
+            else:
+                r["paths"] = {path}
+                found[r["id"]] = r
         time.sleep(args.sleep)
 
     if not found:
         print("수집된 딜이 없다. 사이트 구조가 바뀌었는지 확인할 것.", file=sys.stderr)
         return 1
 
+    # 2.5) 제목 1차 필터: 반려동물·성인 딜은 빼고, /category/baby 밖에서 들어온 딜은
+    #      육아·키즈 화이트리스트를 통과한 것만 남긴다.
+    stats = {"mall": 0, "info": 0, "reused": 0, "no_price": 0, "brand_fixed": 0}
+    filtered: dict[str, dict] = {}
+    for did, r in found.items():
+        why = exclude_reason(r["title"], BABY_CATEGORY_PATH in r.get("paths", ()))
+        if why:
+            print(f"  · {did} 제외 ({why}): {r['title'][:50]}")
+            if why.startswith("반려"):
+                key = "excluded_pet"
+            elif "성인" in why:
+                key = "excluded_adult"
+            else:
+                key = "excluded_not_baby"
+            stats[key] = stats.get(key, 0) + 1
+            continue
+        filtered[did] = r
+    # 같은 제목으로 반복 게시된 딜은 가장 최신 1건만 남긴다(링크 확인 전에 줄여 요청을 아낀다)
+    seen_titles: set[str] = set()
+    deduped: dict[str, dict] = {}
+    for did, r in sorted(filtered.items(), key=lambda kv: (kv[1]["posted_at"], kv[0]), reverse=True):
+        nt = norm_title(r["title"])
+        if nt and nt in seen_titles:
+            print(f"  · {did} 같은 제목 중복 → 제외: {r['title'][:50]}")
+            stats["dup_title"] = stats.get("dup_title", 0) + 1
+            continue
+        if nt:
+            seen_titles.add(nt)
+        deduped[did] = r
+    found = deduped
+    if not found:
+        print("필터를 통과한 딜이 없다.", file=sys.stderr)
+        return 1
+    print(f"필터 후 {len(found)}건 (제외: 반려동물 {stats.get('excluded_pet', 0)} · "
+          f"성인·공용 {stats.get('excluded_adult', 0)} · 육아 무관 {stats.get('excluded_not_baby', 0)} · "
+          f"제목 중복 {stats.get('dup_title', 0)})")
+
     # 3) 원문 링크 + 구매 링크 + 정리
     deals = []
-    stats = {"mall": 0, "info": 0, "reused": 0, "no_price": 0, "brand_fixed": 0}
     budget = args.link_budget
     brand_budget = args.brand_budget
     thumb_budget = args.thumb_budget
@@ -1333,6 +1538,9 @@ def main() -> int:
         print("원문 링크를 하나도 확인하지 못했다.", file=sys.stderr)
         return 1
 
+    # 4) 같은 상품(상품 ID·정규화 제목) 중복은 1건만 남긴다: 직링크 → 최신 → 저가 순
+    deals = dedupe_deals(deals, stats)
+
     bad = check_links(deals)
 
     # 깨진 링크는 내보내지 않는다: 잘린 상품 주소는 공개 정보 페이지로 돌리고,
@@ -1369,6 +1577,9 @@ def main() -> int:
 
     print(f"수집 {len(deals)}건 · {doc['site']['window']}")
     print_thumb_stats(deals, stats)
+    print(f"제외: 반려동물 {stats.get('excluded_pet', 0)}건 · 성인·공용 {stats.get('excluded_adult', 0)}건 · "
+          f"육아 무관 {stats.get('excluded_not_baby', 0)}건 · "
+          f"중복 {stats.get('dup_title', 0) + stats.get('dup', 0)}건")
     if stats.get("gift_value"):
         print(f"증정품 가치를 상품 가격으로 읽은 딜 {stats['gift_value']}건은 목록에서 제외했다")
     if stats["no_price"]:
