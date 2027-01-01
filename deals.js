@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2027-01-01T14:01:08+09:00",
-    "window": "2026-12-29 ~ 2027-01-01"
+    "updated_at": "2027-01-01T16:00:46+09:00",
+    "window": "2026-12-30 ~ 2027-01-01"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "283225",
+      "title": "아이러브베베 시그니앙 블랙라벨 70매 20팩 85g 물티슈",
+      "raw": null,
+      "price": 21900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": "무료배송",
+      "source": "딜바다",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2027-01-01T15:49:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/283225",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573449",
+      "via": "https://hotdealmoeum.com/deal/283225",
+      "thumb": null
+    },
     {
       "id": "281582",
       "title": "시그니앙 블루라벨 66매 20팩 캡형 물티슈 85평량",
@@ -173,31 +198,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://eomisae.co.kr/os/218493043",
       "via": "https://hotdealmoeum.com/deal/280538",
-      "thumb": null
-    },
-    {
-      "id": "280015",
-      "title": "아이러브베베 시그니앙 블랙라벨 70매 20팩 85g 물티슈",
-      "raw": null,
-      "price": 21900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "딜바다",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2027-01-01T11:26:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/280015",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573449",
-      "via": "https://hotdealmoeum.com/deal/280015",
       "thumb": null
     },
     {
@@ -399,31 +399,6 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102496?menuid=2",
       "via": "https://hotdealmoeum.com/deal/248852",
       "thumb": null
-    },
-    {
-      "id": "245206",
-      "title": "베베앙 물티슈 캡형 75평량 70매 총20팩 10,500원(상생쿠폰필요)",
-      "raw": null,
-      "price": 10500,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "네이버쇼핑",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-29T14:01:00+09:00",
-      "hot": false,
-      "url": "https://naver.me/GXFZ2IO8",
-      "url_kind": "mall",
-      "url_direct": "https://naver.me/GXFZ2IO8",
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101336?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/245206",
-      "thumb": "https://shop-phinf.pstatic.net/20251024_14/1761274338350Fp8HR_JPEG/814355160955011_855557523.jpg?type=o1000"
     }
   ]
 };
