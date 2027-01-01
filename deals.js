@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2027-01-02T04:00:55+09:00",
+    "updated_at": "2027-01-02T06:01:19+09:00",
     "window": "2026-12-30 ~ 2027-01-02"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "293042",
+      "title": "82g고평량 시그니앙 블랙라벨 70매X20팩 캡형 물티슈",
+      "raw": null,
+      "price": 20880,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "옥션",
+      "shipping": "무료배송",
+      "source": "딜바다",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2027-01-02T04:13:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DE335579074",
+      "url_kind": "mall",
+      "url_direct": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=E335579074",
+      "affiliate": "linkprice",
+      "merchant": "auction",
+      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573101",
+      "via": "https://hotdealmoeum.com/deal/293042",
+      "thumb": "https://image.auction.co.kr/itemimage/5a/7e/4c/5a7e4c65c2.jpg"
+    },
     {
       "id": "292579",
       "title": "시그니앙 블루라벨 66매 20팩 캡형 물티슈 85평량",
@@ -149,31 +174,6 @@ window.DEAL_DATA = {
       "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573449",
       "via": "https://hotdealmoeum.com/deal/290812",
       "thumb": null
-    },
-    {
-      "id": "289213",
-      "title": "82g고평량 시그니앙 블랙라벨 70매X20팩 캡형 물티슈",
-      "raw": null,
-      "price": 20880,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "옥션",
-      "shipping": "무료배송",
-      "source": "딜바다",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2027-01-01T23:22:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DE335579074",
-      "url_kind": "mall",
-      "url_direct": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=E335579074",
-      "affiliate": "linkprice",
-      "merchant": "auction",
-      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573101",
-      "via": "https://hotdealmoeum.com/deal/289213",
-      "thumb": "https://image.auction.co.kr/itemimage/5a/7e/4c/5a7e4c65c2.jpg"
     },
     {
       "id": "288508",
