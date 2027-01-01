@@ -70,6 +70,8 @@
     딜은 뺀다. 단 제목에 키즈 표기(여아·남아·아동·키즈·주니어·유아·베이비·신생아 등)가 분명하면 유지한다.
   - /category/baby 에서 온 딜은 육아로 믿되 위 제외 규칙을 적용하고, 키워드(/k/...) 검색에서 들어온 딜은
     제목에 육아·키즈 화이트리스트(BABY_WHITELIST)가 있을 때만 남긴다.
+  - 성인 브랜드(ADULT_APPAREL_BRANDS, 2027-01-02 디키즈·Dickies 추가)만 단독으로 나온 딜도
+    키즈 표기가 없으면 /category/baby 를 포함한 어느 수집 경로에서든 뺀다.
   - 같은 상품 링크(상품 ID) 또는 같은 제목의 딜은 1건만 남긴다(직링크 → 최신 → 저가 우선).
 
 주의
@@ -168,7 +170,11 @@ BABY_WHITELIST = KID_MARKERS + (
     "하기스", "팸퍼스", "모모래빗", "마미포코", "아이러브베베", "베베누보", "블루독",
     "베베숲", "베베앙", "앙블랑", "블루나", "매직컴포트",
 )
-# 5) 키즈 표기 없이 이 브랜드만 단독으로 나온 패딩·부츠·의류는 성인 딜로 본다.
+# 5) 키즈 표기 없이 이 브랜드만 단독으로 나온 딜은 성인 딜로 본다.
+#    /category/baby(from_baby_category=True)로 들어온 딜에도 똑같이 적용하고,
+#    제목에 키즈 표기(KID_MARKERS)가 있으면 '아디다스키즈'처럼 예외로 통과시킨다.
+#    2027-01-02: 성인 워크웨어 '디키즈(Dickies)'가 /category/baby로 3회 연속(04·06·08시) 들어와 추가.
+#    ('디키즈' 안에 '키즈'가 들어 있어 키즈 표기 검사 전에 브랜드 이름을 지운다 — exclude_reason 참고)
 ADULT_APPAREL_BRANDS = (
     "트렉스타", "머렐", "르까프", "코몽트", "네파", "블랙야크", "K2", "노스페이스", "캉골",
     "후아유", "제로플래닛", "쉐어러스", "팀버랜드", "토트넘", "맨시티", "푸마", "나이키",
@@ -176,6 +182,7 @@ ADULT_APPAREL_BRANDS = (
     "몽클레어", "노드랙", "GAP", "밀레", "슈펜", "아크테릭스", "파타고니아", "디스커버리",
     "내셔널지오그래픽", "살로몬", "크록스", "컨버스", "반스", "휠라", "리복", "아식스",
     "데상트", "르꼬끄", "피엘라벤",
+    "디키즈", "딕키즈", "Dickies", "DICKIES", "dickies",
 )
 
 
@@ -184,10 +191,19 @@ def exclude_reason(title: str, from_baby_category: bool = False) -> str | None:
     t = title or ""
     if PET_RE.search(t):
         return "반려동물 딜"
-    has_kid = any(m in t for m in KID_MARKERS)
+    # '디키즈'처럼 브랜드 이름 안에 키즈 표기('키즈')가 들어 있으면 성인 브랜드 딜을
+    # 키즈 딜로 잘못 통과시키므로, 키즈 표기 검사 전에 성인 브랜드 이름을 지운다.
+    # (예: '디키즈 카펜터 데님 팬츠' → ' 카펜터 데님 팬츠' = 키즈 표기 없음 → 성인 브랜드 단독 딜)
+    # (예: '디키즈 키즈 맨투맨' → ' 키즈 맨투맨' = 키즈 표기 있음 → 통과)
+    t_nobrand = t
+    for b in ADULT_APPAREL_BRANDS:
+        if b in t_nobrand:
+            t_nobrand = t_nobrand.replace(b, " ")
+    has_kid = any(m in t_nobrand for m in KID_MARKERS)
     for w in ADULT_GENDER_WORDS:
         if w in t and not (has_kid and w not in ADULT_KEEP_EXCEPT):
             return f"성인·공용 표기('{w}')"
+    # 성인 브랜드 검사는 수집 경로와 상관없이(/category/baby 포함) 모든 딜에 적용한다.
     if not has_kid and any(b in t for b in ADULT_APPAREL_BRANDS):
         return "성인 브랜드 단독 딜"
     if not from_baby_category and not any(w in t for w in BABY_WHITELIST):
