@@ -3,8 +3,8 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2027-01-02T00:00:41+09:00",
-    "window": "2026-12-30 ~ 2027-01-01"
+    "updated_at": "2027-01-02T02:00:53+09:00",
+    "window": "2026-12-30 ~ 2027-01-02"
   },
   "categories": [
     {
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "290812",
+      "title": "아이러브베베 시그니앙 블랙라벨 70매 20팩 85g 물티슈",
+      "raw": null,
+      "price": 21900,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "G마켓",
+      "shipping": "무료배송",
+      "source": "딜바다",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2027-01-02T01:32:00+09:00",
+      "hot": false,
+      "url": "https://hotdealmoeum.com/deal/290812",
+      "url_kind": "info",
+      "url_direct": null,
+      "affiliate": null,
+      "merchant": null,
+      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573449",
+      "via": "https://hotdealmoeum.com/deal/290812",
+      "thumb": null
+    },
     {
       "id": "289213",
       "title": "82g고평량 시그니앙 블랙라벨 70매X20팩 캡형 물티슈",
@@ -148,56 +173,6 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80859374?menuid=599",
       "via": "https://hotdealmoeum.com/deal/288508",
-      "thumb": null
-    },
-    {
-      "id": "287875",
-      "title": "레노마키즈 겨울 점퍼 재킷 맨투맨 모음",
-      "raw": null,
-      "price": 28000,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "딜바다",
-      "cat": "cloth",
-      "kind": null,
-      "note": null,
-      "posted_at": "2027-01-01T21:40:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4867809893",
-      "url_kind": "mall",
-      "url_direct": "https://item.gmarket.co.kr/Item?goodscode=4867809893",
-      "affiliate": "linkprice",
-      "merchant": "gmarket",
-      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573554",
-      "via": "https://hotdealmoeum.com/deal/287875",
-      "thumb": null
-    },
-    {
-      "id": "286988",
-      "title": "아이러브베베 시그니앙 블랙라벨 70매 20팩 85g 물티슈",
-      "raw": null,
-      "price": 21900,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "G마켓",
-      "shipping": "무료배송",
-      "source": "딜바다",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2027-01-01T20:32:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/286988",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573449",
-      "via": "https://hotdealmoeum.com/deal/286988",
       "thumb": null
     },
     {
@@ -349,31 +324,6 @@ window.DEAL_DATA = {
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80844958?menuid=599",
       "via": "https://hotdealmoeum.com/deal/253707",
       "thumb": "https://shop-phinf.pstatic.net/20261111_6/1794373420620KaID3_JPEG/26345042305551169_85392809.jpg?type=o1000"
-    },
-    {
-      "id": "248852",
-      "title": "베베숲 휴대용 물티슈 랜덤박스 12개",
-      "raw": null,
-      "price": 5670,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "11번가",
-      "shipping": null,
-      "source": "맘이베베",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2026-12-30T00:27:00+09:00",
-      "hot": false,
-      "url": "https://hotdealmoeum.com/deal/248852",
-      "url_kind": "info",
-      "url_direct": null,
-      "affiliate": null,
-      "merchant": null,
-      "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102496?menuid=2",
-      "via": "https://hotdealmoeum.com/deal/248852",
-      "thumb": null
     }
   ]
 };
