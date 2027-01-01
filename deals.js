@@ -3,7 +3,7 @@ window.DEAL_DATA = {
   "site": {
     "name": "베베딜",
     "tagline": "육아 핫딜 모음",
-    "updated_at": "2027-01-01T08:14:29+09:00",
+    "updated_at": "2027-01-01T10:00:38+09:00",
     "window": "2026-12-29 ~ 2027-01-01"
   },
   "categories": [
@@ -25,6 +25,31 @@ window.DEAL_DATA = {
     }
   ],
   "deals": [
+    {
+      "id": "277674",
+      "title": "시그니앙 블루라벨 66매 20팩 캡형 물티슈 85평량",
+      "raw": null,
+      "price": 22610,
+      "price_label": null,
+      "list_price": null,
+      "unit": null,
+      "seller": "옥션",
+      "shipping": "무료배송",
+      "source": "딜바다",
+      "cat": "diaper",
+      "kind": null,
+      "note": null,
+      "posted_at": "2027-01-01T08:44:00+09:00",
+      "hot": false,
+      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF327948283",
+      "url_kind": "mall",
+      "url_direct": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=F327948283",
+      "affiliate": "linkprice",
+      "merchant": "auction",
+      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573167",
+      "via": "https://hotdealmoeum.com/deal/277674",
+      "thumb": "https://image.auction.co.kr/itemimage/59/f3/2e/59f32e2952.jpg"
+    },
     {
       "id": "276167",
       "title": "82g고평량 시그니앙 블랙라벨 70매X20팩 캡형 물티슈",
@@ -151,31 +176,6 @@ window.DEAL_DATA = {
       "thumb": null
     },
     {
-      "id": "272139",
-      "title": "시그니앙 블루라벨 66매 20팩 캡형 물티슈 85평량",
-      "raw": null,
-      "price": 22610,
-      "price_label": null,
-      "list_price": null,
-      "unit": null,
-      "seller": "옥션",
-      "shipping": "무료배송",
-      "source": "딜바다",
-      "cat": "diaper",
-      "kind": null,
-      "note": null,
-      "posted_at": "2027-01-01T02:26:00+09:00",
-      "hot": false,
-      "url": "https://click.linkprice.com/click.php?m=auction&a=A100710710&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF327948283",
-      "url_kind": "mall",
-      "url_direct": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=F327948283",
-      "affiliate": "linkprice",
-      "merchant": "auction",
-      "origin": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573167",
-      "via": "https://hotdealmoeum.com/deal/272139",
-      "thumb": "https://image.auction.co.kr/itemimage/59/f3/2e/59f32e2952.jpg"
-    },
-    {
       "id": "269051",
       "title": "장난감보다 뽕빼요ㅎㅎ사운드벽보 15,750원2개사면 무배",
       "raw": "장난감보다 뽕빼요ㅎㅎ😳🩷사운드벽보 15,750원🩷2개사면 무배",
@@ -198,7 +198,7 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80855617?menuid=599",
       "via": "https://hotdealmoeum.com/deal/269051",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20260811_113/1786410897580O87aM_JPEG/36966389184553095_1354987449.jpg?type=o1000"
     },
     {
       "id": "267851",
@@ -348,7 +348,7 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/10094499/articles/80844958?menuid=599",
       "via": "https://hotdealmoeum.com/deal/253707",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20261111_6/1794373420620KaID3_JPEG/26345042305551169_85392809.jpg?type=o1000"
     },
     {
       "id": "248852",
@@ -398,7 +398,7 @@ window.DEAL_DATA = {
       "merchant": null,
       "origin": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101336?menuid=2",
       "via": "https://hotdealmoeum.com/deal/245206",
-      "thumb": null
+      "thumb": "https://shop-phinf.pstatic.net/20251024_14/1761274338350Fp8HR_JPEG/814355160955011_855557523.jpg?type=o1000"
     },
     {
       "id": "246788",
